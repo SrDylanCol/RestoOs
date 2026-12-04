@@ -1,4 +1,4 @@
-﻿namespace app_escritorio.Data
+﻿namespace RestoOS.Data
 {
     /// <summary>Usuario que inició sesión (lo usa el Shell para los permisos y el POS como cajero de cada venta).</summary>
     public static class Sesion

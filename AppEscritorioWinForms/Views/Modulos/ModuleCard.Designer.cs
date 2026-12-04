@@ -1,4 +1,4 @@
-﻿namespace app_escritorio.Views.Modulos
+﻿namespace RestoOS.Views.Modulos
 {
     partial class ModuleCard
     {
@@ -15,12 +15,12 @@
 
         private void InitializeComponent()
         {
-            this.lblGlyph = new app_escritorio.UI.RLabel();
-            this.lblTitle = new app_escritorio.UI.RLabel();
-            this.lblDescription = new app_escritorio.UI.RLabel();
-            this.swActive = new app_escritorio.UI.RSwitch();
-            this.lblStatus = new app_escritorio.UI.RLabel();
-            this.lblCore = new app_escritorio.UI.RLabel();
+            this.lblGlyph = new RestoOS.UI.RLabel();
+            this.lblTitle = new RestoOS.UI.RLabel();
+            this.lblDescription = new RestoOS.UI.RLabel();
+            this.swActive = new RestoOS.UI.RSwitch();
+            this.lblStatus = new RestoOS.UI.RLabel();
+            this.lblCore = new RestoOS.UI.RLabel();
             this.SuspendLayout();
             // 
             // lblGlyph
@@ -31,7 +31,7 @@
             this.lblGlyph.Size = new System.Drawing.Size(80, 44);
             this.lblGlyph.TabIndex = 0;
             this.lblGlyph.Text = "▣";
-            this.lblGlyph.TextStyle = app_escritorio.UI.TextStyle.Number;
+            this.lblGlyph.TextStyle = RestoOS.UI.TextStyle.Number;
             // 
             // lblTitle
             // 
@@ -41,7 +41,7 @@
             this.lblTitle.Size = new System.Drawing.Size(320, 30);
             this.lblTitle.TabIndex = 1;
             this.lblTitle.Text = "Punto de Venta Esencial (POS)";
-            this.lblTitle.TextStyle = app_escritorio.UI.TextStyle.Heading;
+            this.lblTitle.TextStyle = RestoOS.UI.TextStyle.Heading;
             // 
             // lblDescription
             // 
@@ -50,7 +50,7 @@
             this.lblDescription.Size = new System.Drawing.Size(320, 56);
             this.lblDescription.TabIndex = 2;
             this.lblDescription.Text = "Cobro, pedido, efectivo y tarjeta como método de registro.";
-            this.lblDescription.TextStyle = app_escritorio.UI.TextStyle.Muted;
+            this.lblDescription.TextStyle = RestoOS.UI.TextStyle.Muted;
             // 
             // swActive
             // 
@@ -70,7 +70,7 @@
             this.lblStatus.Size = new System.Drawing.Size(320, 22);
             this.lblStatus.TabIndex = 4;
             this.lblStatus.Text = "Módulo activo";
-            this.lblStatus.TextStyle = app_escritorio.UI.TextStyle.BodyBold;
+            this.lblStatus.TextStyle = RestoOS.UI.TextStyle.BodyBold;
             // 
             // lblCore
             // 
@@ -80,7 +80,7 @@
             this.lblCore.Size = new System.Drawing.Size(320, 22);
             this.lblCore.TabIndex = 5;
             this.lblCore.Text = "Núcleo del sistema · Activo";
-            this.lblCore.TextStyle = app_escritorio.UI.TextStyle.BodyBold;
+            this.lblCore.TextStyle = RestoOS.UI.TextStyle.BodyBold;
             this.lblCore.Visible = false;
             // 
             // ModuleCard
@@ -88,11 +88,11 @@
             this.AutoScaleDimensions = new System.Drawing.SizeF(7F, 15F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.CornerRadius = 14;
-            this.HoverSurface = app_escritorio.UI.SurfaceLevel.Container;
+            this.HoverSurface = RestoOS.UI.SurfaceLevel.Container;
             this.Margin = new System.Windows.Forms.Padding(0, 0, 12, 12);
             this.Name = "ModuleCard";
             this.Size = new System.Drawing.Size(360, 232);
-            this.Surface = app_escritorio.UI.SurfaceLevel.Container;
+            this.Surface = RestoOS.UI.SurfaceLevel.Container;
             this.Controls.Add(this.lblGlyph);
             this.Controls.Add(this.lblTitle);
             this.Controls.Add(this.lblDescription);
@@ -104,11 +104,11 @@
 
         #endregion
 
-        private app_escritorio.UI.RLabel lblGlyph;
-        private app_escritorio.UI.RLabel lblTitle;
-        private app_escritorio.UI.RLabel lblDescription;
-        private app_escritorio.UI.RSwitch swActive;
-        private app_escritorio.UI.RLabel lblStatus;
-        private app_escritorio.UI.RLabel lblCore;
+        private RestoOS.UI.RLabel lblGlyph;
+        private RestoOS.UI.RLabel lblTitle;
+        private RestoOS.UI.RLabel lblDescription;
+        private RestoOS.UI.RSwitch swActive;
+        private RestoOS.UI.RLabel lblStatus;
+        private RestoOS.UI.RLabel lblCore;
     }
 }

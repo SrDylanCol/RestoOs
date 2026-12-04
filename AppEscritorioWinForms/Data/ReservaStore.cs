@@ -1,8 +1,8 @@
 ﻿using System;
 using System.Collections.Generic;
-using app_escritorio.Models;
+using RestoOS.Models;
 
-namespace app_escritorio.Data
+namespace RestoOS.Data
 {
     /// <summary>Reservas (tablas Reserva, Cliente y Mesa).</summary>
     public static class ReservaStore

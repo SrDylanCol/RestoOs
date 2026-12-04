@@ -1,4 +1,4 @@
-﻿namespace app_escritorio.Forms
+﻿namespace RestoOS.Forms
 {
     partial class SettingsForm
     {
@@ -15,47 +15,47 @@
 
         private void InitializeComponent()
         {
-            this.root = new app_escritorio.UI.RPanel();
-            this.column = new app_escritorio.UI.RPanel();
-            this.cardData = new app_escritorio.UI.RPanel();
-            this.lblcardDataTitle = new app_escritorio.UI.RLabel();
-            this.btnRefreshData = new app_escritorio.UI.RButton();
-            this.lblDataInfo = new app_escritorio.UI.RLabel();
-            this.lblDataSub = new app_escritorio.UI.RLabel();
+            this.root = new RestoOS.UI.RPanel();
+            this.column = new RestoOS.UI.RPanel();
+            this.cardData = new RestoOS.UI.RPanel();
+            this.lblcardDataTitle = new RestoOS.UI.RLabel();
+            this.btnRefreshData = new RestoOS.UI.RButton();
+            this.lblDataInfo = new RestoOS.UI.RLabel();
+            this.lblDataSub = new RestoOS.UI.RLabel();
             this.spacer3 = new System.Windows.Forms.Panel();
-            this.cardBackup = new app_escritorio.UI.RPanel();
-            this.lblcardBackupTitle = new app_escritorio.UI.RLabel();
-            this.btnOpenFolder = new app_escritorio.UI.RButton();
-            this.btnBackup = new app_escritorio.UI.RButton();
-            this.lblBackupInfo = new app_escritorio.UI.RLabel();
-            this.lblBackupSub = new app_escritorio.UI.RLabel();
+            this.cardBackup = new RestoOS.UI.RPanel();
+            this.lblcardBackupTitle = new RestoOS.UI.RLabel();
+            this.btnOpenFolder = new RestoOS.UI.RButton();
+            this.btnBackup = new RestoOS.UI.RButton();
+            this.lblBackupInfo = new RestoOS.UI.RLabel();
+            this.lblBackupSub = new RestoOS.UI.RLabel();
             this.spacer2 = new System.Windows.Forms.Panel();
-            this.cardTax = new app_escritorio.UI.RPanel();
-            this.lblcardTaxTitle = new app_escritorio.UI.RLabel();
-            this.btnSaveTax = new app_escritorio.UI.RButton();
-            this.cmbTax = new app_escritorio.UI.RComboBox();
-            this.lblTaxSub = new app_escritorio.UI.RLabel();
+            this.cardTax = new RestoOS.UI.RPanel();
+            this.lblcardTaxTitle = new RestoOS.UI.RLabel();
+            this.btnSaveTax = new RestoOS.UI.RButton();
+            this.cmbTax = new RestoOS.UI.RComboBox();
+            this.lblTaxSub = new RestoOS.UI.RLabel();
             this.spacer1 = new System.Windows.Forms.Panel();
-            this.cardRestaurant = new app_escritorio.UI.RPanel();
-            this.lblcardRestaurantTitle = new app_escritorio.UI.RLabel();
-            this.btnSaveRestaurant = new app_escritorio.UI.RButton();
-            this.btnBrowse = new app_escritorio.UI.RButton();
-            this.txtLogo = new app_escritorio.UI.RTextBox();
-            this.lblLogo = new app_escritorio.UI.RLabel();
-            this.txtCurrency = new app_escritorio.UI.RTextBox();
-            this.lblCurrency = new app_escritorio.UI.RLabel();
-            this.txtPhone = new app_escritorio.UI.RTextBox();
-            this.lblPhone = new app_escritorio.UI.RLabel();
-            this.txtAddress = new app_escritorio.UI.RTextBox();
-            this.lblAddress = new app_escritorio.UI.RLabel();
-            this.txtName = new app_escritorio.UI.RTextBox();
-            this.lblName = new app_escritorio.UI.RLabel();
-            this.lblSubtitle = new app_escritorio.UI.RLabel();
-            this.header = new app_escritorio.UI.RPanel();
-            this.badgeAdmin = new app_escritorio.UI.RBadge();
-            this.lblTitle = new app_escritorio.UI.RLabel();
-            this.topBar = new app_escritorio.Shell.ShellTopBar();
-            this.sidebar = new app_escritorio.Shell.ShellSidebar();
+            this.cardRestaurant = new RestoOS.UI.RPanel();
+            this.lblcardRestaurantTitle = new RestoOS.UI.RLabel();
+            this.btnSaveRestaurant = new RestoOS.UI.RButton();
+            this.btnBrowse = new RestoOS.UI.RButton();
+            this.txtLogo = new RestoOS.UI.RTextBox();
+            this.lblLogo = new RestoOS.UI.RLabel();
+            this.txtCurrency = new RestoOS.UI.RTextBox();
+            this.lblCurrency = new RestoOS.UI.RLabel();
+            this.txtPhone = new RestoOS.UI.RTextBox();
+            this.lblPhone = new RestoOS.UI.RLabel();
+            this.txtAddress = new RestoOS.UI.RTextBox();
+            this.lblAddress = new RestoOS.UI.RLabel();
+            this.txtName = new RestoOS.UI.RTextBox();
+            this.lblName = new RestoOS.UI.RLabel();
+            this.lblSubtitle = new RestoOS.UI.RLabel();
+            this.header = new RestoOS.UI.RPanel();
+            this.badgeAdmin = new RestoOS.UI.RBadge();
+            this.lblTitle = new RestoOS.UI.RLabel();
+            this.topBar = new RestoOS.Shell.ShellTopBar();
+            this.sidebar = new RestoOS.Shell.ShellSidebar();
             this.root.SuspendLayout();
             this.column.SuspendLayout();
             this.cardData.SuspendLayout();
@@ -74,7 +74,7 @@
             this.root.Name = "root";
             this.root.Padding = new System.Windows.Forms.Padding(28);
             this.root.Size = new System.Drawing.Size(1100, 780);
-            this.root.Surface = app_escritorio.UI.SurfaceLevel.Surface;
+            this.root.Surface = RestoOS.UI.SurfaceLevel.Surface;
             this.root.TabIndex = 0;
             // 
             // column
@@ -91,7 +91,7 @@
             this.column.Location = new System.Drawing.Point(28, 28);
             this.column.Name = "column";
             this.column.Size = new System.Drawing.Size(860, 1186);
-            this.column.Surface = app_escritorio.UI.SurfaceLevel.Transparent;
+            this.column.Surface = RestoOS.UI.SurfaceLevel.Transparent;
             this.column.TabIndex = 0;
             // 
             // cardData
@@ -104,7 +104,7 @@
             this.cardData.Dock = System.Windows.Forms.DockStyle.Top;
             this.cardData.Name = "cardData";
             this.cardData.Size = new System.Drawing.Size(860, 262);
-            this.cardData.Surface = app_escritorio.UI.SurfaceLevel.Container;
+            this.cardData.Surface = RestoOS.UI.SurfaceLevel.Container;
             this.cardData.TabIndex = 9;
             // 
             // lblcardDataTitle
@@ -114,7 +114,7 @@
             this.lblcardDataTitle.Size = new System.Drawing.Size(600, 30);
             this.lblcardDataTitle.TabIndex = 50;
             this.lblcardDataTitle.Text = "Datos";
-            this.lblcardDataTitle.TextStyle = app_escritorio.UI.TextStyle.Heading;
+            this.lblcardDataTitle.TextStyle = RestoOS.UI.TextStyle.Heading;
             // 
             // btnRefreshData
             // 
@@ -123,7 +123,7 @@
             this.btnRefreshData.Size = new System.Drawing.Size(130, 40);
             this.btnRefreshData.TabIndex = 2;
             this.btnRefreshData.Text = "Actualizar";
-            this.btnRefreshData.Variant = app_escritorio.UI.ButtonVariant.Secondary;
+            this.btnRefreshData.Variant = RestoOS.UI.ButtonVariant.Secondary;
             this.btnRefreshData.Click += new System.EventHandler(this.BtnRefreshData_Click);
             // 
             // lblDataInfo
@@ -133,7 +133,7 @@
             this.lblDataInfo.Size = new System.Drawing.Size(812, 112);
             this.lblDataInfo.TabIndex = 1;
             this.lblDataInfo.Text = "menu.xml — 20 KB — C:\\...\\data\\menu.xml\r\nsettings.xml — no existe aún";
-            this.lblDataInfo.TextStyle = app_escritorio.UI.TextStyle.Caption;
+            this.lblDataInfo.TextStyle = RestoOS.UI.TextStyle.Caption;
             // 
             // lblDataSub
             // 
@@ -142,7 +142,7 @@
             this.lblDataSub.Size = new System.Drawing.Size(812, 20);
             this.lblDataSub.TabIndex = 0;
             this.lblDataSub.Text = "Ubicación y tamaño de cada archivo. Útil para soporte.";
-            this.lblDataSub.TextStyle = app_escritorio.UI.TextStyle.Muted;
+            this.lblDataSub.TextStyle = RestoOS.UI.TextStyle.Muted;
             // 
             // spacer3
             // 
@@ -162,7 +162,7 @@
             this.cardBackup.Dock = System.Windows.Forms.DockStyle.Top;
             this.cardBackup.Name = "cardBackup";
             this.cardBackup.Size = new System.Drawing.Size(860, 176);
-            this.cardBackup.Surface = app_escritorio.UI.SurfaceLevel.Container;
+            this.cardBackup.Surface = RestoOS.UI.SurfaceLevel.Container;
             this.cardBackup.TabIndex = 7;
             // 
             // lblcardBackupTitle
@@ -172,7 +172,7 @@
             this.lblcardBackupTitle.Size = new System.Drawing.Size(600, 30);
             this.lblcardBackupTitle.TabIndex = 50;
             this.lblcardBackupTitle.Text = "Respaldo";
-            this.lblcardBackupTitle.TextStyle = app_escritorio.UI.TextStyle.Heading;
+            this.lblcardBackupTitle.TextStyle = RestoOS.UI.TextStyle.Heading;
             // 
             // btnOpenFolder
             // 
@@ -181,7 +181,7 @@
             this.btnOpenFolder.Size = new System.Drawing.Size(140, 40);
             this.btnOpenFolder.TabIndex = 3;
             this.btnOpenFolder.Text = "Abrir carpeta";
-            this.btnOpenFolder.Variant = app_escritorio.UI.ButtonVariant.Secondary;
+            this.btnOpenFolder.Variant = RestoOS.UI.ButtonVariant.Secondary;
             this.btnOpenFolder.Click += new System.EventHandler(this.BtnOpenFolder_Click);
             // 
             // btnBackup
@@ -191,7 +191,7 @@
             this.btnBackup.Size = new System.Drawing.Size(200, 40);
             this.btnBackup.TabIndex = 2;
             this.btnBackup.Text = "Crear respaldo ahora";
-            this.btnBackup.Variant = app_escritorio.UI.ButtonVariant.Primary;
+            this.btnBackup.Variant = RestoOS.UI.ButtonVariant.Primary;
             this.btnBackup.Click += new System.EventHandler(this.BtnBackup_Click);
             // 
             // lblBackupInfo
@@ -201,7 +201,7 @@
             this.lblBackupInfo.Size = new System.Drawing.Size(812, 22);
             this.lblBackupInfo.TabIndex = 1;
             this.lblBackupInfo.Text = "Sin respaldos aún.";
-            this.lblBackupInfo.TextStyle = app_escritorio.UI.TextStyle.Body;
+            this.lblBackupInfo.TextStyle = RestoOS.UI.TextStyle.Body;
             // 
             // lblBackupSub
             // 
@@ -210,7 +210,7 @@
             this.lblBackupSub.Size = new System.Drawing.Size(812, 20);
             this.lblBackupSub.TabIndex = 0;
             this.lblBackupSub.Text = "Copia carta, pedidos, ajustes, mesas, módulos e impuesto con fecha y hora.";
-            this.lblBackupSub.TextStyle = app_escritorio.UI.TextStyle.Muted;
+            this.lblBackupSub.TextStyle = RestoOS.UI.TextStyle.Muted;
             // 
             // spacer2
             // 
@@ -229,7 +229,7 @@
             this.cardTax.Dock = System.Windows.Forms.DockStyle.Top;
             this.cardTax.Name = "cardTax";
             this.cardTax.Size = new System.Drawing.Size(860, 192);
-            this.cardTax.Surface = app_escritorio.UI.SurfaceLevel.Container;
+            this.cardTax.Surface = RestoOS.UI.SurfaceLevel.Container;
             this.cardTax.TabIndex = 5;
             // 
             // lblcardTaxTitle
@@ -239,7 +239,7 @@
             this.lblcardTaxTitle.Size = new System.Drawing.Size(600, 30);
             this.lblcardTaxTitle.TabIndex = 50;
             this.lblcardTaxTitle.Text = "Impuesto por defecto";
-            this.lblcardTaxTitle.TextStyle = app_escritorio.UI.TextStyle.Heading;
+            this.lblcardTaxTitle.TextStyle = RestoOS.UI.TextStyle.Heading;
             // 
             // btnSaveTax
             // 
@@ -248,7 +248,7 @@
             this.btnSaveTax.Size = new System.Drawing.Size(812, 44);
             this.btnSaveTax.TabIndex = 2;
             this.btnSaveTax.Text = "Guardar impuesto";
-            this.btnSaveTax.Variant = app_escritorio.UI.ButtonVariant.Primary;
+            this.btnSaveTax.Variant = RestoOS.UI.ButtonVariant.Primary;
             this.btnSaveTax.Click += new System.EventHandler(this.BtnSaveTax_Click);
             // 
             // cmbTax
@@ -270,7 +270,7 @@
             this.lblTaxSub.Size = new System.Drawing.Size(812, 20);
             this.lblTaxSub.TabIndex = 0;
             this.lblTaxSub.Text = "El POS lo usa al abrir; se puede cambiar por venta.";
-            this.lblTaxSub.TextStyle = app_escritorio.UI.TextStyle.Muted;
+            this.lblTaxSub.TextStyle = RestoOS.UI.TextStyle.Muted;
             // 
             // spacer1
             // 
@@ -298,7 +298,7 @@
             this.cardRestaurant.Dock = System.Windows.Forms.DockStyle.Top;
             this.cardRestaurant.Name = "cardRestaurant";
             this.cardRestaurant.Size = new System.Drawing.Size(860, 420);
-            this.cardRestaurant.Surface = app_escritorio.UI.SurfaceLevel.Container;
+            this.cardRestaurant.Surface = RestoOS.UI.SurfaceLevel.Container;
             this.cardRestaurant.TabIndex = 3;
             // 
             // lblcardRestaurantTitle
@@ -308,7 +308,7 @@
             this.lblcardRestaurantTitle.Size = new System.Drawing.Size(600, 30);
             this.lblcardRestaurantTitle.TabIndex = 50;
             this.lblcardRestaurantTitle.Text = "Restaurante";
-            this.lblcardRestaurantTitle.TextStyle = app_escritorio.UI.TextStyle.Heading;
+            this.lblcardRestaurantTitle.TextStyle = RestoOS.UI.TextStyle.Heading;
             // 
             // btnSaveRestaurant
             // 
@@ -317,7 +317,7 @@
             this.btnSaveRestaurant.Size = new System.Drawing.Size(812, 44);
             this.btnSaveRestaurant.TabIndex = 6;
             this.btnSaveRestaurant.Text = "Guardar datos";
-            this.btnSaveRestaurant.Variant = app_escritorio.UI.ButtonVariant.Primary;
+            this.btnSaveRestaurant.Variant = RestoOS.UI.ButtonVariant.Primary;
             this.btnSaveRestaurant.Click += new System.EventHandler(this.BtnSaveRestaurant_Click);
             // 
             // btnBrowse
@@ -327,7 +327,7 @@
             this.btnBrowse.Size = new System.Drawing.Size(108, 40);
             this.btnBrowse.TabIndex = 5;
             this.btnBrowse.Text = "Examinar";
-            this.btnBrowse.Variant = app_escritorio.UI.ButtonVariant.Secondary;
+            this.btnBrowse.Variant = RestoOS.UI.ButtonVariant.Secondary;
             this.btnBrowse.Click += new System.EventHandler(this.BtnBrowse_Click);
             // 
             // txtLogo
@@ -345,7 +345,7 @@
             this.lblLogo.Size = new System.Drawing.Size(692, 20);
             this.lblLogo.TabIndex = 64;
             this.lblLogo.Text = "Logo (ruta de imagen)";
-            this.lblLogo.TextStyle = app_escritorio.UI.TextStyle.Muted;
+            this.lblLogo.TextStyle = RestoOS.UI.TextStyle.Muted;
             // 
             // txtCurrency
             // 
@@ -362,7 +362,7 @@
             this.lblCurrency.Size = new System.Drawing.Size(400, 20);
             this.lblCurrency.TabIndex = 63;
             this.lblCurrency.Text = "Moneda";
-            this.lblCurrency.TextStyle = app_escritorio.UI.TextStyle.Muted;
+            this.lblCurrency.TextStyle = RestoOS.UI.TextStyle.Muted;
             // 
             // txtPhone
             // 
@@ -379,7 +379,7 @@
             this.lblPhone.Size = new System.Drawing.Size(400, 20);
             this.lblPhone.TabIndex = 62;
             this.lblPhone.Text = "Teléfono";
-            this.lblPhone.TextStyle = app_escritorio.UI.TextStyle.Muted;
+            this.lblPhone.TextStyle = RestoOS.UI.TextStyle.Muted;
             // 
             // txtAddress
             // 
@@ -396,7 +396,7 @@
             this.lblAddress.Size = new System.Drawing.Size(812, 20);
             this.lblAddress.TabIndex = 61;
             this.lblAddress.Text = "Dirección";
-            this.lblAddress.TextStyle = app_escritorio.UI.TextStyle.Muted;
+            this.lblAddress.TextStyle = RestoOS.UI.TextStyle.Muted;
             // 
             // txtName
             // 
@@ -413,7 +413,7 @@
             this.lblName.Size = new System.Drawing.Size(812, 20);
             this.lblName.TabIndex = 60;
             this.lblName.Text = "Nombre *";
-            this.lblName.TextStyle = app_escritorio.UI.TextStyle.Muted;
+            this.lblName.TextStyle = RestoOS.UI.TextStyle.Muted;
             // 
             // lblSubtitle
             // 
@@ -424,7 +424,7 @@
             this.lblSubtitle.TabIndex = 1;
             this.lblSubtitle.Text = "Datos del negocio, impuesto por defecto y respaldos. Solo el Administrador.";
             this.lblSubtitle.TextAlign = System.Drawing.ContentAlignment.TopLeft;
-            this.lblSubtitle.TextStyle = app_escritorio.UI.TextStyle.Muted;
+            this.lblSubtitle.TextStyle = RestoOS.UI.TextStyle.Muted;
             // 
             // header
             // 
@@ -433,12 +433,12 @@
             this.header.Dock = System.Windows.Forms.DockStyle.Top;
             this.header.Name = "header";
             this.header.Size = new System.Drawing.Size(860, 48);
-            this.header.Surface = app_escritorio.UI.SurfaceLevel.Transparent;
+            this.header.Surface = RestoOS.UI.SurfaceLevel.Transparent;
             this.header.TabIndex = 0;
             // 
             // badgeAdmin
             // 
-            this.badgeAdmin.Kind = app_escritorio.UI.BadgeKind.Primary;
+            this.badgeAdmin.Kind = RestoOS.UI.BadgeKind.Primary;
             this.badgeAdmin.Location = new System.Drawing.Point(266, 14);
             this.badgeAdmin.Name = "badgeAdmin";
             this.badgeAdmin.Size = new System.Drawing.Size(94, 24);
@@ -453,7 +453,7 @@
             this.lblTitle.TabIndex = 0;
             this.lblTitle.Text = "Configuración";
             this.lblTitle.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.lblTitle.TextStyle = app_escritorio.UI.TextStyle.Hero;
+            this.lblTitle.TextStyle = RestoOS.UI.TextStyle.Hero;
             // 
             // topBar
             // 
@@ -499,46 +499,46 @@
 
         #endregion
 
-        private app_escritorio.UI.RPanel root;
-        private app_escritorio.UI.RPanel column;
-        private app_escritorio.UI.RPanel cardData;
-        private app_escritorio.UI.RLabel lblcardDataTitle;
-        private app_escritorio.UI.RButton btnRefreshData;
-        private app_escritorio.UI.RLabel lblDataInfo;
-        private app_escritorio.UI.RLabel lblDataSub;
+        private RestoOS.UI.RPanel root;
+        private RestoOS.UI.RPanel column;
+        private RestoOS.UI.RPanel cardData;
+        private RestoOS.UI.RLabel lblcardDataTitle;
+        private RestoOS.UI.RButton btnRefreshData;
+        private RestoOS.UI.RLabel lblDataInfo;
+        private RestoOS.UI.RLabel lblDataSub;
         private System.Windows.Forms.Panel spacer3;
-        private app_escritorio.UI.RPanel cardBackup;
-        private app_escritorio.UI.RLabel lblcardBackupTitle;
-        private app_escritorio.UI.RButton btnOpenFolder;
-        private app_escritorio.UI.RButton btnBackup;
-        private app_escritorio.UI.RLabel lblBackupInfo;
-        private app_escritorio.UI.RLabel lblBackupSub;
+        private RestoOS.UI.RPanel cardBackup;
+        private RestoOS.UI.RLabel lblcardBackupTitle;
+        private RestoOS.UI.RButton btnOpenFolder;
+        private RestoOS.UI.RButton btnBackup;
+        private RestoOS.UI.RLabel lblBackupInfo;
+        private RestoOS.UI.RLabel lblBackupSub;
         private System.Windows.Forms.Panel spacer2;
-        private app_escritorio.UI.RPanel cardTax;
-        private app_escritorio.UI.RLabel lblcardTaxTitle;
-        private app_escritorio.UI.RButton btnSaveTax;
-        private app_escritorio.UI.RComboBox cmbTax;
-        private app_escritorio.UI.RLabel lblTaxSub;
+        private RestoOS.UI.RPanel cardTax;
+        private RestoOS.UI.RLabel lblcardTaxTitle;
+        private RestoOS.UI.RButton btnSaveTax;
+        private RestoOS.UI.RComboBox cmbTax;
+        private RestoOS.UI.RLabel lblTaxSub;
         private System.Windows.Forms.Panel spacer1;
-        private app_escritorio.UI.RPanel cardRestaurant;
-        private app_escritorio.UI.RLabel lblcardRestaurantTitle;
-        private app_escritorio.UI.RButton btnSaveRestaurant;
-        private app_escritorio.UI.RButton btnBrowse;
-        private app_escritorio.UI.RTextBox txtLogo;
-        private app_escritorio.UI.RLabel lblLogo;
-        private app_escritorio.UI.RTextBox txtCurrency;
-        private app_escritorio.UI.RLabel lblCurrency;
-        private app_escritorio.UI.RTextBox txtPhone;
-        private app_escritorio.UI.RLabel lblPhone;
-        private app_escritorio.UI.RTextBox txtAddress;
-        private app_escritorio.UI.RLabel lblAddress;
-        private app_escritorio.UI.RTextBox txtName;
-        private app_escritorio.UI.RLabel lblName;
-        private app_escritorio.UI.RLabel lblSubtitle;
-        private app_escritorio.UI.RPanel header;
-        private app_escritorio.UI.RBadge badgeAdmin;
-        private app_escritorio.UI.RLabel lblTitle;
-        private app_escritorio.Shell.ShellTopBar topBar;
-        private app_escritorio.Shell.ShellSidebar sidebar;
+        private RestoOS.UI.RPanel cardRestaurant;
+        private RestoOS.UI.RLabel lblcardRestaurantTitle;
+        private RestoOS.UI.RButton btnSaveRestaurant;
+        private RestoOS.UI.RButton btnBrowse;
+        private RestoOS.UI.RTextBox txtLogo;
+        private RestoOS.UI.RLabel lblLogo;
+        private RestoOS.UI.RTextBox txtCurrency;
+        private RestoOS.UI.RLabel lblCurrency;
+        private RestoOS.UI.RTextBox txtPhone;
+        private RestoOS.UI.RLabel lblPhone;
+        private RestoOS.UI.RTextBox txtAddress;
+        private RestoOS.UI.RLabel lblAddress;
+        private RestoOS.UI.RTextBox txtName;
+        private RestoOS.UI.RLabel lblName;
+        private RestoOS.UI.RLabel lblSubtitle;
+        private RestoOS.UI.RPanel header;
+        private RestoOS.UI.RBadge badgeAdmin;
+        private RestoOS.UI.RLabel lblTitle;
+        private RestoOS.Shell.ShellTopBar topBar;
+        private RestoOS.Shell.ShellSidebar sidebar;
     }
 }

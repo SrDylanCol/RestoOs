@@ -1,4 +1,4 @@
-﻿namespace app_escritorio.Forms
+﻿namespace RestoOS.Forms
 {
     partial class ModulesForm
     {
@@ -15,25 +15,25 @@
 
         private void InitializeComponent()
         {
-            this.root = new app_escritorio.UI.RPanel();
-            this.flowFuturos = new app_escritorio.UI.RFlowPanel();
-            this.pnlDian = new app_escritorio.UI.RPanel();
-            this.lblDian = new app_escritorio.UI.RLabel();
-            this.lblFuturos = new app_escritorio.UI.RLabel();
-            this.flowCards = new app_escritorio.UI.RFlowPanel();
-            this.cardPos = new app_escritorio.Views.Modulos.ModuleCard();
-            this.cardSalon = new app_escritorio.Views.Modulos.ModuleCard();
-            this.cardMenu = new app_escritorio.Views.Modulos.ModuleCard();
-            this.cardKds = new app_escritorio.Views.Modulos.ModuleCard();
-            this.cardInventario = new app_escritorio.Views.Modulos.ModuleCard();
-            this.cardReservas = new app_escritorio.Views.Modulos.ModuleCard();
-            this.cardReportes = new app_escritorio.Views.Modulos.ModuleCard();
-            this.cardDelivery = new app_escritorio.Views.Modulos.ModuleCard();
-            this.lblSubtitle = new app_escritorio.UI.RLabel();
-            this.lblTitle = new app_escritorio.UI.RLabel();
-            this.lblOverline = new app_escritorio.UI.RLabel();
-            this.topBar = new app_escritorio.Shell.ShellTopBar();
-            this.sidebar = new app_escritorio.Shell.ShellSidebar();
+            this.root = new RestoOS.UI.RPanel();
+            this.flowFuturos = new RestoOS.UI.RFlowPanel();
+            this.pnlDian = new RestoOS.UI.RPanel();
+            this.lblDian = new RestoOS.UI.RLabel();
+            this.lblFuturos = new RestoOS.UI.RLabel();
+            this.flowCards = new RestoOS.UI.RFlowPanel();
+            this.cardPos = new RestoOS.Views.Modulos.ModuleCard();
+            this.cardSalon = new RestoOS.Views.Modulos.ModuleCard();
+            this.cardMenu = new RestoOS.Views.Modulos.ModuleCard();
+            this.cardKds = new RestoOS.Views.Modulos.ModuleCard();
+            this.cardInventario = new RestoOS.Views.Modulos.ModuleCard();
+            this.cardReservas = new RestoOS.Views.Modulos.ModuleCard();
+            this.cardReportes = new RestoOS.Views.Modulos.ModuleCard();
+            this.cardDelivery = new RestoOS.Views.Modulos.ModuleCard();
+            this.lblSubtitle = new RestoOS.UI.RLabel();
+            this.lblTitle = new RestoOS.UI.RLabel();
+            this.lblOverline = new RestoOS.UI.RLabel();
+            this.topBar = new RestoOS.Shell.ShellTopBar();
+            this.sidebar = new RestoOS.Shell.ShellSidebar();
             this.root.SuspendLayout();
             this.flowFuturos.SuspendLayout();
             this.pnlDian.SuspendLayout();
@@ -54,7 +54,7 @@
             this.root.Name = "root";
             this.root.Padding = new System.Windows.Forms.Padding(28);
             this.root.Size = new System.Drawing.Size(1100, 780);
-            this.root.Surface = app_escritorio.UI.SurfaceLevel.Surface;
+            this.root.Surface = RestoOS.UI.SurfaceLevel.Surface;
             this.root.TabIndex = 0;
             // 
             // flowFuturos
@@ -75,7 +75,7 @@
             this.pnlDian.Margin = new System.Windows.Forms.Padding(0, 0, 12, 12);
             this.pnlDian.Name = "pnlDian";
             this.pnlDian.Size = new System.Drawing.Size(340, 64);
-            this.pnlDian.Surface = app_escritorio.UI.SurfaceLevel.Container;
+            this.pnlDian.Surface = RestoOS.UI.SurfaceLevel.Container;
             this.pnlDian.TabIndex = 0;
             // 
             // lblDian
@@ -87,7 +87,7 @@
             this.lblDian.TabIndex = 0;
             this.lblDian.Text = "DIAN · Próximamente";
             this.lblDian.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.lblDian.TextStyle = app_escritorio.UI.TextStyle.Heading;
+            this.lblDian.TextStyle = RestoOS.UI.TextStyle.Heading;
             // 
             // lblFuturos
             // 
@@ -98,7 +98,7 @@
             this.lblFuturos.Size = new System.Drawing.Size(1044, 44);
             this.lblFuturos.TabIndex = 4;
             this.lblFuturos.Text = "Módulos futuros";
-            this.lblFuturos.TextStyle = app_escritorio.UI.TextStyle.Overline;
+            this.lblFuturos.TextStyle = RestoOS.UI.TextStyle.Overline;
             // 
             // flowCards
             // 
@@ -232,7 +232,7 @@
             this.lblSubtitle.Size = new System.Drawing.Size(1044, 22);
             this.lblSubtitle.TabIndex = 2;
             this.lblSubtitle.Text = "Activa solo lo que tu restaurante necesita hoy. Los módulos no disponibles se muestran como próximos pasos.";
-            this.lblSubtitle.TextStyle = app_escritorio.UI.TextStyle.Muted;
+            this.lblSubtitle.TextStyle = RestoOS.UI.TextStyle.Muted;
             // 
             // lblTitle
             // 
@@ -244,7 +244,7 @@
             this.lblTitle.TabIndex = 1;
             this.lblTitle.Text = "Escalabilidad";
             this.lblTitle.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.lblTitle.TextStyle = app_escritorio.UI.TextStyle.Hero;
+            this.lblTitle.TextStyle = RestoOS.UI.TextStyle.Hero;
             // 
             // lblOverline
             // 
@@ -254,7 +254,7 @@
             this.lblOverline.Size = new System.Drawing.Size(1044, 20);
             this.lblOverline.TabIndex = 0;
             this.lblOverline.Text = "Módulos";
-            this.lblOverline.TextStyle = app_escritorio.UI.TextStyle.Overline;
+            this.lblOverline.TextStyle = RestoOS.UI.TextStyle.Overline;
             // 
             // topBar
             // 
@@ -298,24 +298,24 @@
 
         #endregion
 
-        private app_escritorio.UI.RPanel root;
-        private app_escritorio.UI.RFlowPanel flowFuturos;
-        private app_escritorio.UI.RPanel pnlDian;
-        private app_escritorio.UI.RLabel lblDian;
-        private app_escritorio.UI.RLabel lblFuturos;
-        private app_escritorio.UI.RFlowPanel flowCards;
-        private app_escritorio.Views.Modulos.ModuleCard cardPos;
-        private app_escritorio.Views.Modulos.ModuleCard cardSalon;
-        private app_escritorio.Views.Modulos.ModuleCard cardMenu;
-        private app_escritorio.Views.Modulos.ModuleCard cardKds;
-        private app_escritorio.Views.Modulos.ModuleCard cardInventario;
-        private app_escritorio.Views.Modulos.ModuleCard cardReservas;
-        private app_escritorio.Views.Modulos.ModuleCard cardReportes;
-        private app_escritorio.Views.Modulos.ModuleCard cardDelivery;
-        private app_escritorio.UI.RLabel lblSubtitle;
-        private app_escritorio.UI.RLabel lblTitle;
-        private app_escritorio.UI.RLabel lblOverline;
-        private app_escritorio.Shell.ShellTopBar topBar;
-        private app_escritorio.Shell.ShellSidebar sidebar;
+        private RestoOS.UI.RPanel root;
+        private RestoOS.UI.RFlowPanel flowFuturos;
+        private RestoOS.UI.RPanel pnlDian;
+        private RestoOS.UI.RLabel lblDian;
+        private RestoOS.UI.RLabel lblFuturos;
+        private RestoOS.UI.RFlowPanel flowCards;
+        private RestoOS.Views.Modulos.ModuleCard cardPos;
+        private RestoOS.Views.Modulos.ModuleCard cardSalon;
+        private RestoOS.Views.Modulos.ModuleCard cardMenu;
+        private RestoOS.Views.Modulos.ModuleCard cardKds;
+        private RestoOS.Views.Modulos.ModuleCard cardInventario;
+        private RestoOS.Views.Modulos.ModuleCard cardReservas;
+        private RestoOS.Views.Modulos.ModuleCard cardReportes;
+        private RestoOS.Views.Modulos.ModuleCard cardDelivery;
+        private RestoOS.UI.RLabel lblSubtitle;
+        private RestoOS.UI.RLabel lblTitle;
+        private RestoOS.UI.RLabel lblOverline;
+        private RestoOS.Shell.ShellTopBar topBar;
+        private RestoOS.Shell.ShellSidebar sidebar;
     }
 }

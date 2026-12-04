@@ -1,7 +1,7 @@
 ﻿using System;
 using System.Windows.Forms;
 
-namespace app_escritorio.Shell
+namespace RestoOS.Shell
 {
     /// <summary>
     /// Barra superior (reloj, ruta, rol, "Cambiar perfil"), igual a la de MainWindow.xaml de WPF.

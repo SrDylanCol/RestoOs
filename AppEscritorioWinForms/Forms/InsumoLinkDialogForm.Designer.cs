@@ -1,4 +1,4 @@
-﻿namespace app_escritorio.Forms
+﻿namespace RestoOS.Forms
 {
     partial class InsumoLinkDialogForm
     {
@@ -15,16 +15,16 @@
 
         private void InitializeComponent()
         {
-            this.root = new app_escritorio.UI.RPanel();
-            this.btnSave = new app_escritorio.UI.RButton();
-            this.btnCancel = new app_escritorio.UI.RButton();
-            this.cmbUnidad = new app_escritorio.UI.RComboBox();
-            this.lblUnidad = new app_escritorio.UI.RLabel();
-            this.txtCantidad = new app_escritorio.UI.RTextBox();
-            this.lblCantidad = new app_escritorio.UI.RLabel();
-            this.cmbInsumo = new app_escritorio.UI.RComboBox();
-            this.lblInsumo = new app_escritorio.UI.RLabel();
-            this.lblTitle = new app_escritorio.UI.RLabel();
+            this.root = new RestoOS.UI.RPanel();
+            this.btnSave = new RestoOS.UI.RButton();
+            this.btnCancel = new RestoOS.UI.RButton();
+            this.cmbUnidad = new RestoOS.UI.RComboBox();
+            this.lblUnidad = new RestoOS.UI.RLabel();
+            this.txtCantidad = new RestoOS.UI.RTextBox();
+            this.lblCantidad = new RestoOS.UI.RLabel();
+            this.cmbInsumo = new RestoOS.UI.RComboBox();
+            this.lblInsumo = new RestoOS.UI.RLabel();
+            this.lblTitle = new RestoOS.UI.RLabel();
             this.root.SuspendLayout();
             this.SuspendLayout();
             // 
@@ -43,7 +43,7 @@
             this.root.Location = new System.Drawing.Point(0, 0);
             this.root.Name = "root";
             this.root.Size = new System.Drawing.Size(444, 284);
-            this.root.Surface = app_escritorio.UI.SurfaceLevel.Surface;
+            this.root.Surface = RestoOS.UI.SurfaceLevel.Surface;
             this.root.TabIndex = 0;
             // 
             // btnSave
@@ -53,7 +53,7 @@
             this.btnSave.Size = new System.Drawing.Size(110, 40);
             this.btnSave.TabIndex = 3;
             this.btnSave.Text = "Vincular";
-            this.btnSave.Variant = app_escritorio.UI.ButtonVariant.Primary;
+            this.btnSave.Variant = RestoOS.UI.ButtonVariant.Primary;
             this.btnSave.Click += new System.EventHandler(this.BtnSave_Click);
             // 
             // btnCancel
@@ -64,7 +64,7 @@
             this.btnCancel.Size = new System.Drawing.Size(110, 40);
             this.btnCancel.TabIndex = 4;
             this.btnCancel.Text = "Cancelar";
-            this.btnCancel.Variant = app_escritorio.UI.ButtonVariant.Secondary;
+            this.btnCancel.Variant = RestoOS.UI.ButtonVariant.Secondary;
             // 
             // cmbUnidad
             // 
@@ -87,7 +87,7 @@
             this.lblUnidad.Size = new System.Drawing.Size(194, 20);
             this.lblUnidad.TabIndex = 62;
             this.lblUnidad.Text = "Unidad";
-            this.lblUnidad.TextStyle = app_escritorio.UI.TextStyle.Muted;
+            this.lblUnidad.TextStyle = RestoOS.UI.TextStyle.Muted;
             // 
             // txtCantidad
             // 
@@ -104,7 +104,7 @@
             this.lblCantidad.Size = new System.Drawing.Size(194, 20);
             this.lblCantidad.TabIndex = 61;
             this.lblCantidad.Text = "Cantidad por plato *";
-            this.lblCantidad.TextStyle = app_escritorio.UI.TextStyle.Muted;
+            this.lblCantidad.TextStyle = RestoOS.UI.TextStyle.Muted;
             // 
             // cmbInsumo
             // 
@@ -134,7 +134,7 @@
             this.lblInsumo.Size = new System.Drawing.Size(400, 20);
             this.lblInsumo.TabIndex = 60;
             this.lblInsumo.Text = "Insumo del almacén *";
-            this.lblInsumo.TextStyle = app_escritorio.UI.TextStyle.Muted;
+            this.lblInsumo.TextStyle = RestoOS.UI.TextStyle.Muted;
             // 
             // lblTitle
             // 
@@ -143,7 +143,7 @@
             this.lblTitle.Size = new System.Drawing.Size(400, 36);
             this.lblTitle.TabIndex = 50;
             this.lblTitle.Text = "Vincular insumo";
-            this.lblTitle.TextStyle = app_escritorio.UI.TextStyle.Display;
+            this.lblTitle.TextStyle = RestoOS.UI.TextStyle.Display;
             // 
             // InsumoLinkDialogForm
             // 
@@ -161,15 +161,15 @@
 
         #endregion
 
-        private app_escritorio.UI.RPanel root;
-        private app_escritorio.UI.RButton btnSave;
-        private app_escritorio.UI.RButton btnCancel;
-        private app_escritorio.UI.RComboBox cmbUnidad;
-        private app_escritorio.UI.RLabel lblUnidad;
-        private app_escritorio.UI.RTextBox txtCantidad;
-        private app_escritorio.UI.RLabel lblCantidad;
-        private app_escritorio.UI.RComboBox cmbInsumo;
-        private app_escritorio.UI.RLabel lblInsumo;
-        private app_escritorio.UI.RLabel lblTitle;
+        private RestoOS.UI.RPanel root;
+        private RestoOS.UI.RButton btnSave;
+        private RestoOS.UI.RButton btnCancel;
+        private RestoOS.UI.RComboBox cmbUnidad;
+        private RestoOS.UI.RLabel lblUnidad;
+        private RestoOS.UI.RTextBox txtCantidad;
+        private RestoOS.UI.RLabel lblCantidad;
+        private RestoOS.UI.RComboBox cmbInsumo;
+        private RestoOS.UI.RLabel lblInsumo;
+        private RestoOS.UI.RLabel lblTitle;
     }
 }

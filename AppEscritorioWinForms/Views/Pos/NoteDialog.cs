@@ -1,8 +1,8 @@
 ﻿using System;
 using System.Windows.Forms;
-using app_escritorio.UI;
+using RestoOS.UI;
 
-namespace app_escritorio.Views.Pos
+namespace RestoOS.Views.Pos
 {
     /// <summary>Nota por ítem ("sin cebolla", "término medio"), igual a NoteWindow de WPF.</summary>
     public partial class NoteDialog : RDialogForm

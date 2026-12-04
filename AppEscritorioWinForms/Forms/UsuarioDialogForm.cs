@@ -2,10 +2,10 @@ using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Windows.Forms;
-using app_escritorio.Data;
-using app_escritorio.UI;
+using RestoOS.Data;
+using RestoOS.UI;
 
-namespace app_escritorio.Forms
+namespace RestoOS.Forms
 {
     /// <summary>
     /// Alta y edición de un usuario de dbo.Usuario (nombre, rol y PIN).

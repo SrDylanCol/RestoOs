@@ -1,4 +1,4 @@
-﻿namespace app_escritorio.Forms
+﻿namespace RestoOS.Forms
 {
     partial class CategoriasDialogForm
     {
@@ -15,18 +15,18 @@
 
         private void InitializeComponent()
         {
-            this.root = new app_escritorio.UI.RPanel();
-            this.btnListo = new app_escritorio.UI.RButton();
-            this.btnAgregar = new app_escritorio.UI.RButton();
-            this.txtNueva = new app_escritorio.UI.RTextBox();
-            this.btnQuitar = new app_escritorio.UI.RButton();
-            this.btnBajar = new app_escritorio.UI.RButton();
-            this.btnSubir = new app_escritorio.UI.RButton();
-            this.grid = new app_escritorio.UI.RDataGridView();
+            this.root = new RestoOS.UI.RPanel();
+            this.btnListo = new RestoOS.UI.RButton();
+            this.btnAgregar = new RestoOS.UI.RButton();
+            this.txtNueva = new RestoOS.UI.RTextBox();
+            this.btnQuitar = new RestoOS.UI.RButton();
+            this.btnBajar = new RestoOS.UI.RButton();
+            this.btnSubir = new RestoOS.UI.RButton();
+            this.grid = new RestoOS.UI.RDataGridView();
             this.colNombre = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.colPlatos = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.lblSub = new app_escritorio.UI.RLabel();
-            this.lblTitle = new app_escritorio.UI.RLabel();
+            this.lblSub = new RestoOS.UI.RLabel();
+            this.lblTitle = new RestoOS.UI.RLabel();
             this.root.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.grid)).BeginInit();
             this.SuspendLayout();
@@ -46,7 +46,7 @@
             this.root.Location = new System.Drawing.Point(0, 0);
             this.root.Name = "root";
             this.root.Size = new System.Drawing.Size(420, 454);
-            this.root.Surface = app_escritorio.UI.SurfaceLevel.Surface;
+            this.root.Surface = RestoOS.UI.SurfaceLevel.Surface;
             this.root.TabIndex = 0;
             // 
             // btnListo
@@ -65,7 +65,7 @@
             this.btnAgregar.Size = new System.Drawing.Size(82, 40);
             this.btnAgregar.TabIndex = 5;
             this.btnAgregar.Text = "Agregar";
-            this.btnAgregar.Variant = app_escritorio.UI.ButtonVariant.Primary;
+            this.btnAgregar.Variant = RestoOS.UI.ButtonVariant.Primary;
             this.btnAgregar.Click += new System.EventHandler(this.BtnAgregar_Click);
             // 
             // txtNueva
@@ -84,7 +84,7 @@
             this.btnQuitar.Size = new System.Drawing.Size(70, 36);
             this.btnQuitar.TabIndex = 3;
             this.btnQuitar.Text = "Eliminar";
-            this.btnQuitar.Variant = app_escritorio.UI.ButtonVariant.Danger;
+            this.btnQuitar.Variant = RestoOS.UI.ButtonVariant.Danger;
             this.btnQuitar.Click += new System.EventHandler(this.BtnQuitar_Click);
             // 
             // btnBajar
@@ -95,7 +95,7 @@
             this.btnBajar.Size = new System.Drawing.Size(70, 36);
             this.btnBajar.TabIndex = 2;
             this.btnBajar.Text = "▼  Bajar";
-            this.btnBajar.Variant = app_escritorio.UI.ButtonVariant.Secondary;
+            this.btnBajar.Variant = RestoOS.UI.ButtonVariant.Secondary;
             this.btnBajar.Click += new System.EventHandler(this.BtnBajar_Click);
             // 
             // btnSubir
@@ -106,7 +106,7 @@
             this.btnSubir.Size = new System.Drawing.Size(70, 36);
             this.btnSubir.TabIndex = 1;
             this.btnSubir.Text = "▲  Subir";
-            this.btnSubir.Variant = app_escritorio.UI.ButtonVariant.Secondary;
+            this.btnSubir.Variant = RestoOS.UI.ButtonVariant.Secondary;
             this.btnSubir.Click += new System.EventHandler(this.BtnSubir_Click);
             // 
             // grid
@@ -139,7 +139,7 @@
             this.lblSub.Size = new System.Drawing.Size(376, 20);
             this.lblSub.TabIndex = 51;
             this.lblSub.Text = "Ordena, agrega o elimina las categorías de la carta.";
-            this.lblSub.TextStyle = app_escritorio.UI.TextStyle.Muted;
+            this.lblSub.TextStyle = RestoOS.UI.TextStyle.Muted;
             // 
             // lblTitle
             // 
@@ -148,7 +148,7 @@
             this.lblTitle.Size = new System.Drawing.Size(376, 36);
             this.lblTitle.TabIndex = 50;
             this.lblTitle.Text = "Categorías";
-            this.lblTitle.TextStyle = app_escritorio.UI.TextStyle.Display;
+            this.lblTitle.TextStyle = RestoOS.UI.TextStyle.Display;
             // 
             // CategoriasDialogForm
             // 
@@ -167,17 +167,17 @@
 
         #endregion
 
-        private app_escritorio.UI.RPanel root;
-        private app_escritorio.UI.RButton btnListo;
-        private app_escritorio.UI.RButton btnAgregar;
-        private app_escritorio.UI.RTextBox txtNueva;
-        private app_escritorio.UI.RButton btnQuitar;
-        private app_escritorio.UI.RButton btnBajar;
-        private app_escritorio.UI.RButton btnSubir;
-        private app_escritorio.UI.RDataGridView grid;
+        private RestoOS.UI.RPanel root;
+        private RestoOS.UI.RButton btnListo;
+        private RestoOS.UI.RButton btnAgregar;
+        private RestoOS.UI.RTextBox txtNueva;
+        private RestoOS.UI.RButton btnQuitar;
+        private RestoOS.UI.RButton btnBajar;
+        private RestoOS.UI.RButton btnSubir;
+        private RestoOS.UI.RDataGridView grid;
         private System.Windows.Forms.DataGridViewTextBoxColumn colNombre;
         private System.Windows.Forms.DataGridViewTextBoxColumn colPlatos;
-        private app_escritorio.UI.RLabel lblSub;
-        private app_escritorio.UI.RLabel lblTitle;
+        private RestoOS.UI.RLabel lblSub;
+        private RestoOS.UI.RLabel lblTitle;
     }
 }

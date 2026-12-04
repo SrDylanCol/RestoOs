@@ -2,11 +2,11 @@
 using System.Collections.Generic;
 using System.Linq;
 using System.Windows.Forms;
-using app_escritorio.Models;
-using app_escritorio.UI;
-using app_escritorio.Views.Kds;
+using RestoOS.Models;
+using RestoOS.UI;
+using RestoOS.Views.Kds;
 
-namespace app_escritorio.Forms
+namespace RestoOS.Forms
 {
     /// <summary>
     /// Cocina KDS (migración de KdsView.xaml de WPF): tres columnas Nuevo → En preparación → Listo.

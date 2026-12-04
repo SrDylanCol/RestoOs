@@ -1,4 +1,4 @@
-﻿namespace app_escritorio.Views.Pos
+﻿namespace RestoOS.Views.Pos
 {
     partial class ProductTile
     {
@@ -15,9 +15,9 @@
 
         private void InitializeComponent()
         {
-            this.lblCategory = new app_escritorio.UI.RLabel();
-            this.lblName = new app_escritorio.UI.RLabel();
-            this.lblPrice = new app_escritorio.UI.RLabel();
+            this.lblCategory = new RestoOS.UI.RLabel();
+            this.lblName = new RestoOS.UI.RLabel();
+            this.lblPrice = new RestoOS.UI.RLabel();
             this.SuspendLayout();
             // 
             // lblCategory
@@ -27,7 +27,7 @@
             this.lblCategory.Size = new System.Drawing.Size(166, 16);
             this.lblCategory.TabIndex = 0;
             this.lblCategory.Text = "Categoría";
-            this.lblCategory.TextStyle = app_escritorio.UI.TextStyle.AccentSmall;
+            this.lblCategory.TextStyle = RestoOS.UI.TextStyle.AccentSmall;
             this.lblCategory.Click += new System.EventHandler(this.Part_Click);
             // 
             // lblName
@@ -37,7 +37,7 @@
             this.lblName.Size = new System.Drawing.Size(166, 40);
             this.lblName.TabIndex = 1;
             this.lblName.Text = "Nombre del producto";
-            this.lblName.TextStyle = app_escritorio.UI.TextStyle.BodyBold;
+            this.lblName.TextStyle = RestoOS.UI.TextStyle.BodyBold;
             this.lblName.Click += new System.EventHandler(this.Part_Click);
             // 
             // lblPrice
@@ -49,7 +49,7 @@
             this.lblPrice.TabIndex = 2;
             this.lblPrice.Text = "$ 0";
             this.lblPrice.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
-            this.lblPrice.TextStyle = app_escritorio.UI.TextStyle.Price;
+            this.lblPrice.TextStyle = RestoOS.UI.TextStyle.Price;
             this.lblPrice.Click += new System.EventHandler(this.Part_Click);
             // 
             // ProductTile
@@ -60,7 +60,7 @@
             this.Controls.Add(this.lblName);
             this.Controls.Add(this.lblCategory);
             this.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.HoverSurface = app_escritorio.UI.SurfaceLevel.Highest;
+            this.HoverSurface = RestoOS.UI.SurfaceLevel.Highest;
             this.Margin = new System.Windows.Forms.Padding(0, 0, 10, 10);
             this.Name = "ProductTile";
             this.Size = new System.Drawing.Size(190, 112);
@@ -70,8 +70,8 @@
 
         #endregion
 
-        private app_escritorio.UI.RLabel lblCategory;
-        private app_escritorio.UI.RLabel lblName;
-        private app_escritorio.UI.RLabel lblPrice;
+        private RestoOS.UI.RLabel lblCategory;
+        private RestoOS.UI.RLabel lblName;
+        private RestoOS.UI.RLabel lblPrice;
     }
 }

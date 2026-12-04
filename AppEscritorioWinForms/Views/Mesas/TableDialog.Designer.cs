@@ -1,4 +1,4 @@
-﻿namespace app_escritorio.Views.Mesas
+﻿namespace RestoOS.Views.Mesas
 {
     partial class TableDialog
     {
@@ -15,18 +15,18 @@
 
         private void InitializeComponent()
         {
-            this.root = new app_escritorio.UI.RPanel();
-            this.lblTitle = new app_escritorio.UI.RLabel();
-            this.lblName = new app_escritorio.UI.RLabel();
-            this.txtName = new app_escritorio.UI.RTextBox();
-            this.lblSector = new app_escritorio.UI.RLabel();
-            this.cmbSector = new app_escritorio.UI.RComboBox();
-            this.lblCapacity = new app_escritorio.UI.RLabel();
-            this.cmbCapacity = new app_escritorio.UI.RComboBox();
-            this.lblStatus = new app_escritorio.UI.RLabel();
-            this.cmbStatus = new app_escritorio.UI.RComboBox();
-            this.btnCancel = new app_escritorio.UI.RButton();
-            this.btnSave = new app_escritorio.UI.RButton();
+            this.root = new RestoOS.UI.RPanel();
+            this.lblTitle = new RestoOS.UI.RLabel();
+            this.lblName = new RestoOS.UI.RLabel();
+            this.txtName = new RestoOS.UI.RTextBox();
+            this.lblSector = new RestoOS.UI.RLabel();
+            this.cmbSector = new RestoOS.UI.RComboBox();
+            this.lblCapacity = new RestoOS.UI.RLabel();
+            this.cmbCapacity = new RestoOS.UI.RComboBox();
+            this.lblStatus = new RestoOS.UI.RLabel();
+            this.cmbStatus = new RestoOS.UI.RComboBox();
+            this.btnCancel = new RestoOS.UI.RButton();
+            this.btnSave = new RestoOS.UI.RButton();
             this.root.SuspendLayout();
             this.SuspendLayout();
             // 
@@ -47,7 +47,7 @@
             this.root.Location = new System.Drawing.Point(0, 0);
             this.root.Name = "root";
             this.root.Size = new System.Drawing.Size(444, 432);
-            this.root.Surface = app_escritorio.UI.SurfaceLevel.Surface;
+            this.root.Surface = RestoOS.UI.SurfaceLevel.Surface;
             this.root.TabIndex = 0;
             // 
             // lblTitle
@@ -57,7 +57,7 @@
             this.lblTitle.Size = new System.Drawing.Size(400, 36);
             this.lblTitle.TabIndex = 20;
             this.lblTitle.Text = "Nueva mesa";
-            this.lblTitle.TextStyle = app_escritorio.UI.TextStyle.Display;
+            this.lblTitle.TextStyle = RestoOS.UI.TextStyle.Display;
             // 
             // lblName
             // 
@@ -66,7 +66,7 @@
             this.lblName.Size = new System.Drawing.Size(400, 20);
             this.lblName.TabIndex = 21;
             this.lblName.Text = "Nombre *";
-            this.lblName.TextStyle = app_escritorio.UI.TextStyle.Muted;
+            this.lblName.TextStyle = RestoOS.UI.TextStyle.Muted;
             // 
             // txtName
             // 
@@ -83,7 +83,7 @@
             this.lblSector.Size = new System.Drawing.Size(400, 20);
             this.lblSector.TabIndex = 22;
             this.lblSector.Text = "Salón";
-            this.lblSector.TextStyle = app_escritorio.UI.TextStyle.Muted;
+            this.lblSector.TextStyle = RestoOS.UI.TextStyle.Muted;
             // 
             // cmbSector
             // 
@@ -104,7 +104,7 @@
             this.lblCapacity.Size = new System.Drawing.Size(400, 20);
             this.lblCapacity.TabIndex = 23;
             this.lblCapacity.Text = "Capacidad";
-            this.lblCapacity.TextStyle = app_escritorio.UI.TextStyle.Muted;
+            this.lblCapacity.TextStyle = RestoOS.UI.TextStyle.Muted;
             // 
             // cmbCapacity
             // 
@@ -127,7 +127,7 @@
             this.lblStatus.Size = new System.Drawing.Size(400, 20);
             this.lblStatus.TabIndex = 24;
             this.lblStatus.Text = "Estado inicial";
-            this.lblStatus.TextStyle = app_escritorio.UI.TextStyle.Muted;
+            this.lblStatus.TextStyle = RestoOS.UI.TextStyle.Muted;
             // 
             // cmbStatus
             // 
@@ -150,7 +150,7 @@
             this.btnCancel.Size = new System.Drawing.Size(110, 40);
             this.btnCancel.TabIndex = 5;
             this.btnCancel.Text = "Cancelar";
-            this.btnCancel.Variant = app_escritorio.UI.ButtonVariant.Secondary;
+            this.btnCancel.Variant = RestoOS.UI.ButtonVariant.Secondary;
             // 
             // btnSave
             // 
@@ -177,17 +177,17 @@
 
         #endregion
 
-        private app_escritorio.UI.RPanel root;
-        private app_escritorio.UI.RLabel lblTitle;
-        private app_escritorio.UI.RLabel lblName;
-        private app_escritorio.UI.RTextBox txtName;
-        private app_escritorio.UI.RLabel lblSector;
-        private app_escritorio.UI.RComboBox cmbSector;
-        private app_escritorio.UI.RLabel lblCapacity;
-        private app_escritorio.UI.RComboBox cmbCapacity;
-        private app_escritorio.UI.RLabel lblStatus;
-        private app_escritorio.UI.RComboBox cmbStatus;
-        private app_escritorio.UI.RButton btnCancel;
-        private app_escritorio.UI.RButton btnSave;
+        private RestoOS.UI.RPanel root;
+        private RestoOS.UI.RLabel lblTitle;
+        private RestoOS.UI.RLabel lblName;
+        private RestoOS.UI.RTextBox txtName;
+        private RestoOS.UI.RLabel lblSector;
+        private RestoOS.UI.RComboBox cmbSector;
+        private RestoOS.UI.RLabel lblCapacity;
+        private RestoOS.UI.RComboBox cmbCapacity;
+        private RestoOS.UI.RLabel lblStatus;
+        private RestoOS.UI.RComboBox cmbStatus;
+        private RestoOS.UI.RButton btnCancel;
+        private RestoOS.UI.RButton btnSave;
     }
 }

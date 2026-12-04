@@ -1,9 +1,9 @@
 ﻿using System;
 using System.ComponentModel;
-using app_escritorio.Forms;
-using app_escritorio.UI;
+using RestoOS.Forms;
+using RestoOS.UI;
 
-namespace app_escritorio.Views.Pos
+namespace RestoOS.Views.Pos
 {
     /// <summary>Línea del ticket (nombre, precio c/u, nota, − cantidad +, ×, total y botón Nota), como en WPF.</summary>
     [ToolboxItem(false)]

@@ -5,10 +5,10 @@ using System.Drawing;
 using System.Drawing.Drawing2D;
 using System.IO;
 using System.Windows.Forms;
-using app_escritorio.UI;
-using app_escritorio.Utils;
+using RestoOS.UI;
+using RestoOS.Utils;
 
-namespace app_escritorio.Views.Carta
+namespace RestoOS.Views.Carta
 {
     /// <summary>
     /// Foto del plato (recortada para llenar, con esquinas superiores redondeadas) y las etiquetas encima:

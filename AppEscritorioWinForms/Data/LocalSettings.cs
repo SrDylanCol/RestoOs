@@ -1,7 +1,7 @@
 ﻿using System;
 using System.IO;
 
-namespace app_escritorio.Data
+namespace RestoOS.Data
 {
     /// <summary>
     /// Datos del negocio (tabla Configuracion, una sola fila).

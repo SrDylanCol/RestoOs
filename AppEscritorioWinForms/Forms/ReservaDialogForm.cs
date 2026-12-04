@@ -1,11 +1,11 @@
 ﻿using System;
 using System.Globalization;
 using System.Windows.Forms;
-using app_escritorio.Data;
-using app_escritorio.Models;
-using app_escritorio.UI;
+using RestoOS.Data;
+using RestoOS.Models;
+using RestoOS.UI;
 
-namespace app_escritorio.Forms
+namespace RestoOS.Forms
 {
     /// <summary>Crear o editar una reserva.</summary>
     public partial class ReservaDialogForm : RDialogForm

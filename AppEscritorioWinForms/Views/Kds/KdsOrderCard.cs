@@ -2,11 +2,11 @@
 using System.ComponentModel;
 using System.Drawing;
 using System.Windows.Forms;
-using app_escritorio.Models;
-using app_escritorio.UI;
-using app_escritorio.Utils;
+using RestoOS.Models;
+using RestoOS.UI;
+using RestoOS.Utils;
 
-namespace app_escritorio.Views.Kds
+namespace RestoOS.Views.Kds
 {
     /// <summary>
     /// Tarjeta de pedido del KDS: mesa, tiempo transcurrido, platos con notas y botones para mover de columna.

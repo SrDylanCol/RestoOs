@@ -1,9 +1,9 @@
 ﻿using System;
 using System.Drawing;
 using System.Windows.Forms;
-using app_escritorio.Utils;
+using RestoOS.Utils;
 
-namespace app_escritorio.Forms
+namespace RestoOS.Forms
 {
     partial class OrderHistoryForm
     {
@@ -38,7 +38,7 @@ namespace app_escritorio.Forms
             // 
             this.header.Dock = System.Windows.Forms.DockStyle.Top;
             this.header.Height = 68;
-            this.header.BackColor = app_escritorio.Utils.Theme.BackgroundMedium;
+            this.header.BackColor = RestoOS.Utils.Theme.BackgroundMedium;
             this.header.Padding = new System.Windows.Forms.Padding(14);
             this.header.Controls.Add(this.summary);
             // 
@@ -46,8 +46,8 @@ namespace app_escritorio.Forms
             // 
             this.summary.Dock = System.Windows.Forms.DockStyle.Fill;
             this.summary.Text = "";
-            this.summary.Font = app_escritorio.Utils.Theme.FontTitle;
-            this.summary.ForeColor = app_escritorio.Utils.Theme.TextPrimary;
+            this.summary.Font = RestoOS.Utils.Theme.FontTitle;
+            this.summary.ForeColor = RestoOS.Utils.Theme.TextPrimary;
             this.summary.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             // 
             // list
@@ -56,8 +56,8 @@ namespace app_escritorio.Forms
             this.list.View = System.Windows.Forms.View.Details;
             this.list.FullRowSelect = true;
             this.list.GridLines = true;
-            this.list.BackColor = app_escritorio.Utils.Theme.BackgroundDark;
-            this.list.ForeColor = app_escritorio.Utils.Theme.TextPrimary;
+            this.list.BackColor = RestoOS.Utils.Theme.BackgroundDark;
+            this.list.ForeColor = RestoOS.Utils.Theme.TextPrimary;
             this.list.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.list.Columns.Add("Fecha", 145);
             this.list.Columns.Add("Cajero", 180);
@@ -70,7 +70,7 @@ namespace app_escritorio.Forms
             // 
             this.footer.Dock = System.Windows.Forms.DockStyle.Bottom;
             this.footer.Height = 62;
-            this.footer.BackColor = app_escritorio.Utils.Theme.BackgroundMedium;
+            this.footer.BackColor = RestoOS.Utils.Theme.BackgroundMedium;
             this.footer.Padding = new System.Windows.Forms.Padding(10);
             this.footer.Resize += new System.EventHandler(this.Footer_Resize);
             this.footer.Controls.Add(this.close);
@@ -81,10 +81,10 @@ namespace app_escritorio.Forms
             this.refresh.Text = "Actualizar";
             this.refresh.Width = 110;
             this.refresh.Height = 38;
-            this.refresh.BackColor = app_escritorio.Utils.Theme.BackgroundLight;
+            this.refresh.BackColor = RestoOS.Utils.Theme.BackgroundLight;
             this.refresh.ForeColor = System.Drawing.Color.White;
             this.refresh.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.refresh.Font = app_escritorio.Utils.Theme.FontSmall;
+            this.refresh.Font = RestoOS.Utils.Theme.FontSmall;
             this.refresh.FlatAppearance.BorderSize = 0;
             this.refresh.Click += new System.EventHandler(this.RefreshButton_Click);
             // 
@@ -93,10 +93,10 @@ namespace app_escritorio.Forms
             this.close.Text = "Cerrar";
             this.close.Width = 110;
             this.close.Height = 38;
-            this.close.BackColor = app_escritorio.Utils.Theme.AccentPrimary;
+            this.close.BackColor = RestoOS.Utils.Theme.AccentPrimary;
             this.close.ForeColor = System.Drawing.Color.White;
             this.close.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.close.Font = app_escritorio.Utils.Theme.FontSmall;
+            this.close.Font = RestoOS.Utils.Theme.FontSmall;
             this.close.FlatAppearance.BorderSize = 0;
             this.close.Click += new System.EventHandler(this.CloseButton_Click);
             // 
@@ -106,8 +106,8 @@ namespace app_escritorio.Forms
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterParent;
             this.Size = new System.Drawing.Size(1050, 650);
             this.MinimumSize = new System.Drawing.Size(800, 500);
-            this.BackColor = app_escritorio.Utils.Theme.BackgroundDark;
-            this.ForeColor = app_escritorio.Utils.Theme.TextPrimary;
+            this.BackColor = RestoOS.Utils.Theme.BackgroundDark;
+            this.ForeColor = RestoOS.Utils.Theme.TextPrimary;
             this.ShowInTaskbar = false;
             this.Controls.Add(this.list);
             this.Controls.Add(this.footer);

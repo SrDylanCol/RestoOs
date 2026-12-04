@@ -1,4 +1,4 @@
-﻿namespace app_escritorio.Views.Pos
+﻿namespace RestoOS.Views.Pos
 {
     partial class CheckoutDialog
     {
@@ -15,33 +15,33 @@
 
         private void InitializeComponent()
         {
-            this.root = new app_escritorio.UI.RPanel();
-            this.lblTitle = new app_escritorio.UI.RLabel();
-            this.lblMesa = new app_escritorio.UI.RLabel();
-            this.cardTotal = new app_escritorio.UI.RPanel();
-            this.lblTotalCaption = new app_escritorio.UI.RLabel();
-            this.lblTotalValue = new app_escritorio.UI.RLabel();
-            this.btnCash = new app_escritorio.UI.RButton();
-            this.btnCard = new app_escritorio.UI.RButton();
+            this.root = new RestoOS.UI.RPanel();
+            this.lblTitle = new RestoOS.UI.RLabel();
+            this.lblMesa = new RestoOS.UI.RLabel();
+            this.cardTotal = new RestoOS.UI.RPanel();
+            this.lblTotalCaption = new RestoOS.UI.RLabel();
+            this.lblTotalValue = new RestoOS.UI.RLabel();
+            this.btnCash = new RestoOS.UI.RButton();
+            this.btnCard = new RestoOS.UI.RButton();
             this.numpad = new System.Windows.Forms.TableLayoutPanel();
-            this.btn7 = new app_escritorio.UI.RButton();
-            this.btn8 = new app_escritorio.UI.RButton();
-            this.btn9 = new app_escritorio.UI.RButton();
-            this.btn4 = new app_escritorio.UI.RButton();
-            this.btn5 = new app_escritorio.UI.RButton();
-            this.btn6 = new app_escritorio.UI.RButton();
-            this.btn1 = new app_escritorio.UI.RButton();
-            this.btn2 = new app_escritorio.UI.RButton();
-            this.btn3 = new app_escritorio.UI.RButton();
-            this.btnClear = new app_escritorio.UI.RButton();
-            this.btn0 = new app_escritorio.UI.RButton();
-            this.btnDot = new app_escritorio.UI.RButton();
-            this.lblPaidCaption = new app_escritorio.UI.RLabel();
-            this.txtPaid = new app_escritorio.UI.RTextBox();
-            this.lblChangeCaption = new app_escritorio.UI.RLabel();
-            this.lblChange = new app_escritorio.UI.RLabel();
-            this.btnFinish = new app_escritorio.UI.RButton();
-            this.btnCancel = new app_escritorio.UI.RButton();
+            this.btn7 = new RestoOS.UI.RButton();
+            this.btn8 = new RestoOS.UI.RButton();
+            this.btn9 = new RestoOS.UI.RButton();
+            this.btn4 = new RestoOS.UI.RButton();
+            this.btn5 = new RestoOS.UI.RButton();
+            this.btn6 = new RestoOS.UI.RButton();
+            this.btn1 = new RestoOS.UI.RButton();
+            this.btn2 = new RestoOS.UI.RButton();
+            this.btn3 = new RestoOS.UI.RButton();
+            this.btnClear = new RestoOS.UI.RButton();
+            this.btn0 = new RestoOS.UI.RButton();
+            this.btnDot = new RestoOS.UI.RButton();
+            this.lblPaidCaption = new RestoOS.UI.RLabel();
+            this.txtPaid = new RestoOS.UI.RTextBox();
+            this.lblChangeCaption = new RestoOS.UI.RLabel();
+            this.lblChange = new RestoOS.UI.RLabel();
+            this.btnFinish = new RestoOS.UI.RButton();
+            this.btnCancel = new RestoOS.UI.RButton();
             this.root.SuspendLayout();
             this.cardTotal.SuspendLayout();
             this.numpad.SuspendLayout();
@@ -65,7 +65,7 @@
             this.root.Location = new System.Drawing.Point(0, 0);
             this.root.Name = "root";
             this.root.Size = new System.Drawing.Size(484, 604);
-            this.root.Surface = app_escritorio.UI.SurfaceLevel.Surface;
+            this.root.Surface = RestoOS.UI.SurfaceLevel.Surface;
             this.root.TabIndex = 0;
             // 
             // lblTitle
@@ -75,7 +75,7 @@
             this.lblTitle.Size = new System.Drawing.Size(436, 36);
             this.lblTitle.TabIndex = 0;
             this.lblTitle.Text = "Cobro de venta";
-            this.lblTitle.TextStyle = app_escritorio.UI.TextStyle.Display;
+            this.lblTitle.TextStyle = RestoOS.UI.TextStyle.Display;
             // 
             // lblMesa
             // 
@@ -84,7 +84,7 @@
             this.lblMesa.Size = new System.Drawing.Size(436, 20);
             this.lblMesa.TabIndex = 1;
             this.lblMesa.Text = "Mesa no seleccionada";
-            this.lblMesa.TextStyle = app_escritorio.UI.TextStyle.Accent;
+            this.lblMesa.TextStyle = RestoOS.UI.TextStyle.Accent;
             // 
             // cardTotal
             // 
@@ -103,7 +103,7 @@
             this.lblTotalCaption.Size = new System.Drawing.Size(140, 20);
             this.lblTotalCaption.TabIndex = 0;
             this.lblTotalCaption.Text = "Total a cobrar";
-            this.lblTotalCaption.TextStyle = app_escritorio.UI.TextStyle.Muted;
+            this.lblTotalCaption.TextStyle = RestoOS.UI.TextStyle.Muted;
             // 
             // lblTotalValue
             // 
@@ -113,7 +113,7 @@
             this.lblTotalValue.TabIndex = 1;
             this.lblTotalValue.Text = "$ 0";
             this.lblTotalValue.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
-            this.lblTotalValue.TextStyle = app_escritorio.UI.TextStyle.TotalLarge;
+            this.lblTotalValue.TextStyle = RestoOS.UI.TextStyle.TotalLarge;
             // 
             // btnCash
             // 
@@ -123,7 +123,7 @@
             this.btnCash.Size = new System.Drawing.Size(120, 36);
             this.btnCash.TabIndex = 3;
             this.btnCash.Text = "Efectivo";
-            this.btnCash.Variant = app_escritorio.UI.ButtonVariant.Toggle;
+            this.btnCash.Variant = RestoOS.UI.ButtonVariant.Toggle;
             this.btnCash.Click += new System.EventHandler(this.BtnPaymentMode_Click);
             // 
             // btnCard
@@ -133,7 +133,7 @@
             this.btnCard.Size = new System.Drawing.Size(120, 36);
             this.btnCard.TabIndex = 4;
             this.btnCard.Text = "Tarjeta";
-            this.btnCard.Variant = app_escritorio.UI.ButtonVariant.Toggle;
+            this.btnCard.Variant = RestoOS.UI.ButtonVariant.Toggle;
             this.btnCard.Click += new System.EventHandler(this.BtnPaymentMode_Click);
             // 
             // numpad
@@ -173,7 +173,7 @@
             this.btn7.Size = new System.Drawing.Size(88, 52);
             this.btn7.TabIndex = 0;
             this.btn7.Text = "7";
-            this.btn7.Variant = app_escritorio.UI.ButtonVariant.Numpad;
+            this.btn7.Variant = RestoOS.UI.ButtonVariant.Numpad;
             this.btn7.Click += new System.EventHandler(this.Numpad_Click);
             // 
             // btn8
@@ -185,7 +185,7 @@
             this.btn8.Size = new System.Drawing.Size(88, 52);
             this.btn8.TabIndex = 1;
             this.btn8.Text = "8";
-            this.btn8.Variant = app_escritorio.UI.ButtonVariant.Numpad;
+            this.btn8.Variant = RestoOS.UI.ButtonVariant.Numpad;
             this.btn8.Click += new System.EventHandler(this.Numpad_Click);
             // 
             // btn9
@@ -197,7 +197,7 @@
             this.btn9.Size = new System.Drawing.Size(88, 52);
             this.btn9.TabIndex = 2;
             this.btn9.Text = "9";
-            this.btn9.Variant = app_escritorio.UI.ButtonVariant.Numpad;
+            this.btn9.Variant = RestoOS.UI.ButtonVariant.Numpad;
             this.btn9.Click += new System.EventHandler(this.Numpad_Click);
             // 
             // btn4
@@ -209,7 +209,7 @@
             this.btn4.Size = new System.Drawing.Size(88, 52);
             this.btn4.TabIndex = 3;
             this.btn4.Text = "4";
-            this.btn4.Variant = app_escritorio.UI.ButtonVariant.Numpad;
+            this.btn4.Variant = RestoOS.UI.ButtonVariant.Numpad;
             this.btn4.Click += new System.EventHandler(this.Numpad_Click);
             // 
             // btn5
@@ -221,7 +221,7 @@
             this.btn5.Size = new System.Drawing.Size(88, 52);
             this.btn5.TabIndex = 4;
             this.btn5.Text = "5";
-            this.btn5.Variant = app_escritorio.UI.ButtonVariant.Numpad;
+            this.btn5.Variant = RestoOS.UI.ButtonVariant.Numpad;
             this.btn5.Click += new System.EventHandler(this.Numpad_Click);
             // 
             // btn6
@@ -233,7 +233,7 @@
             this.btn6.Size = new System.Drawing.Size(88, 52);
             this.btn6.TabIndex = 5;
             this.btn6.Text = "6";
-            this.btn6.Variant = app_escritorio.UI.ButtonVariant.Numpad;
+            this.btn6.Variant = RestoOS.UI.ButtonVariant.Numpad;
             this.btn6.Click += new System.EventHandler(this.Numpad_Click);
             // 
             // btn1
@@ -245,7 +245,7 @@
             this.btn1.Size = new System.Drawing.Size(88, 52);
             this.btn1.TabIndex = 6;
             this.btn1.Text = "1";
-            this.btn1.Variant = app_escritorio.UI.ButtonVariant.Numpad;
+            this.btn1.Variant = RestoOS.UI.ButtonVariant.Numpad;
             this.btn1.Click += new System.EventHandler(this.Numpad_Click);
             // 
             // btn2
@@ -257,7 +257,7 @@
             this.btn2.Size = new System.Drawing.Size(88, 52);
             this.btn2.TabIndex = 7;
             this.btn2.Text = "2";
-            this.btn2.Variant = app_escritorio.UI.ButtonVariant.Numpad;
+            this.btn2.Variant = RestoOS.UI.ButtonVariant.Numpad;
             this.btn2.Click += new System.EventHandler(this.Numpad_Click);
             // 
             // btn3
@@ -269,7 +269,7 @@
             this.btn3.Size = new System.Drawing.Size(88, 52);
             this.btn3.TabIndex = 8;
             this.btn3.Text = "3";
-            this.btn3.Variant = app_escritorio.UI.ButtonVariant.Numpad;
+            this.btn3.Variant = RestoOS.UI.ButtonVariant.Numpad;
             this.btn3.Click += new System.EventHandler(this.Numpad_Click);
             // 
             // btnClear
@@ -281,7 +281,7 @@
             this.btnClear.Size = new System.Drawing.Size(88, 52);
             this.btnClear.TabIndex = 9;
             this.btnClear.Text = "C";
-            this.btnClear.Variant = app_escritorio.UI.ButtonVariant.Danger;
+            this.btnClear.Variant = RestoOS.UI.ButtonVariant.Danger;
             this.btnClear.Click += new System.EventHandler(this.Numpad_Click);
             // 
             // btn0
@@ -293,7 +293,7 @@
             this.btn0.Size = new System.Drawing.Size(88, 52);
             this.btn0.TabIndex = 10;
             this.btn0.Text = "0";
-            this.btn0.Variant = app_escritorio.UI.ButtonVariant.Numpad;
+            this.btn0.Variant = RestoOS.UI.ButtonVariant.Numpad;
             this.btn0.Click += new System.EventHandler(this.Numpad_Click);
             // 
             // btnDot
@@ -305,7 +305,7 @@
             this.btnDot.Size = new System.Drawing.Size(88, 52);
             this.btnDot.TabIndex = 11;
             this.btnDot.Text = ".";
-            this.btnDot.Variant = app_escritorio.UI.ButtonVariant.Numpad;
+            this.btnDot.Variant = RestoOS.UI.ButtonVariant.Numpad;
             this.btnDot.Click += new System.EventHandler(this.Numpad_Click);
             // 
             // lblPaidCaption
@@ -315,7 +315,7 @@
             this.lblPaidCaption.Size = new System.Drawing.Size(140, 18);
             this.lblPaidCaption.TabIndex = 6;
             this.lblPaidCaption.Text = "Monto recibido";
-            this.lblPaidCaption.TextStyle = app_escritorio.UI.TextStyle.Muted;
+            this.lblPaidCaption.TextStyle = RestoOS.UI.TextStyle.Muted;
             // 
             // txtPaid
             // 
@@ -336,7 +336,7 @@
             this.lblChangeCaption.Size = new System.Drawing.Size(140, 18);
             this.lblChangeCaption.TabIndex = 8;
             this.lblChangeCaption.Text = "Vuelto";
-            this.lblChangeCaption.TextStyle = app_escritorio.UI.TextStyle.Muted;
+            this.lblChangeCaption.TextStyle = RestoOS.UI.TextStyle.Muted;
             // 
             // lblChange
             // 
@@ -345,7 +345,7 @@
             this.lblChange.Size = new System.Drawing.Size(140, 36);
             this.lblChange.TabIndex = 9;
             this.lblChange.Text = "$ 0";
-            this.lblChange.TextStyle = app_escritorio.UI.TextStyle.Success;
+            this.lblChange.TextStyle = RestoOS.UI.TextStyle.Success;
             // 
             // btnFinish
             // 
@@ -354,7 +354,7 @@
             this.btnFinish.Size = new System.Drawing.Size(436, 52);
             this.btnFinish.TabIndex = 10;
             this.btnFinish.Text = "Finalizar pago";
-            this.btnFinish.Variant = app_escritorio.UI.ButtonVariant.Primary;
+            this.btnFinish.Variant = RestoOS.UI.ButtonVariant.Primary;
             this.btnFinish.Click += new System.EventHandler(this.BtnFinish_Click);
             // 
             // btnCancel
@@ -365,7 +365,7 @@
             this.btnCancel.Size = new System.Drawing.Size(436, 40);
             this.btnCancel.TabIndex = 11;
             this.btnCancel.Text = "Cancelar";
-            this.btnCancel.Variant = app_escritorio.UI.ButtonVariant.Secondary;
+            this.btnCancel.Variant = RestoOS.UI.ButtonVariant.Secondary;
             // 
             // CheckoutDialog
             // 
@@ -384,32 +384,32 @@
 
         #endregion
 
-        private app_escritorio.UI.RPanel root;
-        private app_escritorio.UI.RLabel lblTitle;
-        private app_escritorio.UI.RLabel lblMesa;
-        private app_escritorio.UI.RPanel cardTotal;
-        private app_escritorio.UI.RLabel lblTotalCaption;
-        private app_escritorio.UI.RLabel lblTotalValue;
-        private app_escritorio.UI.RButton btnCash;
-        private app_escritorio.UI.RButton btnCard;
+        private RestoOS.UI.RPanel root;
+        private RestoOS.UI.RLabel lblTitle;
+        private RestoOS.UI.RLabel lblMesa;
+        private RestoOS.UI.RPanel cardTotal;
+        private RestoOS.UI.RLabel lblTotalCaption;
+        private RestoOS.UI.RLabel lblTotalValue;
+        private RestoOS.UI.RButton btnCash;
+        private RestoOS.UI.RButton btnCard;
         private System.Windows.Forms.TableLayoutPanel numpad;
-        private app_escritorio.UI.RButton btn7;
-        private app_escritorio.UI.RButton btn8;
-        private app_escritorio.UI.RButton btn9;
-        private app_escritorio.UI.RButton btn4;
-        private app_escritorio.UI.RButton btn5;
-        private app_escritorio.UI.RButton btn6;
-        private app_escritorio.UI.RButton btn1;
-        private app_escritorio.UI.RButton btn2;
-        private app_escritorio.UI.RButton btn3;
-        private app_escritorio.UI.RButton btnClear;
-        private app_escritorio.UI.RButton btn0;
-        private app_escritorio.UI.RButton btnDot;
-        private app_escritorio.UI.RLabel lblPaidCaption;
-        private app_escritorio.UI.RTextBox txtPaid;
-        private app_escritorio.UI.RLabel lblChangeCaption;
-        private app_escritorio.UI.RLabel lblChange;
-        private app_escritorio.UI.RButton btnFinish;
-        private app_escritorio.UI.RButton btnCancel;
+        private RestoOS.UI.RButton btn7;
+        private RestoOS.UI.RButton btn8;
+        private RestoOS.UI.RButton btn9;
+        private RestoOS.UI.RButton btn4;
+        private RestoOS.UI.RButton btn5;
+        private RestoOS.UI.RButton btn6;
+        private RestoOS.UI.RButton btn1;
+        private RestoOS.UI.RButton btn2;
+        private RestoOS.UI.RButton btn3;
+        private RestoOS.UI.RButton btnClear;
+        private RestoOS.UI.RButton btn0;
+        private RestoOS.UI.RButton btnDot;
+        private RestoOS.UI.RLabel lblPaidCaption;
+        private RestoOS.UI.RTextBox txtPaid;
+        private RestoOS.UI.RLabel lblChangeCaption;
+        private RestoOS.UI.RLabel lblChange;
+        private RestoOS.UI.RButton btnFinish;
+        private RestoOS.UI.RButton btnCancel;
     }
 }

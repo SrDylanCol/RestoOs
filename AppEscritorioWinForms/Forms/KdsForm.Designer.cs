@@ -1,4 +1,4 @@
-﻿namespace app_escritorio.Forms
+﻿namespace RestoOS.Forms
 {
     partial class KdsForm
     {
@@ -16,41 +16,41 @@
         private void InitializeComponent()
         {
             components = new System.ComponentModel.Container();
-            root = new app_escritorio.UI.RPanel();
+            root = new RestoOS.UI.RPanel();
             layout = new TableLayoutPanel();
-            header = new app_escritorio.UI.RPanel();
-            pnlClock = new app_escritorio.UI.RPanel();
-            lblClock = new app_escritorio.UI.RLabel();
-            lblDemo = new app_escritorio.UI.RLabel();
-            cmbStation = new app_escritorio.UI.RComboBox();
-            pnlPending = new app_escritorio.UI.RPanel();
-            lblPending = new app_escritorio.UI.RLabel();
-            lblPendingDot = new app_escritorio.UI.RLabel();
-            lblTitle = new app_escritorio.UI.RLabel();
+            header = new RestoOS.UI.RPanel();
+            pnlClock = new RestoOS.UI.RPanel();
+            lblClock = new RestoOS.UI.RLabel();
+            lblDemo = new RestoOS.UI.RLabel();
+            cmbStation = new RestoOS.UI.RComboBox();
+            pnlPending = new RestoOS.UI.RPanel();
+            lblPending = new RestoOS.UI.RLabel();
+            lblPendingDot = new RestoOS.UI.RLabel();
+            lblTitle = new RestoOS.UI.RLabel();
             columns = new TableLayoutPanel();
-            colNuevo = new app_escritorio.UI.RPanel();
-            listNuevo = new app_escritorio.UI.RFlowPanel();
-            sampleNuevo = new app_escritorio.Views.Kds.KdsOrderCard();
-            headNuevo = new app_escritorio.UI.RPanel();
-            badgeNuevo = new app_escritorio.UI.RBadge();
-            lblNuevo = new app_escritorio.UI.RLabel();
-            dotNuevo = new app_escritorio.UI.RLabel();
-            colPrep = new app_escritorio.UI.RPanel();
-            listPrep = new app_escritorio.UI.RFlowPanel();
-            samplePrep = new app_escritorio.Views.Kds.KdsOrderCard();
-            headPrep = new app_escritorio.UI.RPanel();
-            badgePrep = new app_escritorio.UI.RBadge();
-            lblPrep = new app_escritorio.UI.RLabel();
-            dotPrep = new app_escritorio.UI.RLabel();
-            colListo = new app_escritorio.UI.RPanel();
-            listListo = new app_escritorio.UI.RFlowPanel();
-            sampleListo = new app_escritorio.Views.Kds.KdsOrderCard();
-            headListo = new app_escritorio.UI.RPanel();
-            badgeListo = new app_escritorio.UI.RBadge();
-            lblListo = new app_escritorio.UI.RLabel();
-            dotListo = new app_escritorio.UI.RLabel();
-            topBar = new app_escritorio.Shell.ShellTopBar();
-            sidebar = new app_escritorio.Shell.ShellSidebar();
+            colNuevo = new RestoOS.UI.RPanel();
+            listNuevo = new RestoOS.UI.RFlowPanel();
+            sampleNuevo = new RestoOS.Views.Kds.KdsOrderCard();
+            headNuevo = new RestoOS.UI.RPanel();
+            badgeNuevo = new RestoOS.UI.RBadge();
+            lblNuevo = new RestoOS.UI.RLabel();
+            dotNuevo = new RestoOS.UI.RLabel();
+            colPrep = new RestoOS.UI.RPanel();
+            listPrep = new RestoOS.UI.RFlowPanel();
+            samplePrep = new RestoOS.Views.Kds.KdsOrderCard();
+            headPrep = new RestoOS.UI.RPanel();
+            badgePrep = new RestoOS.UI.RBadge();
+            lblPrep = new RestoOS.UI.RLabel();
+            dotPrep = new RestoOS.UI.RLabel();
+            colListo = new RestoOS.UI.RPanel();
+            listListo = new RestoOS.UI.RFlowPanel();
+            sampleListo = new RestoOS.Views.Kds.KdsOrderCard();
+            headListo = new RestoOS.UI.RPanel();
+            badgeListo = new RestoOS.UI.RBadge();
+            lblListo = new RestoOS.UI.RLabel();
+            dotListo = new RestoOS.UI.RLabel();
+            topBar = new RestoOS.Shell.ShellTopBar();
+            sidebar = new RestoOS.Shell.ShellSidebar();
             clockTimer = new System.Windows.Forms.Timer(components);
             root.SuspendLayout();
             layout.SuspendLayout();
@@ -521,41 +521,41 @@
 
         #endregion
 
-        private app_escritorio.UI.RPanel root;
+        private RestoOS.UI.RPanel root;
         private System.Windows.Forms.TableLayoutPanel layout;
-        private app_escritorio.UI.RPanel header;
-        private app_escritorio.UI.RPanel pnlClock;
-        private app_escritorio.UI.RLabel lblClock;
-        private app_escritorio.UI.RLabel lblDemo;
-        private app_escritorio.UI.RComboBox cmbStation;
-        private app_escritorio.UI.RPanel pnlPending;
-        private app_escritorio.UI.RLabel lblPending;
-        private app_escritorio.UI.RLabel lblPendingDot;
-        private app_escritorio.UI.RLabel lblTitle;
+        private RestoOS.UI.RPanel header;
+        private RestoOS.UI.RPanel pnlClock;
+        private RestoOS.UI.RLabel lblClock;
+        private RestoOS.UI.RLabel lblDemo;
+        private RestoOS.UI.RComboBox cmbStation;
+        private RestoOS.UI.RPanel pnlPending;
+        private RestoOS.UI.RLabel lblPending;
+        private RestoOS.UI.RLabel lblPendingDot;
+        private RestoOS.UI.RLabel lblTitle;
         private System.Windows.Forms.TableLayoutPanel columns;
-        private app_escritorio.UI.RPanel colNuevo;
-        private app_escritorio.UI.RFlowPanel listNuevo;
-        private app_escritorio.Views.Kds.KdsOrderCard sampleNuevo;
-        private app_escritorio.UI.RPanel headNuevo;
-        private app_escritorio.UI.RBadge badgeNuevo;
-        private app_escritorio.UI.RLabel lblNuevo;
-        private app_escritorio.UI.RLabel dotNuevo;
-        private app_escritorio.UI.RPanel colPrep;
-        private app_escritorio.UI.RFlowPanel listPrep;
-        private app_escritorio.Views.Kds.KdsOrderCard samplePrep;
-        private app_escritorio.UI.RPanel headPrep;
-        private app_escritorio.UI.RBadge badgePrep;
-        private app_escritorio.UI.RLabel lblPrep;
-        private app_escritorio.UI.RLabel dotPrep;
-        private app_escritorio.UI.RPanel colListo;
-        private app_escritorio.UI.RFlowPanel listListo;
-        private app_escritorio.Views.Kds.KdsOrderCard sampleListo;
-        private app_escritorio.UI.RPanel headListo;
-        private app_escritorio.UI.RBadge badgeListo;
-        private app_escritorio.UI.RLabel lblListo;
-        private app_escritorio.UI.RLabel dotListo;
-        private app_escritorio.Shell.ShellTopBar topBar;
-        private app_escritorio.Shell.ShellSidebar sidebar;
+        private RestoOS.UI.RPanel colNuevo;
+        private RestoOS.UI.RFlowPanel listNuevo;
+        private RestoOS.Views.Kds.KdsOrderCard sampleNuevo;
+        private RestoOS.UI.RPanel headNuevo;
+        private RestoOS.UI.RBadge badgeNuevo;
+        private RestoOS.UI.RLabel lblNuevo;
+        private RestoOS.UI.RLabel dotNuevo;
+        private RestoOS.UI.RPanel colPrep;
+        private RestoOS.UI.RFlowPanel listPrep;
+        private RestoOS.Views.Kds.KdsOrderCard samplePrep;
+        private RestoOS.UI.RPanel headPrep;
+        private RestoOS.UI.RBadge badgePrep;
+        private RestoOS.UI.RLabel lblPrep;
+        private RestoOS.UI.RLabel dotPrep;
+        private RestoOS.UI.RPanel colListo;
+        private RestoOS.UI.RFlowPanel listListo;
+        private RestoOS.Views.Kds.KdsOrderCard sampleListo;
+        private RestoOS.UI.RPanel headListo;
+        private RestoOS.UI.RBadge badgeListo;
+        private RestoOS.UI.RLabel lblListo;
+        private RestoOS.UI.RLabel dotListo;
+        private RestoOS.Shell.ShellTopBar topBar;
+        private RestoOS.Shell.ShellSidebar sidebar;
         private System.Windows.Forms.Timer clockTimer;
     }
 }

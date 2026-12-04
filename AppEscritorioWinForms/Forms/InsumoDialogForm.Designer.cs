@@ -1,4 +1,4 @@
-﻿namespace app_escritorio.Forms
+﻿namespace RestoOS.Forms
 {
     partial class InsumoDialogForm
     {
@@ -15,22 +15,22 @@
 
         private void InitializeComponent()
         {
-            root = new app_escritorio.UI.RPanel();
-            btnSave = new app_escritorio.UI.RButton();
-            btnCancel = new app_escritorio.UI.RButton();
-            txtCost = new app_escritorio.UI.RTextBox();
-            lblCost = new app_escritorio.UI.RLabel();
-            txtMin = new app_escritorio.UI.RTextBox();
-            lblMin = new app_escritorio.UI.RLabel();
-            txtStock = new app_escritorio.UI.RTextBox();
-            lblStock = new app_escritorio.UI.RLabel();
-            cmbUnit = new app_escritorio.UI.RComboBox();
-            lblUnit = new app_escritorio.UI.RLabel();
-            cmbCategory = new app_escritorio.UI.RComboBox();
-            lblCategory = new app_escritorio.UI.RLabel();
-            txtName = new app_escritorio.UI.RTextBox();
-            lblName = new app_escritorio.UI.RLabel();
-            lblTitle = new app_escritorio.UI.RLabel();
+            root = new RestoOS.UI.RPanel();
+            btnSave = new RestoOS.UI.RButton();
+            btnCancel = new RestoOS.UI.RButton();
+            txtCost = new RestoOS.UI.RTextBox();
+            lblCost = new RestoOS.UI.RLabel();
+            txtMin = new RestoOS.UI.RTextBox();
+            lblMin = new RestoOS.UI.RLabel();
+            txtStock = new RestoOS.UI.RTextBox();
+            lblStock = new RestoOS.UI.RLabel();
+            cmbUnit = new RestoOS.UI.RComboBox();
+            lblUnit = new RestoOS.UI.RLabel();
+            cmbCategory = new RestoOS.UI.RComboBox();
+            lblCategory = new RestoOS.UI.RLabel();
+            txtName = new RestoOS.UI.RTextBox();
+            lblName = new RestoOS.UI.RLabel();
+            lblTitle = new RestoOS.UI.RLabel();
             root.SuspendLayout();
             SuspendLayout();
             // 
@@ -212,21 +212,21 @@
 
         #endregion
 
-        private app_escritorio.UI.RPanel root;
-        private app_escritorio.UI.RButton btnSave;
-        private app_escritorio.UI.RButton btnCancel;
-        private app_escritorio.UI.RTextBox txtCost;
-        private app_escritorio.UI.RLabel lblCost;
-        private app_escritorio.UI.RTextBox txtMin;
-        private app_escritorio.UI.RLabel lblMin;
-        private app_escritorio.UI.RTextBox txtStock;
-        private app_escritorio.UI.RLabel lblStock;
-        private app_escritorio.UI.RComboBox cmbUnit;
-        private app_escritorio.UI.RLabel lblUnit;
-        private app_escritorio.UI.RComboBox cmbCategory;
-        private app_escritorio.UI.RLabel lblCategory;
-        private app_escritorio.UI.RTextBox txtName;
-        private app_escritorio.UI.RLabel lblName;
-        private app_escritorio.UI.RLabel lblTitle;
+        private RestoOS.UI.RPanel root;
+        private RestoOS.UI.RButton btnSave;
+        private RestoOS.UI.RButton btnCancel;
+        private RestoOS.UI.RTextBox txtCost;
+        private RestoOS.UI.RLabel lblCost;
+        private RestoOS.UI.RTextBox txtMin;
+        private RestoOS.UI.RLabel lblMin;
+        private RestoOS.UI.RTextBox txtStock;
+        private RestoOS.UI.RLabel lblStock;
+        private RestoOS.UI.RComboBox cmbUnit;
+        private RestoOS.UI.RLabel lblUnit;
+        private RestoOS.UI.RComboBox cmbCategory;
+        private RestoOS.UI.RLabel lblCategory;
+        private RestoOS.UI.RTextBox txtName;
+        private RestoOS.UI.RLabel lblName;
+        private RestoOS.UI.RLabel lblTitle;
     }
 }

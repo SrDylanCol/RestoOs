@@ -33,7 +33,7 @@ Desktop/                                   ← raíz del repo (remote: MrDylanDe
 ├── requisitos-app-restaurante.md          ← spec de producto (§1–§13)
 ├── RestauranteGestor.sln / .slnx          ← solución (solo el proyecto WinForms)
 ├── Database/                              ← RestoOS_SQLServer.sql (crea la base) + ANALISIS_BD.md (diseño)
-└── AppEscritorioWinForms/                 ← app actual: "app escritorio" (WinForms .NET 8)
+└── AppEscritorioWinForms/                 ← app actual: proyecto RestoOS.csproj (WinForms .NET 8)
     ├── Program.cs                         ← Base de datos → Login → ShellForm; "Cambiar perfil" vuelve al login
     ├── Shell/
     │   ├── ShellForm                      ← ventana principal: sidebar + barra superior + contenido
@@ -209,8 +209,8 @@ y **SQL Server Express LocalDB** (se instala con ese workload; si no, desde el i
 Por consola:
 
 ```powershell
-dotnet build "AppEscritorioWinForms\app escritorio.csproj"
-dotnet run --project "AppEscritorioWinForms\app escritorio.csproj"
+dotnet build AppEscritorioWinForms\RestoOS.csproj
+dotnet run --project AppEscritorioWinForms\RestoOS.csproj
 ```
 
 > Para editar una sección: compilar una vez y abrir su Form en `Forms/` con doble clic (diseñador). Reglas para no romper el

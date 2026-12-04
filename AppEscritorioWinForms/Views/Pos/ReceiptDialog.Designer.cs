@@ -1,4 +1,4 @@
-﻿namespace app_escritorio.Views.Pos
+﻿namespace RestoOS.Views.Pos
 {
     partial class ReceiptDialog
     {
@@ -15,11 +15,11 @@
 
         private void InitializeComponent()
         {
-            this.root = new app_escritorio.UI.RPanel();
+            this.root = new RestoOS.UI.RPanel();
             this.paper = new System.Windows.Forms.Panel();
             this.txtReceipt = new System.Windows.Forms.TextBox();
-            this.btnClose = new app_escritorio.UI.RButton();
-            this.btnPrint = new app_escritorio.UI.RButton();
+            this.btnClose = new RestoOS.UI.RButton();
+            this.btnPrint = new RestoOS.UI.RButton();
             this.root.SuspendLayout();
             this.paper.SuspendLayout();
             this.SuspendLayout();
@@ -33,7 +33,7 @@
             this.root.Location = new System.Drawing.Point(0, 0);
             this.root.Name = "root";
             this.root.Size = new System.Drawing.Size(404, 584);
-            this.root.Surface = app_escritorio.UI.SurfaceLevel.Surface;
+            this.root.Surface = RestoOS.UI.SurfaceLevel.Surface;
             this.root.TabIndex = 0;
             // 
             // paper
@@ -70,7 +70,7 @@
             this.btnClose.Size = new System.Drawing.Size(100, 38);
             this.btnClose.TabIndex = 2;
             this.btnClose.Text = "Cerrar";
-            this.btnClose.Variant = app_escritorio.UI.ButtonVariant.Secondary;
+            this.btnClose.Variant = RestoOS.UI.ButtonVariant.Secondary;
             // 
             // btnPrint
             // 
@@ -98,10 +98,10 @@
 
         #endregion
 
-        private app_escritorio.UI.RPanel root;
+        private RestoOS.UI.RPanel root;
         private System.Windows.Forms.Panel paper;
         private System.Windows.Forms.TextBox txtReceipt;
-        private app_escritorio.UI.RButton btnClose;
-        private app_escritorio.UI.RButton btnPrint;
+        private RestoOS.UI.RButton btnClose;
+        private RestoOS.UI.RButton btnPrint;
     }
 }

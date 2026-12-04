@@ -1,11 +1,11 @@
 ﻿using System;
 using System.Collections.Generic;
 using System.Windows.Forms;
-using app_escritorio.Data;
-using app_escritorio.Forms;
-using app_escritorio.UI;
+using RestoOS.Data;
+using RestoOS.Forms;
+using RestoOS.UI;
 
-namespace app_escritorio.Shell
+namespace RestoOS.Shell
 {
     /// <summary>
     /// Ventana principal única (equivale a MainWindow de WPF): sidebar + barra superior + área de contenido.

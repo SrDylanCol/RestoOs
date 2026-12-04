@@ -5,7 +5,7 @@ using System.Drawing.Drawing2D;
 using System.Runtime.InteropServices;
 using System.Windows.Forms;
 
-namespace app_escritorio.UI
+namespace RestoOS.UI
 {
     /// <summary>Superficies de la paleta (equivalen a los brushes de App.xaml).</summary>
     public enum SurfaceLevel { Transparent, Surface, Lowest, Container, High, Highest }

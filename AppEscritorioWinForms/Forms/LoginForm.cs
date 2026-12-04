@@ -1,9 +1,9 @@
 ﻿using System;
 using System.Drawing;
 using System.Windows.Forms;
-using app_escritorio.Data;
+using RestoOS.Data;
 
-namespace app_escritorio.Forms
+namespace RestoOS.Forms
 {
     /// <summary>
     /// Elección de perfil. Ambos perfiles piden PIN (usuarios de la tabla Usuario):

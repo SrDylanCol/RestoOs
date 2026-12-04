@@ -1,4 +1,4 @@
-﻿namespace app_escritorio.Forms
+﻿namespace RestoOS.Forms
 {
     partial class MesasForm
     {
@@ -15,27 +15,27 @@
 
         private void InitializeComponent()
         {
-            this.root = new app_escritorio.UI.RPanel();
-            this.topBar = new app_escritorio.Shell.ShellTopBar();
-            this.sidebar = new app_escritorio.Shell.ShellSidebar();
+            this.root = new RestoOS.UI.RPanel();
+            this.topBar = new RestoOS.Shell.ShellTopBar();
+            this.sidebar = new RestoOS.Shell.ShellSidebar();
             this.leftLayout = new System.Windows.Forms.TableLayoutPanel();
             this.headerFlow = new System.Windows.Forms.FlowLayoutPanel();
-            this.lblTitle = new app_escritorio.UI.RLabel();
-            this.btnNew = new app_escritorio.UI.RButton();
-            this.cmbSector = new app_escritorio.UI.RComboBox();
-            this.flowTables = new app_escritorio.UI.RFlowPanel();
+            this.lblTitle = new RestoOS.UI.RLabel();
+            this.btnNew = new RestoOS.UI.RButton();
+            this.cmbSector = new RestoOS.UI.RComboBox();
+            this.flowTables = new RestoOS.UI.RFlowPanel();
             this.splitter = new System.Windows.Forms.Splitter();
-            this.detailPanel = new app_escritorio.UI.RPanel();
-            this.lblDetailTitle = new app_escritorio.UI.RLabel();
-            this.lblDetailName = new app_escritorio.UI.RLabel();
-            this.lblDetailStatus = new app_escritorio.UI.RLabel();
-            this.lblDetailInfo = new app_escritorio.UI.RLabel();
-            this.itemsCard = new app_escritorio.UI.RPanel();
-            this.lblDetailItems = new app_escritorio.UI.RLabel();
-            this.lblTotalCaption = new app_escritorio.UI.RLabel();
-            this.lblDetailTotal = new app_escritorio.UI.RLabel();
-            this.btnOpenPos = new app_escritorio.UI.RButton();
-            this.lblNote = new app_escritorio.UI.RLabel();
+            this.detailPanel = new RestoOS.UI.RPanel();
+            this.lblDetailTitle = new RestoOS.UI.RLabel();
+            this.lblDetailName = new RestoOS.UI.RLabel();
+            this.lblDetailStatus = new RestoOS.UI.RLabel();
+            this.lblDetailInfo = new RestoOS.UI.RLabel();
+            this.itemsCard = new RestoOS.UI.RPanel();
+            this.lblDetailItems = new RestoOS.UI.RLabel();
+            this.lblTotalCaption = new RestoOS.UI.RLabel();
+            this.lblDetailTotal = new RestoOS.UI.RLabel();
+            this.btnOpenPos = new RestoOS.UI.RButton();
+            this.lblNote = new RestoOS.UI.RLabel();
             this.root.SuspendLayout();
             this.leftLayout.SuspendLayout();
             this.headerFlow.SuspendLayout();
@@ -53,7 +53,7 @@
             this.root.Name = "root";
             this.root.Padding = new System.Windows.Forms.Padding(20);
             this.root.Size = new System.Drawing.Size(1100, 780);
-            this.root.Surface = app_escritorio.UI.SurfaceLevel.Surface;
+            this.root.Surface = RestoOS.UI.SurfaceLevel.Surface;
             this.root.TabIndex = 0;
             // 
             // leftLayout
@@ -92,7 +92,7 @@
             this.lblTitle.Name = "lblTitle";
             this.lblTitle.TabIndex = 0;
             this.lblTitle.Text = "Mesas y Salón";
-            this.lblTitle.TextStyle = app_escritorio.UI.TextStyle.Hero;
+            this.lblTitle.TextStyle = RestoOS.UI.TextStyle.Hero;
             // 
             // btnNew
             // 
@@ -168,7 +168,7 @@
             this.lblDetailTitle.Size = new System.Drawing.Size(324, 32);
             this.lblDetailTitle.TabIndex = 0;
             this.lblDetailTitle.Text = "Detalle de mesa";
-            this.lblDetailTitle.TextStyle = app_escritorio.UI.TextStyle.Title;
+            this.lblDetailTitle.TextStyle = RestoOS.UI.TextStyle.Title;
             // 
             // lblDetailName
             // 
@@ -179,7 +179,7 @@
             this.lblDetailName.Size = new System.Drawing.Size(324, 38);
             this.lblDetailName.TabIndex = 1;
             this.lblDetailName.Text = "Selecciona una mesa";
-            this.lblDetailName.TextStyle = app_escritorio.UI.TextStyle.TotalLarge;
+            this.lblDetailName.TextStyle = RestoOS.UI.TextStyle.TotalLarge;
             // 
             // lblDetailStatus
             // 
@@ -190,7 +190,7 @@
             this.lblDetailStatus.Size = new System.Drawing.Size(324, 20);
             this.lblDetailStatus.TabIndex = 2;
             this.lblDetailStatus.Text = "";
-            this.lblDetailStatus.TextStyle = app_escritorio.UI.TextStyle.BodyBold;
+            this.lblDetailStatus.TextStyle = RestoOS.UI.TextStyle.BodyBold;
             // 
             // lblDetailInfo
             // 
@@ -200,7 +200,7 @@
             this.lblDetailInfo.Size = new System.Drawing.Size(324, 20);
             this.lblDetailInfo.TabIndex = 3;
             this.lblDetailInfo.Text = "";
-            this.lblDetailInfo.TextStyle = app_escritorio.UI.TextStyle.Muted;
+            this.lblDetailInfo.TextStyle = RestoOS.UI.TextStyle.Muted;
             // 
             // itemsCard
             // 
@@ -211,7 +211,7 @@
             this.itemsCard.Name = "itemsCard";
             this.itemsCard.Padding = new System.Windows.Forms.Padding(14);
             this.itemsCard.Size = new System.Drawing.Size(324, 112);
-            this.itemsCard.Surface = app_escritorio.UI.SurfaceLevel.Lowest;
+            this.itemsCard.Surface = RestoOS.UI.SurfaceLevel.Lowest;
             this.itemsCard.TabIndex = 4;
             // 
             // lblDetailItems
@@ -222,7 +222,7 @@
             this.lblDetailItems.Size = new System.Drawing.Size(296, 84);
             this.lblDetailItems.TabIndex = 0;
             this.lblDetailItems.Text = "Sin pedido activo.";
-            this.lblDetailItems.TextStyle = app_escritorio.UI.TextStyle.Muted;
+            this.lblDetailItems.TextStyle = RestoOS.UI.TextStyle.Muted;
             // 
             // lblTotalCaption
             // 
@@ -231,7 +231,7 @@
             this.lblTotalCaption.Size = new System.Drawing.Size(150, 20);
             this.lblTotalCaption.TabIndex = 5;
             this.lblTotalCaption.Text = "Total consumido";
-            this.lblTotalCaption.TextStyle = app_escritorio.UI.TextStyle.Muted;
+            this.lblTotalCaption.TextStyle = RestoOS.UI.TextStyle.Muted;
             // 
             // lblDetailTotal
             // 
@@ -242,7 +242,7 @@
             this.lblDetailTotal.TabIndex = 6;
             this.lblDetailTotal.Text = "";
             this.lblDetailTotal.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
-            this.lblDetailTotal.TextStyle = app_escritorio.UI.TextStyle.Total;
+            this.lblDetailTotal.TextStyle = RestoOS.UI.TextStyle.Total;
             // 
             // btnOpenPos
             // 
@@ -263,7 +263,7 @@
             this.lblNote.Size = new System.Drawing.Size(324, 32);
             this.lblNote.TabIndex = 8;
             this.lblNote.Text = "Los datos mostrados son locales de demostración.";
-            this.lblNote.TextStyle = app_escritorio.UI.TextStyle.Caption;
+            this.lblNote.TextStyle = RestoOS.UI.TextStyle.Caption;
             // 
             // topBar
             // 
@@ -309,26 +309,26 @@
 
         #endregion
 
-        private app_escritorio.UI.RPanel root;
-        private app_escritorio.Shell.ShellTopBar topBar;
-        private app_escritorio.Shell.ShellSidebar sidebar;
+        private RestoOS.UI.RPanel root;
+        private RestoOS.Shell.ShellTopBar topBar;
+        private RestoOS.Shell.ShellSidebar sidebar;
         private System.Windows.Forms.TableLayoutPanel leftLayout;
         private System.Windows.Forms.FlowLayoutPanel headerFlow;
-        private app_escritorio.UI.RLabel lblTitle;
-        private app_escritorio.UI.RButton btnNew;
-        private app_escritorio.UI.RComboBox cmbSector;
-        private app_escritorio.UI.RFlowPanel flowTables;
+        private RestoOS.UI.RLabel lblTitle;
+        private RestoOS.UI.RButton btnNew;
+        private RestoOS.UI.RComboBox cmbSector;
+        private RestoOS.UI.RFlowPanel flowTables;
         private System.Windows.Forms.Splitter splitter;
-        private app_escritorio.UI.RPanel detailPanel;
-        private app_escritorio.UI.RLabel lblDetailTitle;
-        private app_escritorio.UI.RLabel lblDetailName;
-        private app_escritorio.UI.RLabel lblDetailStatus;
-        private app_escritorio.UI.RLabel lblDetailInfo;
-        private app_escritorio.UI.RPanel itemsCard;
-        private app_escritorio.UI.RLabel lblDetailItems;
-        private app_escritorio.UI.RLabel lblTotalCaption;
-        private app_escritorio.UI.RLabel lblDetailTotal;
-        private app_escritorio.UI.RButton btnOpenPos;
-        private app_escritorio.UI.RLabel lblNote;
+        private RestoOS.UI.RPanel detailPanel;
+        private RestoOS.UI.RLabel lblDetailTitle;
+        private RestoOS.UI.RLabel lblDetailName;
+        private RestoOS.UI.RLabel lblDetailStatus;
+        private RestoOS.UI.RLabel lblDetailInfo;
+        private RestoOS.UI.RPanel itemsCard;
+        private RestoOS.UI.RLabel lblDetailItems;
+        private RestoOS.UI.RLabel lblTotalCaption;
+        private RestoOS.UI.RLabel lblDetailTotal;
+        private RestoOS.UI.RButton btnOpenPos;
+        private RestoOS.UI.RLabel lblNote;
     }
 }

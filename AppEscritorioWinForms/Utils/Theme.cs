@@ -1,11 +1,11 @@
 ﻿using System.Collections.Generic;
 using System.Drawing;
 
-namespace app_escritorio.Utils
+namespace RestoOS.Utils
 {
     /// <summary>
     /// Paleta y tipografía únicas de RestoOS, copiadas 1:1 de App.xaml de la versión WPF.
-    /// Los controles de app_escritorio.UI leen de aquí: si cambias un color, cambia en toda la app.
+    /// Los controles de RestoOS.UI leen de aquí: si cambias un color, cambia en toda la app.
     /// </summary>
     public static class Theme
     {

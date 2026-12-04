@@ -2,10 +2,10 @@
 using System.Collections.Generic;
 using System.Drawing;
 using System.Globalization;
-using app_escritorio.Models;
-using app_escritorio.Utils;
+using RestoOS.Models;
+using RestoOS.Utils;
 
-namespace app_escritorio.Views.Carta
+namespace RestoOS.Views.Carta
 {
     /// <summary>Textos, colores e íconos compartidos por el Menú digital.</summary>
     public static class CartaUi

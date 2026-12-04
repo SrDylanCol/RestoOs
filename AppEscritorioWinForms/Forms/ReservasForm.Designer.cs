@@ -1,4 +1,4 @@
-﻿namespace app_escritorio.Forms
+﻿namespace RestoOS.Forms
 {
     partial class ReservasForm
     {
@@ -15,21 +15,21 @@
 
         private void InitializeComponent()
         {
-            this.root = new app_escritorio.UI.RPanel();
+            this.root = new RestoOS.UI.RPanel();
             this.layout = new System.Windows.Forms.TableLayoutPanel();
-            this.header = new app_escritorio.UI.RPanel();
-            this.btnAdd = new app_escritorio.UI.RButton();
-            this.lblDemo = new app_escritorio.UI.RLabel();
-            this.pnlDate = new app_escritorio.UI.RPanel();
-            this.lblFecha = new app_escritorio.UI.RLabel();
-            this.lblDateIcon = new app_escritorio.UI.RLabel();
-            this.lblTitle = new app_escritorio.UI.RLabel();
+            this.header = new RestoOS.UI.RPanel();
+            this.btnAdd = new RestoOS.UI.RButton();
+            this.lblDemo = new RestoOS.UI.RLabel();
+            this.pnlDate = new RestoOS.UI.RPanel();
+            this.lblFecha = new RestoOS.UI.RLabel();
+            this.lblDateIcon = new RestoOS.UI.RLabel();
+            this.lblTitle = new RestoOS.UI.RLabel();
             this.content = new System.Windows.Forms.TableLayoutPanel();
-            this.calCard = new app_escritorio.UI.RPanel();
-            this.calendar = new app_escritorio.UI.RCalendar();
-            this.lblCalTitle = new app_escritorio.UI.RLabel();
-            this.listCard = new app_escritorio.UI.RPanel();
-            this.grid = new app_escritorio.UI.RDataGridView();
+            this.calCard = new RestoOS.UI.RPanel();
+            this.calendar = new RestoOS.UI.RCalendar();
+            this.lblCalTitle = new RestoOS.UI.RLabel();
+            this.listCard = new RestoOS.UI.RPanel();
+            this.grid = new RestoOS.UI.RDataGridView();
             this.colHora = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.colCliente = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.colPersonas = new System.Windows.Forms.DataGridViewTextBoxColumn();
@@ -38,12 +38,12 @@
             this.colTel = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.colEditar = new System.Windows.Forms.DataGridViewButtonColumn();
             this.colDelete = new System.Windows.Forms.DataGridViewButtonColumn();
-            this.filters = new app_escritorio.UI.RPanel();
-            this.cmbEstado = new app_escritorio.UI.RComboBox();
-            this.txtSearch = new app_escritorio.UI.RTextBox();
-            this.lblFootnote = new app_escritorio.UI.RLabel();
-            this.topBar = new app_escritorio.Shell.ShellTopBar();
-            this.sidebar = new app_escritorio.Shell.ShellSidebar();
+            this.filters = new RestoOS.UI.RPanel();
+            this.cmbEstado = new RestoOS.UI.RComboBox();
+            this.txtSearch = new RestoOS.UI.RTextBox();
+            this.lblFootnote = new RestoOS.UI.RLabel();
+            this.topBar = new RestoOS.Shell.ShellTopBar();
+            this.sidebar = new RestoOS.Shell.ShellSidebar();
             this.root.SuspendLayout();
             this.layout.SuspendLayout();
             this.header.SuspendLayout();
@@ -63,7 +63,7 @@
             this.root.Name = "root";
             this.root.Padding = new System.Windows.Forms.Padding(24);
             this.root.Size = new System.Drawing.Size(1100, 780);
-            this.root.Surface = app_escritorio.UI.SurfaceLevel.Surface;
+            this.root.Surface = RestoOS.UI.SurfaceLevel.Surface;
             this.root.TabIndex = 0;
             // 
             // layout
@@ -94,7 +94,7 @@
             this.header.Margin = new System.Windows.Forms.Padding(0);
             this.header.Name = "header";
             this.header.Size = new System.Drawing.Size(1052, 60);
-            this.header.Surface = app_escritorio.UI.SurfaceLevel.Transparent;
+            this.header.Surface = RestoOS.UI.SurfaceLevel.Transparent;
             this.header.TabIndex = 0;
             // 
             // btnAdd
@@ -105,7 +105,7 @@
             this.btnAdd.Size = new System.Drawing.Size(160, 38);
             this.btnAdd.TabIndex = 3;
             this.btnAdd.Text = "+ Nueva reserva";
-            this.btnAdd.Variant = app_escritorio.UI.ButtonVariant.Primary;
+            this.btnAdd.Variant = RestoOS.UI.ButtonVariant.Primary;
             this.btnAdd.Click += new System.EventHandler(this.BtnAdd_Click);
             // 
             // lblDemo
@@ -116,7 +116,7 @@
             this.lblDemo.TabIndex = 2;
             this.lblDemo.Text = "DEMO frontend";
             this.lblDemo.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.lblDemo.TextStyle = app_escritorio.UI.TextStyle.Overline;
+            this.lblDemo.TextStyle = RestoOS.UI.TextStyle.Overline;
             // 
             // pnlDate
             // 
@@ -126,7 +126,7 @@
             this.pnlDate.Location = new System.Drawing.Point(184, 12);
             this.pnlDate.Name = "pnlDate";
             this.pnlDate.Size = new System.Drawing.Size(220, 32);
-            this.pnlDate.Surface = app_escritorio.UI.SurfaceLevel.Container;
+            this.pnlDate.Surface = RestoOS.UI.SurfaceLevel.Container;
             this.pnlDate.TabIndex = 1;
             // 
             // lblFecha
@@ -137,7 +137,7 @@
             this.lblFecha.TabIndex = 1;
             this.lblFecha.Text = "Hoy";
             this.lblFecha.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.lblFecha.TextStyle = app_escritorio.UI.TextStyle.Caption;
+            this.lblFecha.TextStyle = RestoOS.UI.TextStyle.Caption;
             // 
             // lblDateIcon
             // 
@@ -147,7 +147,7 @@
             this.lblDateIcon.TabIndex = 0;
             this.lblDateIcon.Text = "◰";
             this.lblDateIcon.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.lblDateIcon.TextStyle = app_escritorio.UI.TextStyle.AccentSmall;
+            this.lblDateIcon.TextStyle = RestoOS.UI.TextStyle.AccentSmall;
             // 
             // lblTitle
             // 
@@ -157,7 +157,7 @@
             this.lblTitle.TabIndex = 0;
             this.lblTitle.Text = "Reservas";
             this.lblTitle.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.lblTitle.TextStyle = app_escritorio.UI.TextStyle.Hero;
+            this.lblTitle.TextStyle = RestoOS.UI.TextStyle.Hero;
             // 
             // content
             // 
@@ -186,7 +186,7 @@
             this.calCard.Name = "calCard";
             this.calCard.Padding = new System.Windows.Forms.Padding(20);
             this.calCard.Size = new System.Drawing.Size(348, 624);
-            this.calCard.Surface = app_escritorio.UI.SurfaceLevel.Container;
+            this.calCard.Surface = RestoOS.UI.SurfaceLevel.Container;
             this.calCard.TabIndex = 0;
             // 
             // calendar
@@ -206,7 +206,7 @@
             this.lblCalTitle.Size = new System.Drawing.Size(308, 36);
             this.lblCalTitle.TabIndex = 0;
             this.lblCalTitle.Text = "Calendario";
-            this.lblCalTitle.TextStyle = app_escritorio.UI.TextStyle.Heading;
+            this.lblCalTitle.TextStyle = RestoOS.UI.TextStyle.Heading;
             // 
             // listCard
             // 
@@ -219,7 +219,7 @@
             this.listCard.Name = "listCard";
             this.listCard.Padding = new System.Windows.Forms.Padding(20);
             this.listCard.Size = new System.Drawing.Size(692, 624);
-            this.listCard.Surface = app_escritorio.UI.SurfaceLevel.Container;
+            this.listCard.Surface = RestoOS.UI.SurfaceLevel.Container;
             this.listCard.TabIndex = 1;
             // 
             // grid
@@ -305,7 +305,7 @@
             this.filters.Location = new System.Drawing.Point(20, 20);
             this.filters.Name = "filters";
             this.filters.Size = new System.Drawing.Size(652, 52);
-            this.filters.Surface = app_escritorio.UI.SurfaceLevel.Transparent;
+            this.filters.Surface = RestoOS.UI.SurfaceLevel.Transparent;
             this.filters.TabIndex = 0;
             // 
             // cmbEstado
@@ -340,7 +340,7 @@
             this.lblFootnote.TabIndex = 2;
             this.lblFootnote.Text = "* Vista calendario/agenda con asignación de mesa simulada. La persistencia y asignación real a salón quedan para Fase 2 con SQLite.";
             this.lblFootnote.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.lblFootnote.TextStyle = app_escritorio.UI.TextStyle.Caption;
+            this.lblFootnote.TextStyle = RestoOS.UI.TextStyle.Caption;
             // 
             // topBar
             // 
@@ -390,21 +390,21 @@
 
         #endregion
 
-        private app_escritorio.UI.RPanel root;
+        private RestoOS.UI.RPanel root;
         private System.Windows.Forms.TableLayoutPanel layout;
-        private app_escritorio.UI.RPanel header;
-        private app_escritorio.UI.RButton btnAdd;
-        private app_escritorio.UI.RLabel lblDemo;
-        private app_escritorio.UI.RPanel pnlDate;
-        private app_escritorio.UI.RLabel lblFecha;
-        private app_escritorio.UI.RLabel lblDateIcon;
-        private app_escritorio.UI.RLabel lblTitle;
+        private RestoOS.UI.RPanel header;
+        private RestoOS.UI.RButton btnAdd;
+        private RestoOS.UI.RLabel lblDemo;
+        private RestoOS.UI.RPanel pnlDate;
+        private RestoOS.UI.RLabel lblFecha;
+        private RestoOS.UI.RLabel lblDateIcon;
+        private RestoOS.UI.RLabel lblTitle;
         private System.Windows.Forms.TableLayoutPanel content;
-        private app_escritorio.UI.RPanel calCard;
-        private app_escritorio.UI.RCalendar calendar;
-        private app_escritorio.UI.RLabel lblCalTitle;
-        private app_escritorio.UI.RPanel listCard;
-        private app_escritorio.UI.RDataGridView grid;
+        private RestoOS.UI.RPanel calCard;
+        private RestoOS.UI.RCalendar calendar;
+        private RestoOS.UI.RLabel lblCalTitle;
+        private RestoOS.UI.RPanel listCard;
+        private RestoOS.UI.RDataGridView grid;
         private System.Windows.Forms.DataGridViewTextBoxColumn colHora;
         private System.Windows.Forms.DataGridViewTextBoxColumn colCliente;
         private System.Windows.Forms.DataGridViewTextBoxColumn colPersonas;
@@ -413,11 +413,11 @@
         private System.Windows.Forms.DataGridViewTextBoxColumn colTel;
         private System.Windows.Forms.DataGridViewButtonColumn colEditar;
         private System.Windows.Forms.DataGridViewButtonColumn colDelete;
-        private app_escritorio.UI.RPanel filters;
-        private app_escritorio.UI.RComboBox cmbEstado;
-        private app_escritorio.UI.RTextBox txtSearch;
-        private app_escritorio.UI.RLabel lblFootnote;
-        private app_escritorio.Shell.ShellTopBar topBar;
-        private app_escritorio.Shell.ShellSidebar sidebar;
+        private RestoOS.UI.RPanel filters;
+        private RestoOS.UI.RComboBox cmbEstado;
+        private RestoOS.UI.RTextBox txtSearch;
+        private RestoOS.UI.RLabel lblFootnote;
+        private RestoOS.Shell.ShellTopBar topBar;
+        private RestoOS.Shell.ShellSidebar sidebar;
     }
 }

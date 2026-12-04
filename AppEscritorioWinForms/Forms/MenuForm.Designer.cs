@@ -1,4 +1,4 @@
-﻿namespace app_escritorio.Forms
+﻿namespace RestoOS.Forms
 {
     partial class MenuForm
     {
@@ -15,73 +15,73 @@
 
         private void InitializeComponent()
         {
-            this.root = new app_escritorio.UI.RPanel();
+            this.root = new RestoOS.UI.RPanel();
             this.layout = new System.Windows.Forms.TableLayoutPanel();
-            this.statsBar = new app_escritorio.UI.RPanel();
-            this.btnNuevo = new app_escritorio.UI.RButton();
-            this.txtSearch = new app_escritorio.UI.RTextBox();
-            this.chipChef = new app_escritorio.UI.RChip();
-            this.chipAgotados = new app_escritorio.UI.RChip();
-            this.chipDisponibles = new app_escritorio.UI.RChip();
-            this.catBar = new app_escritorio.UI.RPanel();
-            this.btnHistorial = new app_escritorio.UI.RButton();
-            this.btnCategorias = new app_escritorio.UI.RButton();
-            this.flowCategorias = new app_escritorio.UI.RFlowPanel();
-            this.chipCatSample2 = new app_escritorio.UI.RChip();
-            this.chipCatSample1 = new app_escritorio.UI.RChip();
-            this.chipCatTodas = new app_escritorio.UI.RChip();
+            this.statsBar = new RestoOS.UI.RPanel();
+            this.btnNuevo = new RestoOS.UI.RButton();
+            this.txtSearch = new RestoOS.UI.RTextBox();
+            this.chipChef = new RestoOS.UI.RChip();
+            this.chipAgotados = new RestoOS.UI.RChip();
+            this.chipDisponibles = new RestoOS.UI.RChip();
+            this.catBar = new RestoOS.UI.RPanel();
+            this.btnHistorial = new RestoOS.UI.RButton();
+            this.btnCategorias = new RestoOS.UI.RButton();
+            this.flowCategorias = new RestoOS.UI.RFlowPanel();
+            this.chipCatSample2 = new RestoOS.UI.RChip();
+            this.chipCatSample1 = new RestoOS.UI.RChip();
+            this.chipCatTodas = new RestoOS.UI.RChip();
             this.mainTable = new System.Windows.Forms.TableLayoutPanel();
-            this.flowDishes = new app_escritorio.UI.RFlowPanel();
-            this.sampleCard2 = new app_escritorio.Views.Carta.DishCard();
-            this.sampleCard1 = new app_escritorio.Views.Carta.DishCard();
-            this.editorPanel = new app_escritorio.UI.RPanel();
+            this.flowDishes = new RestoOS.UI.RFlowPanel();
+            this.sampleCard2 = new RestoOS.Views.Carta.DishCard();
+            this.sampleCard1 = new RestoOS.Views.Carta.DishCard();
+            this.editorPanel = new RestoOS.UI.RPanel();
             this.editorBottom = new System.Windows.Forms.Panel();
-            this.lblEstado = new app_escritorio.UI.RLabel();
-            this.btnEliminar = new app_escritorio.UI.RButton();
-            this.btnDuplicar = new app_escritorio.UI.RButton();
-            this.btnPublicar = new app_escritorio.UI.RButton();
-            this.invCard = new app_escritorio.UI.RPanel();
-            this.btnVincular = new app_escritorio.UI.RButton();
-            this.flowInsumos = new app_escritorio.UI.RFlowPanel();
-            this.sampleInsumo2 = new app_escritorio.Views.Carta.InsumoLinkRow();
-            this.sampleInsumo1 = new app_escritorio.Views.Carta.InsumoLinkRow();
-            this.lblInvHint = new app_escritorio.UI.RLabel();
-            this.lblInvCount = new app_escritorio.UI.RLabel();
-            this.lblInvTitle = new app_escritorio.UI.RLabel();
-            this.lblStockHint = new app_escritorio.UI.RLabel();
-            this.txtStock = new app_escritorio.UI.RTextBox();
-            this.lblStock = new app_escritorio.UI.RLabel();
-            this.tglLacteos = new app_escritorio.UI.RButton();
-            this.tglGluten = new app_escritorio.UI.RButton();
-            this.tglMasVendido = new app_escritorio.UI.RButton();
-            this.tglSinLactosa = new app_escritorio.UI.RButton();
-            this.tglChef = new app_escritorio.UI.RButton();
-            this.tglPicante = new app_escritorio.UI.RButton();
-            this.tglVegetariano = new app_escritorio.UI.RButton();
-            this.tglSinTacc = new app_escritorio.UI.RButton();
-            this.lblEtiquetas = new app_escritorio.UI.RLabel();
-            this.txtDescripcion = new app_escritorio.UI.RTextBox();
-            this.lblDescripcion = new app_escritorio.UI.RLabel();
-            this.cardDelivery = new app_escritorio.UI.RPanel();
-            this.chipCalcDelivery = new app_escritorio.UI.RChip();
-            this.txtPrecioDelivery = new app_escritorio.UI.RTextBox();
-            this.lblDeliveryCap = new app_escritorio.UI.RLabel();
-            this.cardSalon = new app_escritorio.UI.RPanel();
-            this.lblSalonHint = new app_escritorio.UI.RLabel();
-            this.txtPrecioSalon = new app_escritorio.UI.RTextBox();
-            this.lblSalonCap = new app_escritorio.UI.RLabel();
-            this.swDisponible = new app_escritorio.UI.RSwitch();
-            this.btnFoto = new app_escritorio.UI.RButton();
-            this.imgPreview = new app_escritorio.Views.Carta.DishImage();
-            this.cmbCategoria = new app_escritorio.UI.RComboBox();
-            this.lblCategoria = new app_escritorio.UI.RLabel();
-            this.txtNombre = new app_escritorio.UI.RTextBox();
-            this.lblNombre = new app_escritorio.UI.RLabel();
-            this.lblEditSub = new app_escritorio.UI.RLabel();
-            this.lblEditTitle = new app_escritorio.UI.RLabel();
-            this.lblEditIcon = new app_escritorio.UI.RLabel();
-            this.topBar = new app_escritorio.Shell.ShellTopBar();
-            this.sidebar = new app_escritorio.Shell.ShellSidebar();
+            this.lblEstado = new RestoOS.UI.RLabel();
+            this.btnEliminar = new RestoOS.UI.RButton();
+            this.btnDuplicar = new RestoOS.UI.RButton();
+            this.btnPublicar = new RestoOS.UI.RButton();
+            this.invCard = new RestoOS.UI.RPanel();
+            this.btnVincular = new RestoOS.UI.RButton();
+            this.flowInsumos = new RestoOS.UI.RFlowPanel();
+            this.sampleInsumo2 = new RestoOS.Views.Carta.InsumoLinkRow();
+            this.sampleInsumo1 = new RestoOS.Views.Carta.InsumoLinkRow();
+            this.lblInvHint = new RestoOS.UI.RLabel();
+            this.lblInvCount = new RestoOS.UI.RLabel();
+            this.lblInvTitle = new RestoOS.UI.RLabel();
+            this.lblStockHint = new RestoOS.UI.RLabel();
+            this.txtStock = new RestoOS.UI.RTextBox();
+            this.lblStock = new RestoOS.UI.RLabel();
+            this.tglLacteos = new RestoOS.UI.RButton();
+            this.tglGluten = new RestoOS.UI.RButton();
+            this.tglMasVendido = new RestoOS.UI.RButton();
+            this.tglSinLactosa = new RestoOS.UI.RButton();
+            this.tglChef = new RestoOS.UI.RButton();
+            this.tglPicante = new RestoOS.UI.RButton();
+            this.tglVegetariano = new RestoOS.UI.RButton();
+            this.tglSinTacc = new RestoOS.UI.RButton();
+            this.lblEtiquetas = new RestoOS.UI.RLabel();
+            this.txtDescripcion = new RestoOS.UI.RTextBox();
+            this.lblDescripcion = new RestoOS.UI.RLabel();
+            this.cardDelivery = new RestoOS.UI.RPanel();
+            this.chipCalcDelivery = new RestoOS.UI.RChip();
+            this.txtPrecioDelivery = new RestoOS.UI.RTextBox();
+            this.lblDeliveryCap = new RestoOS.UI.RLabel();
+            this.cardSalon = new RestoOS.UI.RPanel();
+            this.lblSalonHint = new RestoOS.UI.RLabel();
+            this.txtPrecioSalon = new RestoOS.UI.RTextBox();
+            this.lblSalonCap = new RestoOS.UI.RLabel();
+            this.swDisponible = new RestoOS.UI.RSwitch();
+            this.btnFoto = new RestoOS.UI.RButton();
+            this.imgPreview = new RestoOS.Views.Carta.DishImage();
+            this.cmbCategoria = new RestoOS.UI.RComboBox();
+            this.lblCategoria = new RestoOS.UI.RLabel();
+            this.txtNombre = new RestoOS.UI.RTextBox();
+            this.lblNombre = new RestoOS.UI.RLabel();
+            this.lblEditSub = new RestoOS.UI.RLabel();
+            this.lblEditTitle = new RestoOS.UI.RLabel();
+            this.lblEditIcon = new RestoOS.UI.RLabel();
+            this.topBar = new RestoOS.Shell.ShellTopBar();
+            this.sidebar = new RestoOS.Shell.ShellSidebar();
             this.root.SuspendLayout();
             this.layout.SuspendLayout();
             this.statsBar.SuspendLayout();
@@ -104,7 +104,7 @@
             this.root.Name = "root";
             this.root.Padding = new System.Windows.Forms.Padding(20);
             this.root.Size = new System.Drawing.Size(1100, 780);
-            this.root.Surface = app_escritorio.UI.SurfaceLevel.Surface;
+            this.root.Surface = RestoOS.UI.SurfaceLevel.Surface;
             this.root.TabIndex = 0;
             // 
             // layout
@@ -137,7 +137,7 @@
             this.statsBar.Margin = new System.Windows.Forms.Padding(0, 0, 0, 10);
             this.statsBar.Name = "statsBar";
             this.statsBar.Size = new System.Drawing.Size(1060, 58);
-            this.statsBar.Surface = app_escritorio.UI.SurfaceLevel.Container;
+            this.statsBar.Surface = RestoOS.UI.SurfaceLevel.Container;
             this.statsBar.TabIndex = 0;
             // 
             // btnNuevo
@@ -148,7 +148,7 @@
             this.btnNuevo.Size = new System.Drawing.Size(124, 36);
             this.btnNuevo.TabIndex = 4;
             this.btnNuevo.Text = "+ Nuevo plato";
-            this.btnNuevo.Variant = app_escritorio.UI.ButtonVariant.Primary;
+            this.btnNuevo.Variant = RestoOS.UI.ButtonVariant.Primary;
             this.btnNuevo.Click += new System.EventHandler(this.BtnNuevo_Click);
             // 
             // txtSearch
@@ -164,7 +164,7 @@
             // chipChef
             // 
             this.chipChef.AccentColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(185)))), ((int)(((byte)(95)))));
-            this.chipChef.ChipStyle = app_escritorio.UI.ChipStyle.Plain;
+            this.chipChef.ChipStyle = RestoOS.UI.ChipStyle.Plain;
             this.chipChef.Clickable = true;
             this.chipChef.Glyph = "☆";
             this.chipChef.Location = new System.Drawing.Point(338, 15);
@@ -177,7 +177,7 @@
             // chipAgotados
             // 
             this.chipAgotados.AccentColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(180)))), ((int)(((byte)(171)))));
-            this.chipAgotados.ChipStyle = app_escritorio.UI.ChipStyle.Plain;
+            this.chipAgotados.ChipStyle = RestoOS.UI.ChipStyle.Plain;
             this.chipAgotados.Clickable = true;
             this.chipAgotados.Glyph = "⊗";
             this.chipAgotados.Location = new System.Drawing.Point(176, 15);
@@ -190,7 +190,7 @@
             // chipDisponibles
             // 
             this.chipDisponibles.AccentColor = System.Drawing.Color.FromArgb(((int)(((byte)(78)))), ((int)(((byte)(222)))), ((int)(((byte)(163)))));
-            this.chipDisponibles.ChipStyle = app_escritorio.UI.ChipStyle.Plain;
+            this.chipDisponibles.ChipStyle = RestoOS.UI.ChipStyle.Plain;
             this.chipDisponibles.Clickable = true;
             this.chipDisponibles.Glyph = "✓";
             this.chipDisponibles.Location = new System.Drawing.Point(14, 15);
@@ -210,7 +210,7 @@
             this.catBar.Margin = new System.Windows.Forms.Padding(0);
             this.catBar.Name = "catBar";
             this.catBar.Size = new System.Drawing.Size(1060, 48);
-            this.catBar.Surface = app_escritorio.UI.SurfaceLevel.Transparent;
+            this.catBar.Surface = RestoOS.UI.SurfaceLevel.Transparent;
             this.catBar.TabIndex = 1;
             // 
             // btnHistorial
@@ -222,7 +222,7 @@
             this.btnHistorial.Size = new System.Drawing.Size(126, 36);
             this.btnHistorial.TabIndex = 2;
             this.btnHistorial.Text = "🕘  Historial";
-            this.btnHistorial.Variant = app_escritorio.UI.ButtonVariant.Secondary;
+            this.btnHistorial.Variant = RestoOS.UI.ButtonVariant.Secondary;
             this.btnHistorial.Click += new System.EventHandler(this.BtnHistorial_Click);
             // 
             // btnCategorias
@@ -234,7 +234,7 @@
             this.btnCategorias.Size = new System.Drawing.Size(126, 36);
             this.btnCategorias.TabIndex = 1;
             this.btnCategorias.Text = "☰  Categorías";
-            this.btnCategorias.Variant = app_escritorio.UI.ButtonVariant.Secondary;
+            this.btnCategorias.Variant = RestoOS.UI.ButtonVariant.Secondary;
             this.btnCategorias.Click += new System.EventHandler(this.BtnCategorias_Click);
             // 
             // flowCategorias
@@ -246,14 +246,14 @@
             this.flowCategorias.Location = new System.Drawing.Point(0, 6);
             this.flowCategorias.Name = "flowCategorias";
             this.flowCategorias.Size = new System.Drawing.Size(790, 38);
-            this.flowCategorias.Surface = app_escritorio.UI.SurfaceLevel.Transparent;
+            this.flowCategorias.Surface = RestoOS.UI.SurfaceLevel.Transparent;
             this.flowCategorias.TabIndex = 0;
             this.flowCategorias.WrapContents = false;
             // 
             // chipCatSample2
             // 
             this.chipCatSample2.AccentColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(181)))), ((int)(((byte)(157)))));
-            this.chipCatSample2.ChipStyle = app_escritorio.UI.ChipStyle.Soft;
+            this.chipCatSample2.ChipStyle = RestoOS.UI.ChipStyle.Soft;
             this.chipCatSample2.Clickable = true;
             this.chipCatSample2.Name = "chipCatSample2";
             this.chipCatSample2.Size = new System.Drawing.Size(100, 32);
@@ -263,7 +263,7 @@
             // chipCatSample1
             // 
             this.chipCatSample1.AccentColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(181)))), ((int)(((byte)(157)))));
-            this.chipCatSample1.ChipStyle = app_escritorio.UI.ChipStyle.Soft;
+            this.chipCatSample1.ChipStyle = RestoOS.UI.ChipStyle.Soft;
             this.chipCatSample1.Clickable = true;
             this.chipCatSample1.Name = "chipCatSample1";
             this.chipCatSample1.Size = new System.Drawing.Size(100, 32);
@@ -273,7 +273,7 @@
             // chipCatTodas
             // 
             this.chipCatTodas.AccentColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(181)))), ((int)(((byte)(157)))));
-            this.chipCatTodas.ChipStyle = app_escritorio.UI.ChipStyle.Soft;
+            this.chipCatTodas.ChipStyle = RestoOS.UI.ChipStyle.Soft;
             this.chipCatTodas.Clickable = true;
             this.chipCatTodas.Name = "chipCatTodas";
             this.chipCatTodas.Selected = true;
@@ -308,7 +308,7 @@
             this.flowDishes.Margin = new System.Windows.Forms.Padding(0, 0, 14, 0);
             this.flowDishes.Name = "flowDishes";
             this.flowDishes.Size = new System.Drawing.Size(662, 624);
-            this.flowDishes.Surface = app_escritorio.UI.SurfaceLevel.Surface;
+            this.flowDishes.Surface = RestoOS.UI.SurfaceLevel.Surface;
             this.flowDishes.TabIndex = 0;
             this.flowDishes.DragEnter += new System.Windows.Forms.DragEventHandler(this.FlowDishes_DragOver);
             this.flowDishes.DragOver += new System.Windows.Forms.DragEventHandler(this.FlowDishes_DragOver);
@@ -371,7 +371,7 @@
             this.editorPanel.Margin = new System.Windows.Forms.Padding(0);
             this.editorPanel.Name = "editorPanel";
             this.editorPanel.Size = new System.Drawing.Size(384, 624);
-            this.editorPanel.Surface = app_escritorio.UI.SurfaceLevel.Container;
+            this.editorPanel.Surface = RestoOS.UI.SurfaceLevel.Container;
             this.editorPanel.TabIndex = 1;
             // 
             // editorBottom
@@ -389,7 +389,7 @@
             this.lblEstado.TabIndex = 60;
             this.lblEstado.Text = "Sin cambios pendientes";
             this.lblEstado.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
-            this.lblEstado.TextStyle = app_escritorio.UI.TextStyle.Caption;
+            this.lblEstado.TextStyle = RestoOS.UI.TextStyle.Caption;
             // 
             // btnEliminar
             // 
@@ -399,7 +399,7 @@
             this.btnEliminar.Size = new System.Drawing.Size(157, 36);
             this.btnEliminar.TabIndex = 33;
             this.btnEliminar.Text = "🗑  Eliminar";
-            this.btnEliminar.Variant = app_escritorio.UI.ButtonVariant.Danger;
+            this.btnEliminar.Variant = RestoOS.UI.ButtonVariant.Danger;
             this.btnEliminar.Click += new System.EventHandler(this.BtnEliminar_Click);
             // 
             // btnDuplicar
@@ -410,7 +410,7 @@
             this.btnDuplicar.Size = new System.Drawing.Size(157, 36);
             this.btnDuplicar.TabIndex = 32;
             this.btnDuplicar.Text = "⧉  Duplicar";
-            this.btnDuplicar.Variant = app_escritorio.UI.ButtonVariant.Secondary;
+            this.btnDuplicar.Variant = RestoOS.UI.ButtonVariant.Secondary;
             this.btnDuplicar.Click += new System.EventHandler(this.BtnDuplicar_Click);
             // 
             // btnPublicar
@@ -420,7 +420,7 @@
             this.btnPublicar.Size = new System.Drawing.Size(326, 46);
             this.btnPublicar.TabIndex = 31;
             this.btnPublicar.Text = "⇪  Publicar cambios al instante";
-            this.btnPublicar.Variant = app_escritorio.UI.ButtonVariant.Primary;
+            this.btnPublicar.Variant = RestoOS.UI.ButtonVariant.Primary;
             this.btnPublicar.Click += new System.EventHandler(this.BtnPublicar_Click);
             // 
             // invCard
@@ -434,7 +434,7 @@
             this.invCard.Location = new System.Drawing.Point(18, 880);
             this.invCard.Name = "invCard";
             this.invCard.Size = new System.Drawing.Size(326, 218);
-            this.invCard.Surface = app_escritorio.UI.SurfaceLevel.High;
+            this.invCard.Surface = RestoOS.UI.SurfaceLevel.High;
             this.invCard.TabIndex = 30;
             // 
             // btnVincular
@@ -445,7 +445,7 @@
             this.btnVincular.Size = new System.Drawing.Size(302, 30);
             this.btnVincular.TabIndex = 4;
             this.btnVincular.Text = "+  Vincular otro insumo de almacén";
-            this.btnVincular.Variant = app_escritorio.UI.ButtonVariant.Secondary;
+            this.btnVincular.Variant = RestoOS.UI.ButtonVariant.Secondary;
             this.btnVincular.Click += new System.EventHandler(this.BtnVincular_Click);
             // 
             // flowInsumos
@@ -457,7 +457,7 @@
             this.flowInsumos.Location = new System.Drawing.Point(12, 58);
             this.flowInsumos.Name = "flowInsumos";
             this.flowInsumos.Size = new System.Drawing.Size(302, 114);
-            this.flowInsumos.Surface = app_escritorio.UI.SurfaceLevel.High;
+            this.flowInsumos.Surface = RestoOS.UI.SurfaceLevel.High;
             this.flowInsumos.TabIndex = 3;
             this.flowInsumos.WrapContents = false;
             // 
@@ -482,7 +482,7 @@
             this.lblInvHint.Size = new System.Drawing.Size(302, 18);
             this.lblInvHint.TabIndex = 2;
             this.lblInvHint.Text = "Se descuentan del almacén por cada plato vendido";
-            this.lblInvHint.TextStyle = app_escritorio.UI.TextStyle.Caption;
+            this.lblInvHint.TextStyle = RestoOS.UI.TextStyle.Caption;
             // 
             // lblInvCount
             // 
@@ -492,7 +492,7 @@
             this.lblInvCount.TabIndex = 1;
             this.lblInvCount.Text = "3 insumos vinculados";
             this.lblInvCount.TextAlign = System.Drawing.ContentAlignment.TopRight;
-            this.lblInvCount.TextStyle = app_escritorio.UI.TextStyle.Positive;
+            this.lblInvCount.TextStyle = RestoOS.UI.TextStyle.Positive;
             // 
             // lblInvTitle
             // 
@@ -501,7 +501,7 @@
             this.lblInvTitle.Size = new System.Drawing.Size(200, 22);
             this.lblInvTitle.TabIndex = 0;
             this.lblInvTitle.Text = "▤  Descuento de Inventario";
-            this.lblInvTitle.TextStyle = app_escritorio.UI.TextStyle.BodyBold;
+            this.lblInvTitle.TextStyle = RestoOS.UI.TextStyle.BodyBold;
             // 
             // lblStockHint
             // 
@@ -510,7 +510,7 @@
             this.lblStockHint.Size = new System.Drawing.Size(157, 36);
             this.lblStockHint.TabIndex = 59;
             this.lblStockHint.Text = "Vacío = sin límite · 0 = agotado. Se descuenta con cada venta.";
-            this.lblStockHint.TextStyle = app_escritorio.UI.TextStyle.Caption;
+            this.lblStockHint.TextStyle = RestoOS.UI.TextStyle.Caption;
             // 
             // txtStock
             // 
@@ -528,7 +528,7 @@
             this.lblStock.Size = new System.Drawing.Size(326, 20);
             this.lblStock.TabIndex = 58;
             this.lblStock.Text = "Porciones disponibles hoy";
-            this.lblStock.TextStyle = app_escritorio.UI.TextStyle.Muted;
+            this.lblStock.TextStyle = RestoOS.UI.TextStyle.Muted;
             // 
             // tglLacteos
             // 
@@ -538,7 +538,7 @@
             this.tglLacteos.Size = new System.Drawing.Size(157, 34);
             this.tglLacteos.TabIndex = 20;
             this.tglLacteos.Text = "Contiene lácteos";
-            this.tglLacteos.Variant = app_escritorio.UI.ButtonVariant.Toggle;
+            this.tglLacteos.Variant = RestoOS.UI.ButtonVariant.Toggle;
             this.tglLacteos.Click += new System.EventHandler(this.Toggle_Click);
             // 
             // tglGluten
@@ -549,7 +549,7 @@
             this.tglGluten.Size = new System.Drawing.Size(157, 34);
             this.tglGluten.TabIndex = 20;
             this.tglGluten.Text = "Contiene gluten";
-            this.tglGluten.Variant = app_escritorio.UI.ButtonVariant.Toggle;
+            this.tglGluten.Variant = RestoOS.UI.ButtonVariant.Toggle;
             this.tglGluten.Click += new System.EventHandler(this.Toggle_Click);
             // 
             // tglMasVendido
@@ -560,7 +560,7 @@
             this.tglMasVendido.Size = new System.Drawing.Size(157, 34);
             this.tglMasVendido.TabIndex = 20;
             this.tglMasVendido.Text = "★  Más vendido";
-            this.tglMasVendido.Variant = app_escritorio.UI.ButtonVariant.Toggle;
+            this.tglMasVendido.Variant = RestoOS.UI.ButtonVariant.Toggle;
             this.tglMasVendido.Click += new System.EventHandler(this.Toggle_Click);
             // 
             // tglSinLactosa
@@ -571,7 +571,7 @@
             this.tglSinLactosa.Size = new System.Drawing.Size(157, 34);
             this.tglSinLactosa.TabIndex = 20;
             this.tglSinLactosa.Text = "🥛  Sin Lactosa";
-            this.tglSinLactosa.Variant = app_escritorio.UI.ButtonVariant.Toggle;
+            this.tglSinLactosa.Variant = RestoOS.UI.ButtonVariant.Toggle;
             this.tglSinLactosa.Click += new System.EventHandler(this.Toggle_Click);
             // 
             // tglChef
@@ -582,7 +582,7 @@
             this.tglChef.Size = new System.Drawing.Size(157, 34);
             this.tglChef.TabIndex = 20;
             this.tglChef.Text = "☆  Sugerencia Chef";
-            this.tglChef.Variant = app_escritorio.UI.ButtonVariant.Toggle;
+            this.tglChef.Variant = RestoOS.UI.ButtonVariant.Toggle;
             this.tglChef.Click += new System.EventHandler(this.Toggle_Click);
             // 
             // tglPicante
@@ -593,7 +593,7 @@
             this.tglPicante.Size = new System.Drawing.Size(157, 34);
             this.tglPicante.TabIndex = 20;
             this.tglPicante.Text = "🌶  Picante";
-            this.tglPicante.Variant = app_escritorio.UI.ButtonVariant.Toggle;
+            this.tglPicante.Variant = RestoOS.UI.ButtonVariant.Toggle;
             this.tglPicante.Click += new System.EventHandler(this.Toggle_Click);
             // 
             // tglVegetariano
@@ -604,7 +604,7 @@
             this.tglVegetariano.Size = new System.Drawing.Size(157, 34);
             this.tglVegetariano.TabIndex = 20;
             this.tglVegetariano.Text = "🌿  Vegetariano";
-            this.tglVegetariano.Variant = app_escritorio.UI.ButtonVariant.Toggle;
+            this.tglVegetariano.Variant = RestoOS.UI.ButtonVariant.Toggle;
             this.tglVegetariano.Click += new System.EventHandler(this.Toggle_Click);
             // 
             // tglSinTacc
@@ -615,7 +615,7 @@
             this.tglSinTacc.Size = new System.Drawing.Size(157, 34);
             this.tglSinTacc.TabIndex = 20;
             this.tglSinTacc.Text = "✓  Sin TACC / Celíacos";
-            this.tglSinTacc.Variant = app_escritorio.UI.ButtonVariant.Toggle;
+            this.tglSinTacc.Variant = RestoOS.UI.ButtonVariant.Toggle;
             this.tglSinTacc.Click += new System.EventHandler(this.Toggle_Click);
             // 
             // lblEtiquetas
@@ -625,7 +625,7 @@
             this.lblEtiquetas.Size = new System.Drawing.Size(326, 20);
             this.lblEtiquetas.TabIndex = 57;
             this.lblEtiquetas.Text = "Etiquetas y filtros dietéticos";
-            this.lblEtiquetas.TextStyle = app_escritorio.UI.TextStyle.Muted;
+            this.lblEtiquetas.TextStyle = RestoOS.UI.TextStyle.Muted;
             // 
             // txtDescripcion
             // 
@@ -644,7 +644,7 @@
             this.lblDescripcion.Size = new System.Drawing.Size(326, 20);
             this.lblDescripcion.TabIndex = 56;
             this.lblDescripcion.Text = "Descripción gourmet (menú)";
-            this.lblDescripcion.TextStyle = app_escritorio.UI.TextStyle.Muted;
+            this.lblDescripcion.TextStyle = RestoOS.UI.TextStyle.Muted;
             // 
             // cardDelivery
             // 
@@ -655,13 +655,13 @@
             this.cardDelivery.Location = new System.Drawing.Point(187, 386);
             this.cardDelivery.Name = "cardDelivery";
             this.cardDelivery.Size = new System.Drawing.Size(157, 96);
-            this.cardDelivery.Surface = app_escritorio.UI.SurfaceLevel.High;
+            this.cardDelivery.Surface = RestoOS.UI.SurfaceLevel.High;
             this.cardDelivery.TabIndex = 11;
             // 
             // chipCalcDelivery
             // 
             this.chipCalcDelivery.AccentColor = System.Drawing.Color.FromArgb(((int)(((byte)(78)))), ((int)(((byte)(222)))), ((int)(((byte)(163)))));
-            this.chipCalcDelivery.ChipStyle = app_escritorio.UI.ChipStyle.Soft;
+            this.chipCalcDelivery.ChipStyle = RestoOS.UI.ChipStyle.Soft;
             this.chipCalcDelivery.Clickable = true;
             this.chipCalcDelivery.Glyph = "↻";
             this.chipCalcDelivery.Location = new System.Drawing.Point(10, 70);
@@ -691,7 +691,7 @@
             this.lblDeliveryCap.Size = new System.Drawing.Size(140, 16);
             this.lblDeliveryCap.TabIndex = 0;
             this.lblDeliveryCap.Text = "🛵  Precio Delivery ($)";
-            this.lblDeliveryCap.TextStyle = app_escritorio.UI.TextStyle.Caption;
+            this.lblDeliveryCap.TextStyle = RestoOS.UI.TextStyle.Caption;
             // 
             // cardSalon
             // 
@@ -702,7 +702,7 @@
             this.cardSalon.Location = new System.Drawing.Point(18, 386);
             this.cardSalon.Name = "cardSalon";
             this.cardSalon.Size = new System.Drawing.Size(157, 96);
-            this.cardSalon.Surface = app_escritorio.UI.SurfaceLevel.High;
+            this.cardSalon.Surface = RestoOS.UI.SurfaceLevel.High;
             this.cardSalon.TabIndex = 10;
             // 
             // lblSalonHint
@@ -712,7 +712,7 @@
             this.lblSalonHint.Size = new System.Drawing.Size(140, 16);
             this.lblSalonHint.TabIndex = 2;
             this.lblSalonHint.Text = "Sin comisión";
-            this.lblSalonHint.TextStyle = app_escritorio.UI.TextStyle.Caption;
+            this.lblSalonHint.TextStyle = RestoOS.UI.TextStyle.Caption;
             // 
             // txtPrecioSalon
             // 
@@ -732,7 +732,7 @@
             this.lblSalonCap.Size = new System.Drawing.Size(140, 16);
             this.lblSalonCap.TabIndex = 0;
             this.lblSalonCap.Text = "▣  Precio Salón ($)";
-            this.lblSalonCap.TextStyle = app_escritorio.UI.TextStyle.Caption;
+            this.lblSalonCap.TextStyle = RestoOS.UI.TextStyle.Caption;
             // 
             // swDisponible
             // 
@@ -752,7 +752,7 @@
             this.btnFoto.Size = new System.Drawing.Size(150, 32);
             this.btnFoto.TabIndex = 2;
             this.btnFoto.Text = "↥  Cambiar foto";
-            this.btnFoto.Variant = app_escritorio.UI.ButtonVariant.Secondary;
+            this.btnFoto.Variant = RestoOS.UI.ButtonVariant.Secondary;
             this.btnFoto.Click += new System.EventHandler(this.BtnFoto_Click);
             // 
             // imgPreview
@@ -782,7 +782,7 @@
             this.lblCategoria.Size = new System.Drawing.Size(326, 20);
             this.lblCategoria.TabIndex = 54;
             this.lblCategoria.Text = "Categoría";
-            this.lblCategoria.TextStyle = app_escritorio.UI.TextStyle.Muted;
+            this.lblCategoria.TextStyle = RestoOS.UI.TextStyle.Muted;
             // 
             // txtNombre
             // 
@@ -800,7 +800,7 @@
             this.lblNombre.Size = new System.Drawing.Size(326, 20);
             this.lblNombre.TabIndex = 53;
             this.lblNombre.Text = "Nombre del plato en la carta";
-            this.lblNombre.TextStyle = app_escritorio.UI.TextStyle.Muted;
+            this.lblNombre.TextStyle = RestoOS.UI.TextStyle.Muted;
             // 
             // lblEditSub
             // 
@@ -809,7 +809,7 @@
             this.lblEditSub.Size = new System.Drawing.Size(290, 18);
             this.lblEditSub.TabIndex = 52;
             this.lblEditSub.Text = "Aplica cambios en tiempo real a mesas y al POS";
-            this.lblEditSub.TextStyle = app_escritorio.UI.TextStyle.AccentSmall;
+            this.lblEditSub.TextStyle = RestoOS.UI.TextStyle.AccentSmall;
             // 
             // lblEditTitle
             // 
@@ -818,7 +818,7 @@
             this.lblEditTitle.Size = new System.Drawing.Size(290, 32);
             this.lblEditTitle.TabIndex = 51;
             this.lblEditTitle.Text = "Edición Rápida";
-            this.lblEditTitle.TextStyle = app_escritorio.UI.TextStyle.Title;
+            this.lblEditTitle.TextStyle = RestoOS.UI.TextStyle.Title;
             // 
             // lblEditIcon
             // 
@@ -828,7 +828,7 @@
             this.lblEditIcon.Size = new System.Drawing.Size(28, 30);
             this.lblEditIcon.TabIndex = 50;
             this.lblEditIcon.Text = "⚙";
-            this.lblEditIcon.TextStyle = app_escritorio.UI.TextStyle.Heading;
+            this.lblEditIcon.TextStyle = RestoOS.UI.TextStyle.Heading;
             // 
             // topBar
             // 
@@ -881,72 +881,72 @@
 
         #endregion
 
-        private app_escritorio.UI.RPanel root;
+        private RestoOS.UI.RPanel root;
         private System.Windows.Forms.TableLayoutPanel layout;
-        private app_escritorio.UI.RPanel statsBar;
-        private app_escritorio.UI.RButton btnNuevo;
-        private app_escritorio.UI.RTextBox txtSearch;
-        private app_escritorio.UI.RChip chipChef;
-        private app_escritorio.UI.RChip chipAgotados;
-        private app_escritorio.UI.RChip chipDisponibles;
-        private app_escritorio.UI.RPanel catBar;
-        private app_escritorio.UI.RButton btnHistorial;
-        private app_escritorio.UI.RButton btnCategorias;
-        private app_escritorio.UI.RFlowPanel flowCategorias;
-        private app_escritorio.UI.RChip chipCatSample2;
-        private app_escritorio.UI.RChip chipCatSample1;
-        private app_escritorio.UI.RChip chipCatTodas;
+        private RestoOS.UI.RPanel statsBar;
+        private RestoOS.UI.RButton btnNuevo;
+        private RestoOS.UI.RTextBox txtSearch;
+        private RestoOS.UI.RChip chipChef;
+        private RestoOS.UI.RChip chipAgotados;
+        private RestoOS.UI.RChip chipDisponibles;
+        private RestoOS.UI.RPanel catBar;
+        private RestoOS.UI.RButton btnHistorial;
+        private RestoOS.UI.RButton btnCategorias;
+        private RestoOS.UI.RFlowPanel flowCategorias;
+        private RestoOS.UI.RChip chipCatSample2;
+        private RestoOS.UI.RChip chipCatSample1;
+        private RestoOS.UI.RChip chipCatTodas;
         private System.Windows.Forms.TableLayoutPanel mainTable;
-        private app_escritorio.UI.RFlowPanel flowDishes;
-        private app_escritorio.Views.Carta.DishCard sampleCard2;
-        private app_escritorio.Views.Carta.DishCard sampleCard1;
-        private app_escritorio.UI.RPanel editorPanel;
+        private RestoOS.UI.RFlowPanel flowDishes;
+        private RestoOS.Views.Carta.DishCard sampleCard2;
+        private RestoOS.Views.Carta.DishCard sampleCard1;
+        private RestoOS.UI.RPanel editorPanel;
         private System.Windows.Forms.Panel editorBottom;
-        private app_escritorio.UI.RLabel lblEstado;
-        private app_escritorio.UI.RButton btnEliminar;
-        private app_escritorio.UI.RButton btnDuplicar;
-        private app_escritorio.UI.RButton btnPublicar;
-        private app_escritorio.UI.RPanel invCard;
-        private app_escritorio.UI.RButton btnVincular;
-        private app_escritorio.UI.RFlowPanel flowInsumos;
-        private app_escritorio.Views.Carta.InsumoLinkRow sampleInsumo2;
-        private app_escritorio.Views.Carta.InsumoLinkRow sampleInsumo1;
-        private app_escritorio.UI.RLabel lblInvHint;
-        private app_escritorio.UI.RLabel lblInvCount;
-        private app_escritorio.UI.RLabel lblInvTitle;
-        private app_escritorio.UI.RLabel lblStockHint;
-        private app_escritorio.UI.RTextBox txtStock;
-        private app_escritorio.UI.RLabel lblStock;
-        private app_escritorio.UI.RButton tglLacteos;
-        private app_escritorio.UI.RButton tglGluten;
-        private app_escritorio.UI.RButton tglMasVendido;
-        private app_escritorio.UI.RButton tglSinLactosa;
-        private app_escritorio.UI.RButton tglChef;
-        private app_escritorio.UI.RButton tglPicante;
-        private app_escritorio.UI.RButton tglVegetariano;
-        private app_escritorio.UI.RButton tglSinTacc;
-        private app_escritorio.UI.RLabel lblEtiquetas;
-        private app_escritorio.UI.RTextBox txtDescripcion;
-        private app_escritorio.UI.RLabel lblDescripcion;
-        private app_escritorio.UI.RPanel cardDelivery;
-        private app_escritorio.UI.RChip chipCalcDelivery;
-        private app_escritorio.UI.RTextBox txtPrecioDelivery;
-        private app_escritorio.UI.RLabel lblDeliveryCap;
-        private app_escritorio.UI.RPanel cardSalon;
-        private app_escritorio.UI.RLabel lblSalonHint;
-        private app_escritorio.UI.RTextBox txtPrecioSalon;
-        private app_escritorio.UI.RLabel lblSalonCap;
-        private app_escritorio.UI.RSwitch swDisponible;
-        private app_escritorio.UI.RButton btnFoto;
-        private app_escritorio.Views.Carta.DishImage imgPreview;
-        private app_escritorio.UI.RComboBox cmbCategoria;
-        private app_escritorio.UI.RLabel lblCategoria;
-        private app_escritorio.UI.RTextBox txtNombre;
-        private app_escritorio.UI.RLabel lblNombre;
-        private app_escritorio.UI.RLabel lblEditSub;
-        private app_escritorio.UI.RLabel lblEditTitle;
-        private app_escritorio.UI.RLabel lblEditIcon;
-        private app_escritorio.Shell.ShellTopBar topBar;
-        private app_escritorio.Shell.ShellSidebar sidebar;
+        private RestoOS.UI.RLabel lblEstado;
+        private RestoOS.UI.RButton btnEliminar;
+        private RestoOS.UI.RButton btnDuplicar;
+        private RestoOS.UI.RButton btnPublicar;
+        private RestoOS.UI.RPanel invCard;
+        private RestoOS.UI.RButton btnVincular;
+        private RestoOS.UI.RFlowPanel flowInsumos;
+        private RestoOS.Views.Carta.InsumoLinkRow sampleInsumo2;
+        private RestoOS.Views.Carta.InsumoLinkRow sampleInsumo1;
+        private RestoOS.UI.RLabel lblInvHint;
+        private RestoOS.UI.RLabel lblInvCount;
+        private RestoOS.UI.RLabel lblInvTitle;
+        private RestoOS.UI.RLabel lblStockHint;
+        private RestoOS.UI.RTextBox txtStock;
+        private RestoOS.UI.RLabel lblStock;
+        private RestoOS.UI.RButton tglLacteos;
+        private RestoOS.UI.RButton tglGluten;
+        private RestoOS.UI.RButton tglMasVendido;
+        private RestoOS.UI.RButton tglSinLactosa;
+        private RestoOS.UI.RButton tglChef;
+        private RestoOS.UI.RButton tglPicante;
+        private RestoOS.UI.RButton tglVegetariano;
+        private RestoOS.UI.RButton tglSinTacc;
+        private RestoOS.UI.RLabel lblEtiquetas;
+        private RestoOS.UI.RTextBox txtDescripcion;
+        private RestoOS.UI.RLabel lblDescripcion;
+        private RestoOS.UI.RPanel cardDelivery;
+        private RestoOS.UI.RChip chipCalcDelivery;
+        private RestoOS.UI.RTextBox txtPrecioDelivery;
+        private RestoOS.UI.RLabel lblDeliveryCap;
+        private RestoOS.UI.RPanel cardSalon;
+        private RestoOS.UI.RLabel lblSalonHint;
+        private RestoOS.UI.RTextBox txtPrecioSalon;
+        private RestoOS.UI.RLabel lblSalonCap;
+        private RestoOS.UI.RSwitch swDisponible;
+        private RestoOS.UI.RButton btnFoto;
+        private RestoOS.Views.Carta.DishImage imgPreview;
+        private RestoOS.UI.RComboBox cmbCategoria;
+        private RestoOS.UI.RLabel lblCategoria;
+        private RestoOS.UI.RTextBox txtNombre;
+        private RestoOS.UI.RLabel lblNombre;
+        private RestoOS.UI.RLabel lblEditSub;
+        private RestoOS.UI.RLabel lblEditTitle;
+        private RestoOS.UI.RLabel lblEditIcon;
+        private RestoOS.Shell.ShellTopBar topBar;
+        private RestoOS.Shell.ShellSidebar sidebar;
     }
 }

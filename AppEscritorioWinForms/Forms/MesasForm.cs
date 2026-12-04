@@ -3,12 +3,12 @@ using System.Collections.Generic;
 using System.Globalization;
 using System.Linq;
 using System.Windows.Forms;
-using app_escritorio.Data;
-using app_escritorio.UI;
-using app_escritorio.Utils;
-using app_escritorio.Views.Mesas;
+using RestoOS.Data;
+using RestoOS.UI;
+using RestoOS.Utils;
+using RestoOS.Views.Mesas;
 
-namespace app_escritorio.Forms
+namespace RestoOS.Forms
 {
     /// <summary>
     /// Mesas y Salón (migración de MesasView.xaml de WPF): plano de mesas por salón, detalle y apertura en el POS.

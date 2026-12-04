@@ -3,11 +3,11 @@ using System.Collections.Generic;
 using System.Globalization;
 using System.Linq;
 using System.Windows.Forms;
-using app_escritorio.Data;
-using app_escritorio.Models;
-using app_escritorio.UI;
+using RestoOS.Data;
+using RestoOS.Models;
+using RestoOS.UI;
 
-namespace app_escritorio.Forms
+namespace RestoOS.Forms
 {
     /// <summary>
     /// Reservas (migración de ReservasView.xaml de WPF): calendario a la izquierda y agenda del día a la derecha.

@@ -1,4 +1,4 @@
-﻿namespace app_escritorio.Views.Carta
+﻿namespace RestoOS.Views.Carta
 {
     partial class InsumoLinkRow
     {
@@ -15,9 +15,9 @@
 
         private void InitializeComponent()
         {
-            this.lblNombre = new app_escritorio.UI.RLabel();
-            this.chipCantidad = new app_escritorio.UI.RChip();
-            this.btnQuitar = new app_escritorio.UI.RButton();
+            this.lblNombre = new RestoOS.UI.RLabel();
+            this.chipCantidad = new RestoOS.UI.RChip();
+            this.btnQuitar = new RestoOS.UI.RButton();
             this.SuspendLayout();
             // 
             // lblNombre
@@ -30,13 +30,13 @@
             this.lblNombre.TabIndex = 0;
             this.lblNombre.Text = "Ojo de bife madurado";
             this.lblNombre.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.lblNombre.TextStyle = app_escritorio.UI.TextStyle.Body;
+            this.lblNombre.TextStyle = RestoOS.UI.TextStyle.Body;
             // 
             // chipCantidad
             // 
             this.chipCantidad.AccentColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(180)))), ((int)(((byte)(171)))));
             this.chipCantidad.Anchor = ((System.Windows.Forms.AnchorStyles)(System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right));
-            this.chipCantidad.ChipStyle = app_escritorio.UI.ChipStyle.Soft;
+            this.chipCantidad.ChipStyle = RestoOS.UI.ChipStyle.Soft;
             this.chipCantidad.Location = new System.Drawing.Point(210, 6);
             this.chipCantidad.Name = "chipCantidad";
             this.chipCantidad.Size = new System.Drawing.Size(90, 22);
@@ -53,7 +53,7 @@
             this.btnQuitar.Size = new System.Drawing.Size(26, 26);
             this.btnQuitar.TabIndex = 2;
             this.btnQuitar.Text = "×";
-            this.btnQuitar.Variant = app_escritorio.UI.ButtonVariant.Icon;
+            this.btnQuitar.Variant = RestoOS.UI.ButtonVariant.Icon;
             this.btnQuitar.Click += new System.EventHandler(this.BtnQuitar_Click);
             // 
             // InsumoLinkRow
@@ -61,11 +61,11 @@
             this.AutoScaleDimensions = new System.Drawing.SizeF(7F, 15F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.CornerRadius = 8;
-            this.HoverSurface = app_escritorio.UI.SurfaceLevel.Highest;
+            this.HoverSurface = RestoOS.UI.SurfaceLevel.Highest;
             this.Margin = new System.Windows.Forms.Padding(0, 0, 0, 6);
             this.Name = "InsumoLinkRow";
             this.Size = new System.Drawing.Size(320, 34);
-            this.Surface = app_escritorio.UI.SurfaceLevel.Highest;
+            this.Surface = RestoOS.UI.SurfaceLevel.Highest;
             this.Controls.Add(this.lblNombre);
             this.Controls.Add(this.chipCantidad);
             this.Controls.Add(this.btnQuitar);
@@ -74,8 +74,8 @@
 
         #endregion
 
-        private app_escritorio.UI.RLabel lblNombre;
-        private app_escritorio.UI.RChip chipCantidad;
-        private app_escritorio.UI.RButton btnQuitar;
+        private RestoOS.UI.RLabel lblNombre;
+        private RestoOS.UI.RChip chipCantidad;
+        private RestoOS.UI.RButton btnQuitar;
     }
 }

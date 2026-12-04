@@ -3,11 +3,11 @@ using System.ComponentModel;
 using System.Drawing;
 using System.Linq;
 using System.Windows.Forms;
-using app_escritorio.Models;
-using app_escritorio.UI;
-using app_escritorio.Utils;
+using RestoOS.Models;
+using RestoOS.UI;
+using RestoOS.Utils;
 
-namespace app_escritorio.Views.Carta
+namespace RestoOS.Views.Carta
 {
     /// <summary>
     /// Tarjeta de un plato del Menú digital: foto con estado, nombre, descripción, etiquetas dietéticas,

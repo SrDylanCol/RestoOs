@@ -3,11 +3,11 @@ using System.Collections.Generic;
 using System.Drawing;
 using System.Linq;
 using System.Windows.Forms;
-using app_escritorio.Data;
-using app_escritorio.Models;
-using app_escritorio.Utils;
+using RestoOS.Data;
+using RestoOS.Models;
+using RestoOS.Utils;
 
-namespace app_escritorio.Forms
+namespace RestoOS.Forms
 {
     /// <summary>Historial de ventas de los últimos 30 días (desde Menú digital). Lee la tabla Venta con VentaStore.</summary>
     public partial class OrderHistoryForm : Form

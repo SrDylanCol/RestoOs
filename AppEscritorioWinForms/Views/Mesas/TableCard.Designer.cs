@@ -1,4 +1,4 @@
-﻿namespace app_escritorio.Views.Mesas
+﻿namespace RestoOS.Views.Mesas
 {
     partial class TableCard
     {
@@ -15,13 +15,13 @@
 
         private void InitializeComponent()
         {
-            this.lblNumber = new app_escritorio.UI.RLabel();
-            this.lblStatus = new app_escritorio.UI.RLabel();
-            this.lblCapacity = new app_escritorio.UI.RLabel();
-            this.lblTotal = new app_escritorio.UI.RLabel();
-            this.btnOpen = new app_escritorio.UI.RButton();
-            this.btnEdit = new app_escritorio.UI.RButton();
-            this.btnDelete = new app_escritorio.UI.RButton();
+            this.lblNumber = new RestoOS.UI.RLabel();
+            this.lblStatus = new RestoOS.UI.RLabel();
+            this.lblCapacity = new RestoOS.UI.RLabel();
+            this.lblTotal = new RestoOS.UI.RLabel();
+            this.btnOpen = new RestoOS.UI.RButton();
+            this.btnEdit = new RestoOS.UI.RButton();
+            this.btnDelete = new RestoOS.UI.RButton();
             this.SuspendLayout();
             // 
             // lblNumber
@@ -32,7 +32,7 @@
             this.lblNumber.TabIndex = 0;
             this.lblNumber.Text = "1";
             this.lblNumber.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.lblNumber.TextStyle = app_escritorio.UI.TextStyle.Number;
+            this.lblNumber.TextStyle = RestoOS.UI.TextStyle.Number;
             this.lblNumber.Click += new System.EventHandler(this.Card_Click);
             // 
             // lblStatus
@@ -44,7 +44,7 @@
             this.lblStatus.TabIndex = 1;
             this.lblStatus.Text = "Libre";
             this.lblStatus.TextAlign = System.Drawing.ContentAlignment.TopRight;
-            this.lblStatus.TextStyle = app_escritorio.UI.TextStyle.Overline;
+            this.lblStatus.TextStyle = RestoOS.UI.TextStyle.Overline;
             this.lblStatus.Click += new System.EventHandler(this.Card_Click);
             // 
             // lblCapacity
@@ -54,7 +54,7 @@
             this.lblCapacity.Size = new System.Drawing.Size(212, 18);
             this.lblCapacity.TabIndex = 2;
             this.lblCapacity.Text = "2 personas";
-            this.lblCapacity.TextStyle = app_escritorio.UI.TextStyle.Muted;
+            this.lblCapacity.TextStyle = RestoOS.UI.TextStyle.Muted;
             this.lblCapacity.Click += new System.EventHandler(this.Card_Click);
             // 
             // lblTotal
@@ -64,7 +64,7 @@
             this.lblTotal.Size = new System.Drawing.Size(212, 20);
             this.lblTotal.TabIndex = 3;
             this.lblTotal.Text = "$0";
-            this.lblTotal.TextStyle = app_escritorio.UI.TextStyle.AccentBold;
+            this.lblTotal.TextStyle = RestoOS.UI.TextStyle.AccentBold;
             this.lblTotal.Click += new System.EventHandler(this.Card_Click);
             // 
             // btnOpen
@@ -87,7 +87,7 @@
             this.btnEdit.Size = new System.Drawing.Size(60, 30);
             this.btnEdit.TabIndex = 5;
             this.btnEdit.Text = "Editar";
-            this.btnEdit.Variant = app_escritorio.UI.ButtonVariant.Secondary;
+            this.btnEdit.Variant = RestoOS.UI.ButtonVariant.Secondary;
             this.btnEdit.Click += new System.EventHandler(this.BtnEdit_Click);
             // 
             // btnDelete
@@ -98,7 +98,7 @@
             this.btnDelete.Size = new System.Drawing.Size(30, 30);
             this.btnDelete.TabIndex = 6;
             this.btnDelete.Text = "×";
-            this.btnDelete.Variant = app_escritorio.UI.ButtonVariant.Danger;
+            this.btnDelete.Variant = RestoOS.UI.ButtonVariant.Danger;
             this.btnDelete.Click += new System.EventHandler(this.BtnDelete_Click);
             // 
             // TableCard
@@ -115,23 +115,23 @@
             this.Controls.Add(this.lblNumber);
             this.CornerRadius = 14;
             this.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.HoverSurface = app_escritorio.UI.SurfaceLevel.Container;
+            this.HoverSurface = RestoOS.UI.SurfaceLevel.Container;
             this.Margin = new System.Windows.Forms.Padding(0, 0, 12, 12);
             this.Name = "TableCard";
             this.Size = new System.Drawing.Size(240, 160);
-            this.Surface = app_escritorio.UI.SurfaceLevel.Container;
+            this.Surface = RestoOS.UI.SurfaceLevel.Container;
             this.Click += new System.EventHandler(this.Card_Click);
             this.ResumeLayout(false);
         }
 
         #endregion
 
-        private app_escritorio.UI.RLabel lblNumber;
-        private app_escritorio.UI.RLabel lblStatus;
-        private app_escritorio.UI.RLabel lblCapacity;
-        private app_escritorio.UI.RLabel lblTotal;
-        private app_escritorio.UI.RButton btnOpen;
-        private app_escritorio.UI.RButton btnEdit;
-        private app_escritorio.UI.RButton btnDelete;
+        private RestoOS.UI.RLabel lblNumber;
+        private RestoOS.UI.RLabel lblStatus;
+        private RestoOS.UI.RLabel lblCapacity;
+        private RestoOS.UI.RLabel lblTotal;
+        private RestoOS.UI.RButton btnOpen;
+        private RestoOS.UI.RButton btnEdit;
+        private RestoOS.UI.RButton btnDelete;
     }
 }

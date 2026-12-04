@@ -1,9 +1,9 @@
 ﻿using System.ComponentModel;
 using System.Drawing;
 using System.Windows.Forms;
-using app_escritorio.Utils;
+using RestoOS.Utils;
 
-namespace app_escritorio.UI
+namespace RestoOS.UI
 {
     /// <summary>Estilos de texto, tomados de los TextBlock de la versión WPF.</summary>
     public enum TextStyle

@@ -1,9 +1,9 @@
 ﻿using System;
 using System.ComponentModel;
-using app_escritorio.Models;
-using app_escritorio.UI;
+using RestoOS.Models;
+using RestoOS.UI;
 
-namespace app_escritorio.Views.Carta
+namespace RestoOS.Views.Carta
 {
     /// <summary>Fila de un insumo vinculado a un plato ("Ojo de bife madurado · -0,4 kg · ×").</summary>
     [ToolboxItem(true)]

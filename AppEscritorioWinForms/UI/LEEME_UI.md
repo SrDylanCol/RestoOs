@@ -4,7 +4,7 @@ Réplica en WinForms del tema de la versión WPF (`App.xaml`). Todo se edita des
 
 ## Cómo se usa
 
-1. **Compila una vez** (Ctrl+Shift+B). Los controles aparecen en el Cuadro de herramientas, en la sección *app escritorio Components*.
+1. **Compila una vez** (Ctrl+Shift+B). Los controles aparecen en el Cuadro de herramientas, en la sección *RestoOS Components*.
 2. Arrástralos a cualquier formulario o UserControl.
 3. En Propiedades, busca la categoría **RestoOS** y elige el estilo. No hace falta escribir colores ni fuentes a mano.
 

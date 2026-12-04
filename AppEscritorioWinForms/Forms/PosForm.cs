@@ -5,11 +5,11 @@ using System.Globalization;
 using System.Linq;
 using System.Text;
 using System.Windows.Forms;
-using app_escritorio.Data;
-using app_escritorio.UI;
-using app_escritorio.Views.Pos;
+using RestoOS.Data;
+using RestoOS.UI;
+using RestoOS.Views.Pos;
 
-namespace app_escritorio.Forms
+namespace RestoOS.Forms
 {
     /// <summary>
     /// Punto de venta (migración 1:1 de PosView.xaml de WPF).

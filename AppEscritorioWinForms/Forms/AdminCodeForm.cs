@@ -1,9 +1,9 @@
 ﻿using System;
 using System.Drawing;
 using System.Windows.Forms;
-using app_escritorio.Data;
+using RestoOS.Data;
 
-namespace app_escritorio.Forms
+namespace RestoOS.Forms
 {
     /// <summary>
     /// Teclado de PIN. Valida contra la tabla Usuario con sp_ValidarPin (el PIN se guarda cifrado).

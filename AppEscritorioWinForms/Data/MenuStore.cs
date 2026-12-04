@@ -3,10 +3,10 @@ using System.Collections.Generic;
 using System.IO;
 using System.Linq;
 using System.Xml.Serialization;
-using app_escritorio.Models;
+using RestoOS.Models;
 using Microsoft.Data.SqlClient;
 
-namespace app_escritorio.Data
+namespace RestoOS.Data
 {
     public class MenuData
     {

@@ -1,9 +1,9 @@
 ﻿using System;
 using System.Collections.Generic;
 using System.Linq;
-using app_escritorio.Models;
+using RestoOS.Models;
 
-namespace app_escritorio.Data
+namespace RestoOS.Data
 {
     /// <summary>Unidades de medida que acepta la base (CHECK de Insumo.Unidad).</summary>
     public static class Unidades

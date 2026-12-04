@@ -1,4 +1,4 @@
-namespace app_escritorio.Forms
+namespace RestoOS.Forms
 {
     partial class UsuariosForm
     {
@@ -15,19 +15,19 @@ namespace app_escritorio.Forms
 
         private void InitializeComponent()
         {
-            this.root = new app_escritorio.UI.RPanel();
+            this.root = new RestoOS.UI.RPanel();
             this.layout = new System.Windows.Forms.TableLayoutPanel();
-            this.header = new app_escritorio.UI.RPanel();
-            this.btnAdd = new app_escritorio.UI.RButton();
-            this.badgeAdmin = new app_escritorio.UI.RBadge();
-            this.lblTitle = new app_escritorio.UI.RLabel();
-            this.filters = new app_escritorio.UI.RPanel();
-            this.lblCount = new app_escritorio.UI.RLabel();
-            this.swShowInactive = new app_escritorio.UI.RSwitch();
-            this.cmbRol = new app_escritorio.UI.RComboBox();
-            this.txtSearch = new app_escritorio.UI.RTextBox();
-            this.gridCard = new app_escritorio.UI.RPanel();
-            this.grid = new app_escritorio.UI.RDataGridView();
+            this.header = new RestoOS.UI.RPanel();
+            this.btnAdd = new RestoOS.UI.RButton();
+            this.badgeAdmin = new RestoOS.UI.RBadge();
+            this.lblTitle = new RestoOS.UI.RLabel();
+            this.filters = new RestoOS.UI.RPanel();
+            this.lblCount = new RestoOS.UI.RLabel();
+            this.swShowInactive = new RestoOS.UI.RSwitch();
+            this.cmbRol = new RestoOS.UI.RComboBox();
+            this.txtSearch = new RestoOS.UI.RTextBox();
+            this.gridCard = new RestoOS.UI.RPanel();
+            this.grid = new RestoOS.UI.RDataGridView();
             this.colNombre = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.colRol = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.colEstado = new System.Windows.Forms.DataGridViewTextBoxColumn();
@@ -35,9 +35,9 @@ namespace app_escritorio.Forms
             this.colCreado = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.colEditar = new System.Windows.Forms.DataGridViewButtonColumn();
             this.colToggle = new System.Windows.Forms.DataGridViewButtonColumn();
-            this.lblFootnote = new app_escritorio.UI.RLabel();
-            this.topBar = new app_escritorio.Shell.ShellTopBar();
-            this.sidebar = new app_escritorio.Shell.ShellSidebar();
+            this.lblFootnote = new RestoOS.UI.RLabel();
+            this.topBar = new RestoOS.Shell.ShellTopBar();
+            this.sidebar = new RestoOS.Shell.ShellSidebar();
             this.root.SuspendLayout();
             this.layout.SuspendLayout();
             this.header.SuspendLayout();
@@ -54,7 +54,7 @@ namespace app_escritorio.Forms
             this.root.Name = "root";
             this.root.Padding = new System.Windows.Forms.Padding(24);
             this.root.Size = new System.Drawing.Size(1100, 780);
-            this.root.Surface = app_escritorio.UI.SurfaceLevel.Surface;
+            this.root.Surface = RestoOS.UI.SurfaceLevel.Surface;
             this.root.TabIndex = 0;
             // 
             // layout
@@ -86,7 +86,7 @@ namespace app_escritorio.Forms
             this.header.Margin = new System.Windows.Forms.Padding(0);
             this.header.Name = "header";
             this.header.Size = new System.Drawing.Size(1052, 60);
-            this.header.Surface = app_escritorio.UI.SurfaceLevel.Transparent;
+            this.header.Surface = RestoOS.UI.SurfaceLevel.Transparent;
             this.header.TabIndex = 0;
             // 
             // btnAdd
@@ -97,12 +97,12 @@ namespace app_escritorio.Forms
             this.btnAdd.Size = new System.Drawing.Size(168, 38);
             this.btnAdd.TabIndex = 2;
             this.btnAdd.Text = "+ Nuevo usuario";
-            this.btnAdd.Variant = app_escritorio.UI.ButtonVariant.Primary;
+            this.btnAdd.Variant = RestoOS.UI.ButtonVariant.Primary;
             this.btnAdd.Click += new System.EventHandler(this.BtnAdd_Click);
             // 
             // badgeAdmin
             // 
-            this.badgeAdmin.Kind = app_escritorio.UI.BadgeKind.Primary;
+            this.badgeAdmin.Kind = RestoOS.UI.BadgeKind.Primary;
             this.badgeAdmin.Location = new System.Drawing.Point(196, 18);
             this.badgeAdmin.Name = "badgeAdmin";
             this.badgeAdmin.Size = new System.Drawing.Size(94, 24);
@@ -117,7 +117,7 @@ namespace app_escritorio.Forms
             this.lblTitle.TabIndex = 0;
             this.lblTitle.Text = "Usuarios";
             this.lblTitle.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.lblTitle.TextStyle = app_escritorio.UI.TextStyle.Hero;
+            this.lblTitle.TextStyle = RestoOS.UI.TextStyle.Hero;
             // 
             // filters
             // 
@@ -130,7 +130,7 @@ namespace app_escritorio.Forms
             this.filters.Margin = new System.Windows.Forms.Padding(0);
             this.filters.Name = "filters";
             this.filters.Size = new System.Drawing.Size(1052, 56);
-            this.filters.Surface = app_escritorio.UI.SurfaceLevel.Transparent;
+            this.filters.Surface = RestoOS.UI.SurfaceLevel.Transparent;
             this.filters.TabIndex = 1;
             // 
             // lblCount
@@ -142,7 +142,7 @@ namespace app_escritorio.Forms
             this.lblCount.TabIndex = 3;
             this.lblCount.Text = "0 usuarios";
             this.lblCount.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
-            this.lblCount.TextStyle = app_escritorio.UI.TextStyle.Caption;
+            this.lblCount.TextStyle = RestoOS.UI.TextStyle.Caption;
             // 
             // swShowInactive
             // 
@@ -180,7 +180,7 @@ namespace app_escritorio.Forms
             this.gridCard.Name = "gridCard";
             this.gridCard.Padding = new System.Windows.Forms.Padding(8);
             this.gridCard.Size = new System.Drawing.Size(1052, 516);
-            this.gridCard.Surface = app_escritorio.UI.SurfaceLevel.Lowest;
+            this.gridCard.Surface = RestoOS.UI.SurfaceLevel.Lowest;
             this.gridCard.TabIndex = 2;
             // 
             // grid
@@ -262,7 +262,7 @@ namespace app_escritorio.Forms
             this.lblFootnote.TabIndex = 3;
             this.lblFootnote.Text = "El PIN se guarda cifrado (SHA-256) y es el que se pide al iniciar sesión. Los usuarios no se eliminan: se desactivan para conservar el historial de ventas.";
             this.lblFootnote.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.lblFootnote.TextStyle = app_escritorio.UI.TextStyle.Caption;
+            this.lblFootnote.TextStyle = RestoOS.UI.TextStyle.Caption;
             // 
             // topBar
             // 
@@ -308,19 +308,19 @@ namespace app_escritorio.Forms
 
         #endregion
 
-        private app_escritorio.UI.RPanel root;
+        private RestoOS.UI.RPanel root;
         private System.Windows.Forms.TableLayoutPanel layout;
-        private app_escritorio.UI.RPanel header;
-        private app_escritorio.UI.RButton btnAdd;
-        private app_escritorio.UI.RBadge badgeAdmin;
-        private app_escritorio.UI.RLabel lblTitle;
-        private app_escritorio.UI.RPanel filters;
-        private app_escritorio.UI.RLabel lblCount;
-        private app_escritorio.UI.RSwitch swShowInactive;
-        private app_escritorio.UI.RComboBox cmbRol;
-        private app_escritorio.UI.RTextBox txtSearch;
-        private app_escritorio.UI.RPanel gridCard;
-        private app_escritorio.UI.RDataGridView grid;
+        private RestoOS.UI.RPanel header;
+        private RestoOS.UI.RButton btnAdd;
+        private RestoOS.UI.RBadge badgeAdmin;
+        private RestoOS.UI.RLabel lblTitle;
+        private RestoOS.UI.RPanel filters;
+        private RestoOS.UI.RLabel lblCount;
+        private RestoOS.UI.RSwitch swShowInactive;
+        private RestoOS.UI.RComboBox cmbRol;
+        private RestoOS.UI.RTextBox txtSearch;
+        private RestoOS.UI.RPanel gridCard;
+        private RestoOS.UI.RDataGridView grid;
         private System.Windows.Forms.DataGridViewTextBoxColumn colNombre;
         private System.Windows.Forms.DataGridViewTextBoxColumn colRol;
         private System.Windows.Forms.DataGridViewTextBoxColumn colEstado;
@@ -328,8 +328,8 @@ namespace app_escritorio.Forms
         private System.Windows.Forms.DataGridViewTextBoxColumn colCreado;
         private System.Windows.Forms.DataGridViewButtonColumn colEditar;
         private System.Windows.Forms.DataGridViewButtonColumn colToggle;
-        private app_escritorio.UI.RLabel lblFootnote;
-        private app_escritorio.Shell.ShellTopBar topBar;
-        private app_escritorio.Shell.ShellSidebar sidebar;
+        private RestoOS.UI.RLabel lblFootnote;
+        private RestoOS.Shell.ShellTopBar topBar;
+        private RestoOS.Shell.ShellSidebar sidebar;
     }
 }

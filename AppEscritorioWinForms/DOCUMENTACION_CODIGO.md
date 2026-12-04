@@ -1,4 +1,4 @@
-# Documentación del código — RestoOS ("app escritorio")
+# Documentación del código — RestoOS
 
 Aplicación de escritorio **Windows Forms sobre .NET 8** (`net8.0-windows`) para gestionar un restaurante pequeño:
 POS, Mesas, Cocina KDS, Inventario, Reservas, Delivery, Menú, Reportes, Configuración y Módulos.
@@ -15,7 +15,7 @@ Otros documentos: [README principal](../README.md) (visión general, roles y est
 |---|---|
 | Lenguaje | C# (code-behind, sin MVVM ni inyección de dependencias) |
 | Framework | .NET 8 (`net8.0-windows`, WinForms, `WinExe`, proyecto SDK) |
-| Namespace raíz | `app_escritorio` |
+| Namespace raíz | `RestoOS` |
 | Diseño | Todo se edita en el **diseñador de Visual Studio** (`*.Designer.cs` sin código propio) |
 | Dependencias externas | Ninguna (sin NuGet) |
 
@@ -144,7 +144,7 @@ Chef, que también son filtros), buscador, chips de categoría, grilla de `DishC
 |---|---|
 | `Category.cs`, `MenuItem.cs` | Carta: `MenuItem` (precios salón/delivery, comisión, stock, disponibilidad, foto, etiquetas, filtros dietéticos, insumos) e `InsumoLink` |
 | `OrderRecord.cs` | `OrderRecord`, `OrderRecordLine` (historial) |
-| `PosModels.cs` | `Product`, `OrderLine` del POS (namespace `app_escritorio.Forms`) |
+| `PosModels.cs` | `Product`, `OrderLine` del POS (namespace `RestoOS.Forms`) |
 | `ModuloModels.cs` | `KdsOrder`/`KdsItem`, `Insumo`, `Reserva`, `PedidoDelivery`, `Venta`/`VentaItem` (datos DEMO) |
 
 ## 9. Agregar una sección nueva

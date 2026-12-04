@@ -1,4 +1,4 @@
-﻿namespace app_escritorio.Forms
+﻿namespace RestoOS.Forms
 {
     partial class DeliveryForm
     {
@@ -17,22 +17,22 @@
         {
             DataGridViewCellStyle dataGridViewCellStyle1 = new DataGridViewCellStyle();
             DataGridViewCellStyle dataGridViewCellStyle2 = new DataGridViewCellStyle();
-            root = new app_escritorio.UI.RPanel();
+            root = new RestoOS.UI.RPanel();
             layout = new TableLayoutPanel();
-            header = new app_escritorio.UI.RPanel();
-            btnNew = new app_escritorio.UI.RButton();
-            btnSync = new app_escritorio.UI.RButton();
-            lblDemo = new app_escritorio.UI.RLabel();
-            pnlAggregator = new app_escritorio.UI.RPanel();
-            lblAggregator = new app_escritorio.UI.RLabel();
-            lblAggregatorDot = new app_escritorio.UI.RLabel();
-            lblTitle = new app_escritorio.UI.RLabel();
-            filters = new app_escritorio.UI.RPanel();
-            cmbEstado = new app_escritorio.UI.RComboBox();
-            cmbPlataforma = new app_escritorio.UI.RComboBox();
-            txtSearch = new app_escritorio.UI.RTextBox();
-            gridCard = new app_escritorio.UI.RPanel();
-            grid = new app_escritorio.UI.RDataGridView();
+            header = new RestoOS.UI.RPanel();
+            btnNew = new RestoOS.UI.RButton();
+            btnSync = new RestoOS.UI.RButton();
+            lblDemo = new RestoOS.UI.RLabel();
+            pnlAggregator = new RestoOS.UI.RPanel();
+            lblAggregator = new RestoOS.UI.RLabel();
+            lblAggregatorDot = new RestoOS.UI.RLabel();
+            lblTitle = new RestoOS.UI.RLabel();
+            filters = new RestoOS.UI.RPanel();
+            cmbEstado = new RestoOS.UI.RComboBox();
+            cmbPlataforma = new RestoOS.UI.RComboBox();
+            txtSearch = new RestoOS.UI.RTextBox();
+            gridCard = new RestoOS.UI.RPanel();
+            grid = new RestoOS.UI.RDataGridView();
             colHora = new DataGridViewTextBoxColumn();
             colPlataforma = new DataGridViewTextBoxColumn();
             colId = new DataGridViewTextBoxColumn();
@@ -43,9 +43,9 @@
             colEditar = new DataGridViewButtonColumn();
             colDelete = new DataGridViewButtonColumn();
             colAvanzar = new DataGridViewButtonColumn();
-            lblFootnote = new app_escritorio.UI.RLabel();
-            topBar = new app_escritorio.Shell.ShellTopBar();
-            sidebar = new app_escritorio.Shell.ShellSidebar();
+            lblFootnote = new RestoOS.UI.RLabel();
+            topBar = new RestoOS.Shell.ShellTopBar();
+            sidebar = new RestoOS.Shell.ShellSidebar();
             root.SuspendLayout();
             layout.SuspendLayout();
             header.SuspendLayout();
@@ -405,22 +405,22 @@
 
         #endregion
 
-        private app_escritorio.UI.RPanel root;
+        private RestoOS.UI.RPanel root;
         private System.Windows.Forms.TableLayoutPanel layout;
-        private app_escritorio.UI.RPanel header;
-        private app_escritorio.UI.RButton btnNew;
-        private app_escritorio.UI.RButton btnSync;
-        private app_escritorio.UI.RLabel lblDemo;
-        private app_escritorio.UI.RPanel pnlAggregator;
-        private app_escritorio.UI.RLabel lblAggregator;
-        private app_escritorio.UI.RLabel lblAggregatorDot;
-        private app_escritorio.UI.RLabel lblTitle;
-        private app_escritorio.UI.RPanel filters;
-        private app_escritorio.UI.RComboBox cmbEstado;
-        private app_escritorio.UI.RComboBox cmbPlataforma;
-        private app_escritorio.UI.RTextBox txtSearch;
-        private app_escritorio.UI.RPanel gridCard;
-        private app_escritorio.UI.RDataGridView grid;
+        private RestoOS.UI.RPanel header;
+        private RestoOS.UI.RButton btnNew;
+        private RestoOS.UI.RButton btnSync;
+        private RestoOS.UI.RLabel lblDemo;
+        private RestoOS.UI.RPanel pnlAggregator;
+        private RestoOS.UI.RLabel lblAggregator;
+        private RestoOS.UI.RLabel lblAggregatorDot;
+        private RestoOS.UI.RLabel lblTitle;
+        private RestoOS.UI.RPanel filters;
+        private RestoOS.UI.RComboBox cmbEstado;
+        private RestoOS.UI.RComboBox cmbPlataforma;
+        private RestoOS.UI.RTextBox txtSearch;
+        private RestoOS.UI.RPanel gridCard;
+        private RestoOS.UI.RDataGridView grid;
         private System.Windows.Forms.DataGridViewTextBoxColumn colHora;
         private System.Windows.Forms.DataGridViewTextBoxColumn colPlataforma;
         private System.Windows.Forms.DataGridViewTextBoxColumn colId;
@@ -431,8 +431,8 @@
         private System.Windows.Forms.DataGridViewButtonColumn colEditar;
         private System.Windows.Forms.DataGridViewButtonColumn colDelete;
         private System.Windows.Forms.DataGridViewButtonColumn colAvanzar;
-        private app_escritorio.UI.RLabel lblFootnote;
-        private app_escritorio.Shell.ShellTopBar topBar;
-        private app_escritorio.Shell.ShellSidebar sidebar;
+        private RestoOS.UI.RLabel lblFootnote;
+        private RestoOS.Shell.ShellTopBar topBar;
+        private RestoOS.Shell.ShellSidebar sidebar;
     }
 }
