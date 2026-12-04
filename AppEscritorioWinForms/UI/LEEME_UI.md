@@ -47,7 +47,7 @@ Los colores y las fuentes salen de `Utils/Theme.cs`: si cambias un color ahí, c
 - En cada Form, `sidebar` y `topBar` son los controles reales de `Shell/ShellSidebar` y `Shell/ShellTopBar`. Para cambiar el menú o la barra, edítalos ahí: el cambio aparece en todas las secciones. En cada Form solo se ajusta `sidebar.ActiveRoute` (botón resaltado) y `topBar.RouteText` (título).
 - Al ejecutar hay una sola ventana: `Shell/ShellForm` crea el Form de la sección, le quita su sidebar y su barra (son copias para el diseñador) y lo muestra en `contentHost`.
 - `Data/ModuleStore.cs` guarda qué módulos están activos (`modules.dat`) y avisa al menú con `ModuleStateChanged`.
-- Los datos de KDS, Inventario, Reservas, Delivery y Reportes son DEMO en memoria (`Models/ModuloModels.cs`).
+- Los datos de KDS, Inventario, Reservas, Delivery y Reportes se leen de SQL Server con los `Data/*Store` (modelos en `Models/ModuloModels.cs`).
 
 ## Agregar una sección nueva
 

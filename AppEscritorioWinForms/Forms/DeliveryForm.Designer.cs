@@ -15,17 +15,15 @@
 
         private void InitializeComponent()
         {
+            components = new System.ComponentModel.Container();
             DataGridViewCellStyle dataGridViewCellStyle1 = new DataGridViewCellStyle();
             DataGridViewCellStyle dataGridViewCellStyle2 = new DataGridViewCellStyle();
             root = new RestoOS.UI.RPanel();
             layout = new TableLayoutPanel();
             header = new RestoOS.UI.RPanel();
             btnNew = new RestoOS.UI.RButton();
-            btnSync = new RestoOS.UI.RButton();
-            lblDemo = new RestoOS.UI.RLabel();
-            pnlAggregator = new RestoOS.UI.RPanel();
-            lblAggregator = new RestoOS.UI.RLabel();
-            lblAggregatorDot = new RestoOS.UI.RLabel();
+            btnRefresh = new RestoOS.UI.RButton();
+            lblSync = new RestoOS.UI.RLabel();
             lblTitle = new RestoOS.UI.RLabel();
             filters = new RestoOS.UI.RPanel();
             cmbEstado = new RestoOS.UI.RComboBox();
@@ -46,10 +44,10 @@
             lblFootnote = new RestoOS.UI.RLabel();
             topBar = new RestoOS.Shell.ShellTopBar();
             sidebar = new RestoOS.Shell.ShellSidebar();
+            refreshTimer = new System.Windows.Forms.Timer(components);
             root.SuspendLayout();
             layout.SuspendLayout();
             header.SuspendLayout();
-            pnlAggregator.SuspendLayout();
             filters.SuspendLayout();
             gridCard.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)grid).BeginInit();
@@ -88,9 +86,8 @@
             // header
             // 
             header.Controls.Add(btnNew);
-            header.Controls.Add(btnSync);
-            header.Controls.Add(lblDemo);
-            header.Controls.Add(pnlAggregator);
+            header.Controls.Add(btnRefresh);
+            header.Controls.Add(lblSync);
             header.Controls.Add(lblTitle);
             header.Dock = DockStyle.Fill;
             header.Location = new Point(0, 0);
@@ -111,57 +108,27 @@
             btnNew.Text = "+ Nuevo pedido";
             btnNew.Click += BtnNew_Click;
             // 
-            // btnSync
+            // btnRefresh
             // 
-            btnSync.Anchor = AnchorStyles.Top | AnchorStyles.Right;
-            btnSync.Font = new Font("Segoe UI", 9.75F);
-            btnSync.Location = new Point(722, 10);
-            btnSync.Name = "btnSync";
-            btnSync.Size = new Size(180, 38);
-            btnSync.TabIndex = 3;
-            btnSync.Text = "↻  Sincronizar menú";
-            btnSync.Variant = UI.ButtonVariant.Secondary;
-            btnSync.Click += BtnSync_Click;
+            btnRefresh.Anchor = AnchorStyles.Top | AnchorStyles.Right;
+            btnRefresh.Font = new Font("Segoe UI", 9.75F);
+            btnRefresh.Location = new Point(762, 10);
+            btnRefresh.Name = "btnRefresh";
+            btnRefresh.Size = new Size(140, 38);
+            btnRefresh.TabIndex = 3;
+            btnRefresh.Text = "↻  Actualizar";
+            btnRefresh.Variant = UI.ButtonVariant.Secondary;
+            btnRefresh.Click += BtnRefresh_Click;
             // 
-            // lblDemo
+            // lblSync
             // 
-            lblDemo.Location = new Point(446, 12);
-            lblDemo.Name = "lblDemo";
-            lblDemo.Size = new Size(120, 32);
-            lblDemo.TabIndex = 2;
-            lblDemo.Text = "DEMO frontend";
-            lblDemo.TextAlign = ContentAlignment.MiddleLeft;
-            lblDemo.TextStyle = UI.TextStyle.Overline;
-            // 
-            // pnlAggregator
-            // 
-            pnlAggregator.Controls.Add(lblAggregator);
-            pnlAggregator.Controls.Add(lblAggregatorDot);
-            pnlAggregator.CornerRadius = 8;
-            pnlAggregator.Location = new Point(176, 12);
-            pnlAggregator.Name = "pnlAggregator";
-            pnlAggregator.Size = new Size(256, 32);
-            pnlAggregator.TabIndex = 1;
-            // 
-            // lblAggregator
-            // 
-            lblAggregator.Location = new Point(26, 0);
-            lblAggregator.Name = "lblAggregator";
-            lblAggregator.Size = new Size(220, 32);
-            lblAggregator.TabIndex = 1;
-            lblAggregator.Text = "Agregador conectado (DEMO)";
-            lblAggregator.TextAlign = ContentAlignment.MiddleLeft;
-            lblAggregator.TextStyle = UI.TextStyle.Caption;
-            // 
-            // lblAggregatorDot
-            // 
-            lblAggregatorDot.Location = new Point(8, 0);
-            lblAggregatorDot.Name = "lblAggregatorDot";
-            lblAggregatorDot.Size = new Size(18, 32);
-            lblAggregatorDot.TabIndex = 0;
-            lblAggregatorDot.Text = "●";
-            lblAggregatorDot.TextAlign = ContentAlignment.MiddleLeft;
-            lblAggregatorDot.TextStyle = UI.TextStyle.Positive;
+            lblSync.Location = new Point(176, 12);
+            lblSync.Name = "lblSync";
+            lblSync.Size = new Size(200, 32);
+            lblSync.TabIndex = 2;
+            lblSync.Text = "En vivo";
+            lblSync.TextAlign = ContentAlignment.MiddleLeft;
+            lblSync.TextStyle = UI.TextStyle.Overline;
             // 
             // lblTitle
             // 
@@ -197,7 +164,7 @@
             // 
             // cmbPlataforma
             // 
-            cmbPlataforma.Items.AddRange(new object[] { "Todas", "Rappi", "Uber Eats", "DiDi Food" });
+            cmbPlataforma.Items.AddRange(new object[] { "Todas", "Domicilio propio", "Rappi", "Uber Eats", "DiDi Food" });
             cmbPlataforma.Location = new Point(316, 12);
             cmbPlataforma.Name = "cmbPlataforma";
             cmbPlataforma.Size = new Size(170, 32);
@@ -356,7 +323,7 @@
             lblFootnote.Name = "lblFootnote";
             lblFootnote.Size = new Size(1050, 40);
             lblFootnote.TabIndex = 3;
-            lblFootnote.Text = "* Integración vía agregador/middleware simulada: Rappi/Uber Eats/DiDi Food llegan a la misma cola que salón. Sincronizar empuja precio/disponibilidad de Menú a plataformas.";
+            lblFootnote.Text = "* Domicilios propios cobrados en el POS y pedidos de Rappi / Uber Eats / DiDi Food cargados a mano con platos de la carta (precio delivery). Se actualiza solo cada 10 s.";
             lblFootnote.TextAlign = ContentAlignment.MiddleLeft;
             lblFootnote.TextStyle = UI.TextStyle.Caption;
             // 
@@ -366,7 +333,7 @@
             topBar.Location = new Point(272, 0);
             topBar.Name = "topBar";
             topBar.RoleText = "Administrador";
-            topBar.RouteText = "Delivery · DEMO";
+            topBar.RouteText = "Delivery";
             topBar.Size = new Size(1098, 64);
             topBar.TabIndex = 1;
             // 
@@ -379,6 +346,11 @@
             sidebar.Size = new Size(272, 749);
             sidebar.TabIndex = 2;
             sidebar.Load += sidebar_Load;
+            // 
+            // refreshTimer
+            // 
+            refreshTimer.Interval = 10000;
+            refreshTimer.Tick += RefreshTimer_Tick;
             // 
             // DeliveryForm
             // 
@@ -396,7 +368,6 @@
             root.ResumeLayout(false);
             layout.ResumeLayout(false);
             header.ResumeLayout(false);
-            pnlAggregator.ResumeLayout(false);
             filters.ResumeLayout(false);
             gridCard.ResumeLayout(false);
             ((System.ComponentModel.ISupportInitialize)grid).EndInit();
@@ -409,11 +380,8 @@
         private System.Windows.Forms.TableLayoutPanel layout;
         private RestoOS.UI.RPanel header;
         private RestoOS.UI.RButton btnNew;
-        private RestoOS.UI.RButton btnSync;
-        private RestoOS.UI.RLabel lblDemo;
-        private RestoOS.UI.RPanel pnlAggregator;
-        private RestoOS.UI.RLabel lblAggregator;
-        private RestoOS.UI.RLabel lblAggregatorDot;
+        private RestoOS.UI.RButton btnRefresh;
+        private RestoOS.UI.RLabel lblSync;
         private RestoOS.UI.RLabel lblTitle;
         private RestoOS.UI.RPanel filters;
         private RestoOS.UI.RComboBox cmbEstado;
@@ -434,5 +402,6 @@
         private RestoOS.UI.RLabel lblFootnote;
         private RestoOS.Shell.ShellTopBar topBar;
         private RestoOS.Shell.ShellSidebar sidebar;
+        private System.Windows.Forms.Timer refreshTimer;
     }
 }
