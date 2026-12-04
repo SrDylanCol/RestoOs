@@ -53,6 +53,7 @@
             this.lblTotalTitle = new RestoOS.UI.RLabel();
             this.lblTotal = new RestoOS.UI.RLabel();
             this.buttonsPanel = new System.Windows.Forms.Panel();
+            this.btnEnviarCocina = new RestoOS.UI.RButton();
             this.btnCobrar = new RestoOS.UI.RButton();
             this.btnVaciar = new RestoOS.UI.RButton();
             this.root.SuspendLayout();
@@ -201,7 +202,7 @@
             this.ticketLayout.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.AutoSize));
             this.ticketLayout.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 100F));
             this.ticketLayout.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 150F));
-            this.ticketLayout.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 104F));
+            this.ticketLayout.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 150F));
             this.ticketLayout.Size = new System.Drawing.Size(368, 716);
             this.ticketLayout.TabIndex = 0;
             // 
@@ -478,20 +479,32 @@
             // 
             this.buttonsPanel.Controls.Add(this.btnVaciar);
             this.buttonsPanel.Controls.Add(this.btnCobrar);
+            this.buttonsPanel.Controls.Add(this.btnEnviarCocina);
             this.buttonsPanel.Dock = System.Windows.Forms.DockStyle.Fill;
             this.buttonsPanel.Location = new System.Drawing.Point(0, 612);
             this.buttonsPanel.Margin = new System.Windows.Forms.Padding(0);
             this.buttonsPanel.Name = "buttonsPanel";
-            this.buttonsPanel.Size = new System.Drawing.Size(368, 104);
+            this.buttonsPanel.Size = new System.Drawing.Size(368, 150);
             this.buttonsPanel.TabIndex = 3;
+            // 
+            // btnEnviarCocina
+            // 
+            this.btnEnviarCocina.Anchor = ((System.Windows.Forms.AnchorStyles)(System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left | System.Windows.Forms.AnchorStyles.Right));
+            this.btnEnviarCocina.Location = new System.Drawing.Point(0, 4);
+            this.btnEnviarCocina.Name = "btnEnviarCocina";
+            this.btnEnviarCocina.Size = new System.Drawing.Size(368, 42);
+            this.btnEnviarCocina.TabIndex = 0;
+            this.btnEnviarCocina.Text = "Enviar a cocina";
+            this.btnEnviarCocina.Variant = RestoOS.UI.ButtonVariant.Secondary;
+            this.btnEnviarCocina.Click += new System.EventHandler(this.BtnEnviarCocina_Click);
             // 
             // btnCobrar
             // 
             this.btnCobrar.Anchor = ((System.Windows.Forms.AnchorStyles)(System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left | System.Windows.Forms.AnchorStyles.Right));
-            this.btnCobrar.Location = new System.Drawing.Point(0, 4);
+            this.btnCobrar.Location = new System.Drawing.Point(0, 52);
             this.btnCobrar.Name = "btnCobrar";
-            this.btnCobrar.Size = new System.Drawing.Size(368, 54);
-            this.btnCobrar.TabIndex = 0;
+            this.btnCobrar.Size = new System.Drawing.Size(368, 52);
+            this.btnCobrar.TabIndex = 1;
             this.btnCobrar.Text = "COBRAR";
             this.btnCobrar.Variant = RestoOS.UI.ButtonVariant.Primary;
             this.btnCobrar.Click += new System.EventHandler(this.BtnCobrar_Click);
@@ -499,10 +512,10 @@
             // btnVaciar
             // 
             this.btnVaciar.Anchor = ((System.Windows.Forms.AnchorStyles)(System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left | System.Windows.Forms.AnchorStyles.Right));
-            this.btnVaciar.Location = new System.Drawing.Point(0, 66);
+            this.btnVaciar.Location = new System.Drawing.Point(0, 110);
             this.btnVaciar.Name = "btnVaciar";
-            this.btnVaciar.Size = new System.Drawing.Size(368, 38);
-            this.btnVaciar.TabIndex = 1;
+            this.btnVaciar.Size = new System.Drawing.Size(368, 36);
+            this.btnVaciar.TabIndex = 2;
             this.btnVaciar.Text = "Vaciar pedido";
             this.btnVaciar.Variant = RestoOS.UI.ButtonVariant.Secondary;
             this.btnVaciar.Click += new System.EventHandler(this.BtnVaciar_Click);
@@ -598,6 +611,7 @@
         private RestoOS.UI.RLabel lblTotalTitle;
         private RestoOS.UI.RLabel lblTotal;
         private System.Windows.Forms.Panel buttonsPanel;
+        private RestoOS.UI.RButton btnEnviarCocina;
         private RestoOS.UI.RButton btnCobrar;
         private RestoOS.UI.RButton btnVaciar;
     }

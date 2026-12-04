@@ -30,7 +30,7 @@ namespace RestoOS.Views.Pos
             Line = line;
             if (line == null) return;
             lblName.Text = line.Name + (line.Quantity > 1 ? "  x" + line.Quantity : string.Empty);
-            lblDetail.Text = line.Detail;
+            lblDetail.Text = line.SentToKitchen ? line.Detail + " · ✓ En cocina" : line.Detail;
             lblQty.Text = line.Quantity.ToString();
             lblTotal.Text = line.TotalText;
 
@@ -38,6 +38,12 @@ namespace RestoOS.Views.Pos
             lblNotes.Text = hasNotes ? line.Notes : string.Empty;
             lblNotes.Visible = hasNotes;
             Height = hasNotes ? HeightWithNotes : HeightWithoutNotes;
+
+            // Las líneas enviadas a cocina se ven en otro tono y no se pueden quitar, bajar ni cambiar la nota.
+            bool editable = !line.SentToKitchen;
+            Surface = HoverSurface = editable ? SurfaceLevel.Container : SurfaceLevel.Lowest;
+            btnMinus.Enabled = btnPlus.Enabled = btnRemove.Enabled = btnNote.Enabled = editable;
+            btnMinus.Visible = btnPlus.Visible = btnRemove.Visible = editable;
         }
 
         private void BtnPlus_Click(object sender, EventArgs e) => PlusClicked?.Invoke(this, EventArgs.Empty);

@@ -24,6 +24,10 @@ namespace RestoOS.Forms
         private string _table = TicketStore.NoTable;
         private decimal _taxRate = 0.08m;
         private bool _loadingTax;
+        /// <summary>"Enviar a cocina" oculto: COBRAR y Vaciar subieron a su lugar.</summary>
+        private bool _kitchenHidden;
+        /// <summary>Lo que subieron, en proporción al alto del botón (así no depende del escalado de pantalla).</summary>
+        private double _kitchenGapRatio;
 
         public PosForm()
         {
@@ -64,6 +68,7 @@ namespace RestoOS.Forms
             _loadingTax = false;
             _taxRate = p / 100m;
             SetupTipoPedido();
+            UpdateKitchenButton();
             RefreshTotals();
         }
 
@@ -128,7 +133,8 @@ namespace RestoOS.Forms
         {
             var product = (sender as ProductTile)?.Product;
             if (product == null) return;
-            var line = _ticket.FirstOrDefault(x => x.Product.Name == product.Name && x.Product.Price == product.Price && string.IsNullOrEmpty(x.Notes));
+            // Un plato ya enviado a cocina no se suma: se agrega como línea nueva (pendiente de enviar).
+            var line = _ticket.FirstOrDefault(x => !x.SentToKitchen && x.Product.Name == product.Name && x.Product.Price == product.Price && string.IsNullOrEmpty(x.Notes));
             if (line == null) _ticket.Add(new OrderLine(product));
             else line.Quantity++;
             RefreshTicket();
@@ -154,10 +160,13 @@ namespace RestoOS.Forms
             {
                 var item = new TicketLineItem { Width = width };
                 item.SetLine(line);
-                item.PlusClicked += (s, e) => { line.Quantity++; RefreshTicket(); };
-                item.MinusClicked += (s, e) => { line.Quantity--; if (line.Quantity <= 0) _ticket.Remove(line); RefreshTicket(); };
-                item.RemoveClicked += (s, e) => { _ticket.Remove(line); RefreshTicket(); };
-                item.NoteClicked += (s, e) => EditNote(line);
+                if (!line.SentToKitchen)
+                {
+                    item.PlusClicked += (s, e) => { line.Quantity++; RefreshTicket(); };
+                    item.MinusClicked += (s, e) => { line.Quantity--; if (line.Quantity <= 0) _ticket.Remove(line); RefreshTicket(); };
+                    item.RemoveClicked += (s, e) => { _ticket.Remove(line); RefreshTicket(); };
+                    item.NoteClicked += (s, e) => EditNote(line);
+                }
                 flowTicket.Controls.Add(item);
             }
             lblEmpty.Visible = _ticket.Count == 0;
@@ -177,8 +186,84 @@ namespace RestoOS.Forms
             if (lblTaxLabel != null && !lblTaxLabel.IsDisposed) lblTaxLabel.Text = "Impuesto (" + (_taxRate * 100).ToString("0") + "%)";
             if (lblTax != null && !lblTax.IsDisposed) lblTax.Text = Money(tax);
             if (lblTotal != null && !lblTotal.IsDisposed) lblTotal.Text = Money(subtotal + tax);
-            btnCobrar.Enabled = _ticket != null && _ticket.Count > 0;
-            btnVaciar.Enabled = btnCobrar.Enabled;
+            bool hasAny = _ticket != null && _ticket.Count > 0;
+            bool hasUnsent = hasAny && _ticket.Any(l => !l.SentToKitchen);
+            bool hasSent = hasAny && _ticket.Any(l => l.SentToKitchen);
+            btnCobrar.Enabled = hasAny;
+            btnEnviarCocina.Enabled = hasUnsent;
+            btnVaciar.Enabled = hasUnsent;
+            btnVaciar.Text = hasSent ? "Quitar lo no enviado" : "Vaciar pedido";
+        }
+
+        // ===================== Cocina =====================
+
+        private static bool KdsOn => LocalSettings.IsModuleEnabled("kds");
+
+        /// <summary>
+        /// "Enviar a cocina" solo se muestra con el módulo Cocina (KDS) activo. Si se oculta, COBRAR y Vaciar
+        /// suben a su lugar y la fila de botones se achica (se mide en tiempo de ejecución para respetar el escalado).
+        /// </summary>
+        private void UpdateKitchenButton()
+        {
+            if (btnEnviarCocina == null || btnEnviarCocina.IsDisposed) return;
+            bool show = KdsOn;
+            if (show == !_kitchenHidden) { btnEnviarCocina.Visible = show; return; }
+
+            var row = ticketLayout.RowStyles[3];
+            int gap;
+            if (show)
+                gap = (int)Math.Round(_kitchenGapRatio * btnEnviarCocina.Height);
+            else
+            {
+                gap = btnCobrar.Top - btnEnviarCocina.Top;
+                _kitchenGapRatio = btnEnviarCocina.Height > 0 ? (double)gap / btnEnviarCocina.Height : 0;
+                gap = -gap;
+            }
+            btnCobrar.Top += gap;
+            btnVaciar.Top += gap;
+            row.Height = Math.Max(0, row.Height + gap);
+            _kitchenHidden = !show;
+            btnEnviarCocina.Visible = show;
+        }
+
+        private void BtnEnviarCocina_Click(object sender, EventArgs e) => EnviarACocina(true);
+
+        /// <summary>Envía las líneas pendientes a cocina. Devuelve false si hubo un error.</summary>
+        private bool EnviarACocina(bool confirmar)
+        {
+            if (_ticket == null || !_ticket.Any(l => !l.SentToKitchen)) return true;
+
+            ComandaStore.ResultadoEnvio result;
+            Cursor = Cursors.WaitCursor;
+            try
+            {
+                result = TicketStore.EnviarACocina(_table);
+            }
+            catch (Exception ex)
+            {
+                Db.ShowError("enviar el pedido a cocina", ex);
+                return false;
+            }
+            finally { Cursor = Cursors.Default; }
+
+            RefreshTicket();
+
+            string sinEstacion = result.SinEstacion.Count == 0 ? string.Empty
+                : "\n\nNo se enviaron (su categoría no tiene estación de cocina):\n" + string.Join("\n", result.SinEstacion) +
+                  "\n\nAsígnales una estación en Menú digital → Categorías.";
+
+            if (result.Comandas.Count == 0)
+            {
+                MessageBox.Show("No se envió nada a cocina." + sinEstacion, "Cocina", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                return true;
+            }
+            if (confirmar || sinEstacion.Length > 0)
+            {
+                string estaciones = string.Join(", ", result.Comandas.Select(c => c.Estacion).Distinct());
+                MessageBox.Show("Enviado a cocina: " + estaciones + "." + sinEstacion, "Cocina", MessageBoxButtons.OK,
+                    sinEstacion.Length > 0 ? MessageBoxIcon.Warning : MessageBoxIcon.Information);
+            }
+            return true;
         }
 
         /// <summary>Tasa elegida en % (0, 8, 19 ó 27).</summary>
@@ -213,8 +298,11 @@ namespace RestoOS.Forms
         private void BtnVaciar_Click(object sender, EventArgs e)
         {
             if (_ticket.Count == 0) return;
-            _ticket.Clear();
+            bool quedanEnviadas = TicketStore.ClearUnsent(_table);
             RefreshTicket();
+            if (quedanEnviadas)
+                MessageBox.Show("Se quitaron los platos sin enviar. Los que ya están en cocina no se borran desde el ticket.",
+                    "RestoOS", MessageBoxButtons.OK, MessageBoxIcon.Information);
         }
 
         private void CmbTax_SelectedIndexChanged(object sender, EventArgs e)
@@ -285,6 +373,15 @@ namespace RestoOS.Forms
             {
                 MessageBox.Show("Para domicilio completa cliente y dirección.", "RestoOS", MessageBoxButtons.OK, MessageBoxIcon.Warning);
                 return;
+            }
+
+            // Con Cocina (KDS) activa, lo que no se envió todavía se puede mandar antes de cobrar.
+            if (KdsOn && _ticket.Any(l => !l.SentToKitchen))
+            {
+                var answer = MessageBox.Show("Hay platos que todavía no se enviaron a cocina.\n\n¿Enviarlos antes de cobrar?",
+                    "Cocina", MessageBoxButtons.YesNoCancel, MessageBoxIcon.Question);
+                if (answer == DialogResult.Cancel) return;
+                if (answer == DialogResult.Yes && !EnviarACocina(false)) return;
             }
 
             decimal subtotal = _ticket.Sum(x => x.LineTotal);

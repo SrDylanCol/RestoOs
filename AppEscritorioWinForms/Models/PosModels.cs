@@ -28,6 +28,13 @@ namespace RestoOS.Forms
         public decimal LineTotal => Product.Price * Quantity;
         public string TotalText => LineTotal.ToString("C0", CultureInfo.GetCultureInfo("es-CO"));
 
+        /// <summary>Id de DetallePedido en la base (0 si aún no se recargó).</summary>
+        public int DetalleId { get; set; }
+        /// <summary>Id de Comanda si la línea ya fue enviada a cocina (null = pendiente).</summary>
+        public int? ComandaId { get; set; }
+        /// <summary>La línea ya está en cocina: no se puede quitar ni cambiar desde el ticket.</summary>
+        public bool SentToKitchen => ComandaId.HasValue;
+
         public OrderLine(Product product) { Product = product; }
     }
 }
