@@ -2,11 +2,11 @@
 using System.Globalization;
 using System.Windows.Forms;
 using System.Collections.Generic;
-using app_escritorio.Data;
-using app_escritorio.Models;
-using app_escritorio.UI;
+using RestoOS.Data;
+using RestoOS.Models;
+using RestoOS.UI;
 
-namespace app_escritorio.Forms
+namespace RestoOS.Forms
 {
     /// <summary>Vincula un insumo del almacén a un plato (cantidad que se descuenta por cada venta).</summary>
     public partial class InsumoLinkDialogForm : RDialogForm

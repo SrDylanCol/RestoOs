@@ -2,9 +2,9 @@
 using System.ComponentModel;
 using System.Drawing;
 using System.Windows.Forms;
-using app_escritorio.Utils;
+using RestoOS.Utils;
 
-namespace app_escritorio.UI
+namespace RestoOS.UI
 {
     /// <summary>
     /// ComboBox oscuro (lista desplegable con fondo SurfaceHigh, ítem seleccionado en Primary), como el de WPF.

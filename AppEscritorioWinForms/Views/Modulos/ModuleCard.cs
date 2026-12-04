@@ -1,10 +1,10 @@
 ﻿using System;
 using System.ComponentModel;
 using System.Drawing;
-using app_escritorio.UI;
-using app_escritorio.Utils;
+using RestoOS.UI;
+using RestoOS.Utils;
 
-namespace app_escritorio.Views.Modulos
+namespace RestoOS.Views.Modulos
 {
     /// <summary>
     /// Tarjeta de un módulo (ícono, título, descripción e interruptor "Módulo activado").

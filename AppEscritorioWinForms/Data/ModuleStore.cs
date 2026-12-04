@@ -1,7 +1,7 @@
 ﻿using System;
 using System.Collections.Generic;
 
-namespace app_escritorio.Data
+namespace RestoOS.Data
 {
     /// <summary>
     /// Módulos activados/desactivados (tabla Modulo). Lo usan la pantalla Módulos, el sidebar y el POS.

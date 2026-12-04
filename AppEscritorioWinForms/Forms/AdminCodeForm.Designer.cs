@@ -2,7 +2,7 @@
 using System.Drawing;
 using System.Windows.Forms;
 
-namespace app_escritorio.Forms
+namespace RestoOS.Forms
 {
     partial class AdminCodeForm
     {

@@ -1,4 +1,4 @@
-﻿namespace app_escritorio.Shell
+﻿namespace RestoOS.Shell
 {
     partial class ShellSidebar
     {
@@ -15,34 +15,34 @@
 
         private void InitializeComponent()
         {
-            this.root = new app_escritorio.UI.RPanel();
+            this.root = new RestoOS.UI.RPanel();
             this.flowMain = new System.Windows.Forms.FlowLayoutPanel();
-            this.lblBrand = new app_escritorio.UI.RLabel();
-            this.lblSubtitle = new app_escritorio.UI.RLabel();
-            this.badgeLocal = new app_escritorio.UI.RBadge();
-            this.cardSucursal = new app_escritorio.UI.RPanel();
-            this.lblSucHeader = new app_escritorio.UI.RLabel();
-            this.lblSucName = new app_escritorio.UI.RLabel();
-            this.lblSucSub = new app_escritorio.UI.RLabel();
+            this.lblBrand = new RestoOS.UI.RLabel();
+            this.lblSubtitle = new RestoOS.UI.RLabel();
+            this.badgeLocal = new RestoOS.UI.RBadge();
+            this.cardSucursal = new RestoOS.UI.RPanel();
+            this.lblSucHeader = new RestoOS.UI.RLabel();
+            this.lblSucName = new RestoOS.UI.RLabel();
+            this.lblSucSub = new RestoOS.UI.RLabel();
             this.flowOperacion = new System.Windows.Forms.FlowLayoutPanel();
-            this.lblOperacion = new app_escritorio.UI.RLabel();
+            this.lblOperacion = new RestoOS.UI.RLabel();
             this.flowAdmin = new System.Windows.Forms.FlowLayoutPanel();
-            this.sepAdmin = new app_escritorio.UI.RPanel();
-            this.lblAdmin = new app_escritorio.UI.RLabel();
+            this.sepAdmin = new RestoOS.UI.RPanel();
+            this.lblAdmin = new RestoOS.UI.RLabel();
             this.flowBottom = new System.Windows.Forms.FlowLayoutPanel();
-            this.lblDatos = new app_escritorio.UI.RLabel();
-            this.btnPos = new app_escritorio.UI.RButton();
-            this.btnMesas = new app_escritorio.UI.RButton();
-            this.btnKds = new app_escritorio.UI.RButton();
-            this.btnInventario = new app_escritorio.UI.RButton();
-            this.btnReservas = new app_escritorio.UI.RButton();
-            this.btnDelivery = new app_escritorio.UI.RButton();
-            this.btnMenu = new app_escritorio.UI.RButton();
-            this.btnModulos = new app_escritorio.UI.RButton();
-            this.btnReportes = new app_escritorio.UI.RButton();
-            this.btnUsuarios = new app_escritorio.UI.RButton();
-            this.btnConfiguracion = new app_escritorio.UI.RButton();
-            this.btnConfigModulos = new app_escritorio.UI.RButton();
+            this.lblDatos = new RestoOS.UI.RLabel();
+            this.btnPos = new RestoOS.UI.RButton();
+            this.btnMesas = new RestoOS.UI.RButton();
+            this.btnKds = new RestoOS.UI.RButton();
+            this.btnInventario = new RestoOS.UI.RButton();
+            this.btnReservas = new RestoOS.UI.RButton();
+            this.btnDelivery = new RestoOS.UI.RButton();
+            this.btnMenu = new RestoOS.UI.RButton();
+            this.btnModulos = new RestoOS.UI.RButton();
+            this.btnReportes = new RestoOS.UI.RButton();
+            this.btnUsuarios = new RestoOS.UI.RButton();
+            this.btnConfiguracion = new RestoOS.UI.RButton();
+            this.btnConfigModulos = new RestoOS.UI.RButton();
             this.root.SuspendLayout();
             this.flowMain.SuspendLayout();
             this.cardSucursal.SuspendLayout();
@@ -60,7 +60,7 @@
             this.root.Name = "root";
             this.root.Padding = new System.Windows.Forms.Padding(12);
             this.root.Size = new System.Drawing.Size(272, 760);
-            this.root.Surface = app_escritorio.UI.SurfaceLevel.Lowest;
+            this.root.Surface = RestoOS.UI.SurfaceLevel.Lowest;
             this.root.TabIndex = 0;
             // 
             // flowMain
@@ -86,7 +86,7 @@
             this.lblBrand.Name = "lblBrand";
             this.lblBrand.Size = new System.Drawing.Size(242, 30);
             this.lblBrand.Text = "◉  RestoOS";
-            this.lblBrand.TextStyle = app_escritorio.UI.TextStyle.Brand;
+            this.lblBrand.TextStyle = RestoOS.UI.TextStyle.Brand;
             // 
             // lblSubtitle
             // 
@@ -95,11 +95,11 @@
             this.lblSubtitle.Name = "lblSubtitle";
             this.lblSubtitle.Size = new System.Drawing.Size(242, 22);
             this.lblSubtitle.Text = "Modular Core";
-            this.lblSubtitle.TextStyle = app_escritorio.UI.TextStyle.Muted;
+            this.lblSubtitle.TextStyle = RestoOS.UI.TextStyle.Muted;
             // 
             // badgeLocal
             // 
-            this.badgeLocal.Kind = app_escritorio.UI.BadgeKind.Success;
+            this.badgeLocal.Kind = RestoOS.UI.BadgeKind.Success;
             this.badgeLocal.Location = new System.Drawing.Point(0, 78);
             this.badgeLocal.Margin = new System.Windows.Forms.Padding(0, 0, 0, 12);
             this.badgeLocal.Name = "badgeLocal";
@@ -125,7 +125,7 @@
             this.lblSucHeader.Name = "lblSucHeader";
             this.lblSucHeader.Size = new System.Drawing.Size(224, 18);
             this.lblSucHeader.Text = "SUCURSAL ACTIVA";
-            this.lblSucHeader.TextStyle = app_escritorio.UI.TextStyle.Overline;
+            this.lblSucHeader.TextStyle = RestoOS.UI.TextStyle.Overline;
             // 
             // lblSucName
             // 
@@ -133,7 +133,7 @@
             this.lblSucName.Name = "lblSucName";
             this.lblSucName.Size = new System.Drawing.Size(224, 20);
             this.lblSucName.Text = "La Brasserie Urbana";
-            this.lblSucName.TextStyle = app_escritorio.UI.TextStyle.Body;
+            this.lblSucName.TextStyle = RestoOS.UI.TextStyle.Body;
             // 
             // lblSucSub
             // 
@@ -141,7 +141,7 @@
             this.lblSucSub.Name = "lblSucSub";
             this.lblSucSub.Size = new System.Drawing.Size(224, 18);
             this.lblSucSub.Text = "Sucursal Centro";
-            this.lblSucSub.TextStyle = app_escritorio.UI.TextStyle.Muted;
+            this.lblSucSub.TextStyle = RestoOS.UI.TextStyle.Muted;
             // 
             // flowOperacion
             // 
@@ -170,7 +170,7 @@
             this.lblOperacion.Name = "lblOperacion";
             this.lblOperacion.Size = new System.Drawing.Size(232, 18);
             this.lblOperacion.Text = "OPERACIÓN";
-            this.lblOperacion.TextStyle = app_escritorio.UI.TextStyle.Overline;
+            this.lblOperacion.TextStyle = RestoOS.UI.TextStyle.Overline;
             // 
             // btnPos
             // 
@@ -183,7 +183,7 @@
             this.btnPos.Tag = "pos";
             this.btnPos.Text = "▭  Punto de Venta POS   F1";
             this.btnPos.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.btnPos.Variant = app_escritorio.UI.ButtonVariant.Nav;
+            this.btnPos.Variant = RestoOS.UI.ButtonVariant.Nav;
             this.btnPos.Click += new System.EventHandler(this.NavButton_Click);
             // 
             // btnMesas
@@ -197,7 +197,7 @@
             this.btnMesas.Tag = "mesas";
             this.btnMesas.Text = "▦  Mesas y Salón   F2";
             this.btnMesas.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.btnMesas.Variant = app_escritorio.UI.ButtonVariant.Nav;
+            this.btnMesas.Variant = RestoOS.UI.ButtonVariant.Nav;
             this.btnMesas.Click += new System.EventHandler(this.NavButton_Click);
             // 
             // btnKds
@@ -211,7 +211,7 @@
             this.btnKds.Tag = "kds";
             this.btnKds.Text = "♨  Cocina KDS   F3";
             this.btnKds.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.btnKds.Variant = app_escritorio.UI.ButtonVariant.Nav;
+            this.btnKds.Variant = RestoOS.UI.ButtonVariant.Nav;
             this.btnKds.Click += new System.EventHandler(this.NavButton_Click);
             // 
             // btnInventario
@@ -225,7 +225,7 @@
             this.btnInventario.Tag = "inventario";
             this.btnInventario.Text = "▤  Inventario";
             this.btnInventario.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.btnInventario.Variant = app_escritorio.UI.ButtonVariant.Nav;
+            this.btnInventario.Variant = RestoOS.UI.ButtonVariant.Nav;
             this.btnInventario.Click += new System.EventHandler(this.NavButton_Click);
             // 
             // btnReservas
@@ -239,7 +239,7 @@
             this.btnReservas.Tag = "reservas";
             this.btnReservas.Text = "◰  Reservas";
             this.btnReservas.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.btnReservas.Variant = app_escritorio.UI.ButtonVariant.Nav;
+            this.btnReservas.Variant = RestoOS.UI.ButtonVariant.Nav;
             this.btnReservas.Click += new System.EventHandler(this.NavButton_Click);
             // 
             // btnDelivery
@@ -253,7 +253,7 @@
             this.btnDelivery.Tag = "delivery";
             this.btnDelivery.Text = "◎  Delivery";
             this.btnDelivery.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.btnDelivery.Variant = app_escritorio.UI.ButtonVariant.Nav;
+            this.btnDelivery.Variant = RestoOS.UI.ButtonVariant.Nav;
             this.btnDelivery.Click += new System.EventHandler(this.NavButton_Click);
             // 
             // btnMenu
@@ -267,7 +267,7 @@
             this.btnMenu.Tag = "menu";
             this.btnMenu.Text = "▭  Menú Digital";
             this.btnMenu.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.btnMenu.Variant = app_escritorio.UI.ButtonVariant.Nav;
+            this.btnMenu.Variant = RestoOS.UI.ButtonVariant.Nav;
             this.btnMenu.Click += new System.EventHandler(this.NavButton_Click);
             // 
             // flowAdmin
@@ -294,7 +294,7 @@
             this.sepAdmin.Margin = new System.Windows.Forms.Padding(8, 0, 8, 10);
             this.sepAdmin.Name = "sepAdmin";
             this.sepAdmin.Size = new System.Drawing.Size(232, 1);
-            this.sepAdmin.Surface = app_escritorio.UI.SurfaceLevel.Highest;
+            this.sepAdmin.Surface = RestoOS.UI.SurfaceLevel.Highest;
             this.sepAdmin.TabIndex = 0;
             // 
             // lblAdmin
@@ -304,7 +304,7 @@
             this.lblAdmin.Name = "lblAdmin";
             this.lblAdmin.Size = new System.Drawing.Size(232, 18);
             this.lblAdmin.Text = "ADMINISTRACIÓN";
-            this.lblAdmin.TextStyle = app_escritorio.UI.TextStyle.Overline;
+            this.lblAdmin.TextStyle = RestoOS.UI.TextStyle.Overline;
             // 
             // btnModulos
             // 
@@ -317,7 +317,7 @@
             this.btnModulos.Tag = "modulos";
             this.btnModulos.Text = "☷  Selector de Módulos";
             this.btnModulos.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.btnModulos.Variant = app_escritorio.UI.ButtonVariant.Nav;
+            this.btnModulos.Variant = RestoOS.UI.ButtonVariant.Nav;
             this.btnModulos.Click += new System.EventHandler(this.NavButton_Click);
             // 
             // btnReportes
@@ -331,7 +331,7 @@
             this.btnReportes.Tag = "reportes";
             this.btnReportes.Text = "▣  Reportes + Trazabilidad";
             this.btnReportes.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.btnReportes.Variant = app_escritorio.UI.ButtonVariant.Nav;
+            this.btnReportes.Variant = RestoOS.UI.ButtonVariant.Nav;
             this.btnReportes.Click += new System.EventHandler(this.NavButton_Click);
             // 
             // btnUsuarios
@@ -345,7 +345,7 @@
             this.btnUsuarios.Tag = "usuarios";
             this.btnUsuarios.Text = "▤  Usuarios";
             this.btnUsuarios.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.btnUsuarios.Variant = app_escritorio.UI.ButtonVariant.Nav;
+            this.btnUsuarios.Variant = RestoOS.UI.ButtonVariant.Nav;
             this.btnUsuarios.Click += new System.EventHandler(this.NavButton_Click);
             // 
             // btnConfiguracion
@@ -359,7 +359,7 @@
             this.btnConfiguracion.Tag = "configuracion";
             this.btnConfiguracion.Text = "⚙  Configuración del restaurante";
             this.btnConfiguracion.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.btnConfiguracion.Variant = app_escritorio.UI.ButtonVariant.Nav;
+            this.btnConfiguracion.Variant = RestoOS.UI.ButtonVariant.Nav;
             this.btnConfiguracion.Click += new System.EventHandler(this.NavButton_Click);
             // 
             // flowBottom
@@ -385,7 +385,7 @@
             this.btnConfigModulos.Tag = "modulos";
             this.btnConfigModulos.Text = "⚙  Configuración  ›  Módulos";
             this.btnConfigModulos.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.btnConfigModulos.Variant = app_escritorio.UI.ButtonVariant.Nav;
+            this.btnConfigModulos.Variant = RestoOS.UI.ButtonVariant.Nav;
             this.btnConfigModulos.Click += new System.EventHandler(this.NavButton_Click);
             // 
             // lblDatos
@@ -395,7 +395,7 @@
             this.lblDatos.Name = "lblDatos";
             this.lblDatos.Size = new System.Drawing.Size(226, 18);
             this.lblDatos.Text = "▦  Datos locales";
-            this.lblDatos.TextStyle = app_escritorio.UI.TextStyle.Positive;
+            this.lblDatos.TextStyle = RestoOS.UI.TextStyle.Positive;
             // 
             // ShellSidebar
             // 
@@ -418,33 +418,33 @@
 
         #endregion
 
-        private app_escritorio.UI.RPanel root;
+        private RestoOS.UI.RPanel root;
         private System.Windows.Forms.FlowLayoutPanel flowMain;
-        private app_escritorio.UI.RLabel lblBrand;
-        private app_escritorio.UI.RLabel lblSubtitle;
-        private app_escritorio.UI.RBadge badgeLocal;
-        private app_escritorio.UI.RPanel cardSucursal;
-        private app_escritorio.UI.RLabel lblSucHeader;
-        private app_escritorio.UI.RLabel lblSucName;
-        private app_escritorio.UI.RLabel lblSucSub;
+        private RestoOS.UI.RLabel lblBrand;
+        private RestoOS.UI.RLabel lblSubtitle;
+        private RestoOS.UI.RBadge badgeLocal;
+        private RestoOS.UI.RPanel cardSucursal;
+        private RestoOS.UI.RLabel lblSucHeader;
+        private RestoOS.UI.RLabel lblSucName;
+        private RestoOS.UI.RLabel lblSucSub;
         private System.Windows.Forms.FlowLayoutPanel flowOperacion;
-        private app_escritorio.UI.RLabel lblOperacion;
+        private RestoOS.UI.RLabel lblOperacion;
         private System.Windows.Forms.FlowLayoutPanel flowAdmin;
-        private app_escritorio.UI.RPanel sepAdmin;
-        private app_escritorio.UI.RLabel lblAdmin;
+        private RestoOS.UI.RPanel sepAdmin;
+        private RestoOS.UI.RLabel lblAdmin;
         private System.Windows.Forms.FlowLayoutPanel flowBottom;
-        private app_escritorio.UI.RLabel lblDatos;
-        private app_escritorio.UI.RButton btnPos;
-        private app_escritorio.UI.RButton btnMesas;
-        private app_escritorio.UI.RButton btnKds;
-        private app_escritorio.UI.RButton btnInventario;
-        private app_escritorio.UI.RButton btnReservas;
-        private app_escritorio.UI.RButton btnDelivery;
-        private app_escritorio.UI.RButton btnMenu;
-        private app_escritorio.UI.RButton btnModulos;
-        private app_escritorio.UI.RButton btnReportes;
-        private app_escritorio.UI.RButton btnUsuarios;
-        private app_escritorio.UI.RButton btnConfiguracion;
-        private app_escritorio.UI.RButton btnConfigModulos;
+        private RestoOS.UI.RLabel lblDatos;
+        private RestoOS.UI.RButton btnPos;
+        private RestoOS.UI.RButton btnMesas;
+        private RestoOS.UI.RButton btnKds;
+        private RestoOS.UI.RButton btnInventario;
+        private RestoOS.UI.RButton btnReservas;
+        private RestoOS.UI.RButton btnDelivery;
+        private RestoOS.UI.RButton btnMenu;
+        private RestoOS.UI.RButton btnModulos;
+        private RestoOS.UI.RButton btnReportes;
+        private RestoOS.UI.RButton btnUsuarios;
+        private RestoOS.UI.RButton btnConfiguracion;
+        private RestoOS.UI.RButton btnConfigModulos;
     }
 }

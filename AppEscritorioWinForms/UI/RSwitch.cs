@@ -3,9 +3,9 @@ using System.ComponentModel;
 using System.Drawing;
 using System.Drawing.Drawing2D;
 using System.Windows.Forms;
-using app_escritorio.Utils;
+using RestoOS.Utils;
 
-namespace app_escritorio.UI
+namespace RestoOS.UI
 {
     /// <summary>Interruptor on/off (reemplaza al CheckBox claro). Verde Tertiary cuando está activo.</summary>
     [ToolboxItem(true)]

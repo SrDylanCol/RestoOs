@@ -1,9 +1,9 @@
 ﻿using System;
 using System.ComponentModel;
-using app_escritorio.Data;
-using app_escritorio.UI;
+using RestoOS.Data;
+using RestoOS.UI;
 
-namespace app_escritorio.Views.Mesas
+namespace RestoOS.Views.Mesas
 {
     /// <summary>Tarjeta de mesa (número, estado, capacidad, total y acciones) con borde del color del estado.</summary>
     [ToolboxItem(false)]

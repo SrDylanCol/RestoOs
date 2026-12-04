@@ -3,12 +3,12 @@ using System.Collections.Generic;
 using System.Drawing;
 using System.Linq;
 using System.Windows.Forms;
-using app_escritorio.Data;
-using app_escritorio.Models;
-using app_escritorio.UI;
-using app_escritorio.Utils;
+using RestoOS.Data;
+using RestoOS.Models;
+using RestoOS.UI;
+using RestoOS.Utils;
 
-namespace app_escritorio.Forms
+namespace RestoOS.Forms
 {
     /// <summary>
     /// Inventario (migración de InventarioView.xaml de WPF): insumos con filtros, estado de stock y acciones.

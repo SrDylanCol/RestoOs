@@ -2,9 +2,9 @@
 using System.Drawing;
 using System.Drawing.Printing;
 using System.Windows.Forms;
-using app_escritorio.UI;
+using RestoOS.UI;
 
-namespace app_escritorio.Views.Pos
+namespace RestoOS.Views.Pos
 {
     /// <summary>Vista previa del recibo con impresión por la impresora de Windows (ReceiptWindow de WPF).</summary>
     public partial class ReceiptDialog : RDialogForm

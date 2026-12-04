@@ -1,11 +1,11 @@
 ﻿using System;
 using System.Linq;
 using System.Windows.Forms;
-using app_escritorio.Data;
-using app_escritorio.Models;
-using app_escritorio.UI;
+using RestoOS.Data;
+using RestoOS.Models;
+using RestoOS.UI;
 
-namespace app_escritorio.Forms
+namespace RestoOS.Forms
 {
     /// <summary>Agregar, ordenar y eliminar categorías de la carta (los cambios se aplican sobre la carta abierta).</summary>
     public partial class CategoriasDialogForm : RDialogForm

@@ -3,13 +3,13 @@ using System.Collections.Generic;
 using System.Drawing;
 using System.Linq;
 using System.Windows.Forms;
-using app_escritorio.Data;
-using app_escritorio.Models;
-using app_escritorio.UI;
-using app_escritorio.Utils;
-using app_escritorio.Views.Carta;
+using RestoOS.Data;
+using RestoOS.Models;
+using RestoOS.UI;
+using RestoOS.Utils;
+using RestoOS.Views.Carta;
 
-namespace app_escritorio.Forms
+namespace RestoOS.Forms
 {
     /// <summary>
     /// Menú digital: carta en tarjetas con foto, estado y etiquetas, filtros rápidos y panel de "Edición Rápida".

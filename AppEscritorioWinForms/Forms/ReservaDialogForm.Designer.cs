@@ -1,4 +1,4 @@
-﻿namespace app_escritorio.Forms
+﻿namespace RestoOS.Forms
 {
     partial class ReservaDialogForm
     {
@@ -15,24 +15,24 @@
 
         private void InitializeComponent()
         {
-            this.root = new app_escritorio.UI.RPanel();
-            this.btnSave = new app_escritorio.UI.RButton();
-            this.btnCancel = new app_escritorio.UI.RButton();
-            this.cmbEstado = new app_escritorio.UI.RComboBox();
-            this.lblEstado = new app_escritorio.UI.RLabel();
-            this.txtTel = new app_escritorio.UI.RTextBox();
-            this.lblTel = new app_escritorio.UI.RLabel();
-            this.cmbMesa = new app_escritorio.UI.RComboBox();
-            this.lblMesa = new app_escritorio.UI.RLabel();
-            this.cmbPersonas = new app_escritorio.UI.RComboBox();
-            this.lblPersonas = new app_escritorio.UI.RLabel();
-            this.txtHora = new app_escritorio.UI.RTextBox();
-            this.lblHora = new app_escritorio.UI.RLabel();
-            this.txtFecha = new app_escritorio.UI.RTextBox();
-            this.lblFecha = new app_escritorio.UI.RLabel();
-            this.txtCliente = new app_escritorio.UI.RTextBox();
-            this.lblCliente = new app_escritorio.UI.RLabel();
-            this.lblTitle = new app_escritorio.UI.RLabel();
+            this.root = new RestoOS.UI.RPanel();
+            this.btnSave = new RestoOS.UI.RButton();
+            this.btnCancel = new RestoOS.UI.RButton();
+            this.cmbEstado = new RestoOS.UI.RComboBox();
+            this.lblEstado = new RestoOS.UI.RLabel();
+            this.txtTel = new RestoOS.UI.RTextBox();
+            this.lblTel = new RestoOS.UI.RLabel();
+            this.cmbMesa = new RestoOS.UI.RComboBox();
+            this.lblMesa = new RestoOS.UI.RLabel();
+            this.cmbPersonas = new RestoOS.UI.RComboBox();
+            this.lblPersonas = new RestoOS.UI.RLabel();
+            this.txtHora = new RestoOS.UI.RTextBox();
+            this.lblHora = new RestoOS.UI.RLabel();
+            this.txtFecha = new RestoOS.UI.RTextBox();
+            this.lblFecha = new RestoOS.UI.RLabel();
+            this.txtCliente = new RestoOS.UI.RTextBox();
+            this.lblCliente = new RestoOS.UI.RLabel();
+            this.lblTitle = new RestoOS.UI.RLabel();
             this.root.SuspendLayout();
             this.SuspendLayout();
             // 
@@ -59,7 +59,7 @@
             this.root.Location = new System.Drawing.Point(0, 0);
             this.root.Name = "root";
             this.root.Size = new System.Drawing.Size(444, 436);
-            this.root.Surface = app_escritorio.UI.SurfaceLevel.Surface;
+            this.root.Surface = RestoOS.UI.SurfaceLevel.Surface;
             this.root.TabIndex = 0;
             // 
             // btnSave
@@ -69,7 +69,7 @@
             this.btnSave.Size = new System.Drawing.Size(110, 40);
             this.btnSave.TabIndex = 7;
             this.btnSave.Text = "Guardar";
-            this.btnSave.Variant = app_escritorio.UI.ButtonVariant.Primary;
+            this.btnSave.Variant = RestoOS.UI.ButtonVariant.Primary;
             this.btnSave.Click += new System.EventHandler(this.BtnSave_Click);
             // 
             // btnCancel
@@ -80,7 +80,7 @@
             this.btnCancel.Size = new System.Drawing.Size(110, 40);
             this.btnCancel.TabIndex = 8;
             this.btnCancel.Text = "Cancelar";
-            this.btnCancel.Variant = app_escritorio.UI.ButtonVariant.Secondary;
+            this.btnCancel.Variant = RestoOS.UI.ButtonVariant.Secondary;
             // 
             // cmbEstado
             // 
@@ -100,7 +100,7 @@
             this.lblEstado.Size = new System.Drawing.Size(194, 20);
             this.lblEstado.TabIndex = 66;
             this.lblEstado.Text = "Estado";
-            this.lblEstado.TextStyle = app_escritorio.UI.TextStyle.Muted;
+            this.lblEstado.TextStyle = RestoOS.UI.TextStyle.Muted;
             // 
             // txtTel
             // 
@@ -117,7 +117,7 @@
             this.lblTel.Size = new System.Drawing.Size(194, 20);
             this.lblTel.TabIndex = 65;
             this.lblTel.Text = "Teléfono";
-            this.lblTel.TextStyle = app_escritorio.UI.TextStyle.Muted;
+            this.lblTel.TextStyle = RestoOS.UI.TextStyle.Muted;
             // 
             // cmbMesa
             // 
@@ -143,7 +143,7 @@
             this.lblMesa.Size = new System.Drawing.Size(194, 20);
             this.lblMesa.TabIndex = 64;
             this.lblMesa.Text = "Mesa";
-            this.lblMesa.TextStyle = app_escritorio.UI.TextStyle.Muted;
+            this.lblMesa.TextStyle = RestoOS.UI.TextStyle.Muted;
             // 
             // cmbPersonas
             // 
@@ -170,7 +170,7 @@
             this.lblPersonas.Size = new System.Drawing.Size(194, 20);
             this.lblPersonas.TabIndex = 63;
             this.lblPersonas.Text = "Personas";
-            this.lblPersonas.TextStyle = app_escritorio.UI.TextStyle.Muted;
+            this.lblPersonas.TextStyle = RestoOS.UI.TextStyle.Muted;
             // 
             // txtHora
             // 
@@ -187,7 +187,7 @@
             this.lblHora.Size = new System.Drawing.Size(194, 20);
             this.lblHora.TabIndex = 62;
             this.lblHora.Text = "Hora (hh:mm)";
-            this.lblHora.TextStyle = app_escritorio.UI.TextStyle.Muted;
+            this.lblHora.TextStyle = RestoOS.UI.TextStyle.Muted;
             // 
             // txtFecha
             // 
@@ -204,7 +204,7 @@
             this.lblFecha.Size = new System.Drawing.Size(194, 20);
             this.lblFecha.TabIndex = 61;
             this.lblFecha.Text = "Fecha (dd/mm/aaaa)";
-            this.lblFecha.TextStyle = app_escritorio.UI.TextStyle.Muted;
+            this.lblFecha.TextStyle = RestoOS.UI.TextStyle.Muted;
             // 
             // txtCliente
             // 
@@ -221,7 +221,7 @@
             this.lblCliente.Size = new System.Drawing.Size(400, 20);
             this.lblCliente.TabIndex = 60;
             this.lblCliente.Text = "Cliente *";
-            this.lblCliente.TextStyle = app_escritorio.UI.TextStyle.Muted;
+            this.lblCliente.TextStyle = RestoOS.UI.TextStyle.Muted;
             // 
             // lblTitle
             // 
@@ -230,7 +230,7 @@
             this.lblTitle.Size = new System.Drawing.Size(400, 36);
             this.lblTitle.TabIndex = 50;
             this.lblTitle.Text = "Nueva reserva";
-            this.lblTitle.TextStyle = app_escritorio.UI.TextStyle.Display;
+            this.lblTitle.TextStyle = RestoOS.UI.TextStyle.Display;
             // 
             // ReservaDialogForm
             // 
@@ -248,23 +248,23 @@
 
         #endregion
 
-        private app_escritorio.UI.RPanel root;
-        private app_escritorio.UI.RButton btnSave;
-        private app_escritorio.UI.RButton btnCancel;
-        private app_escritorio.UI.RComboBox cmbEstado;
-        private app_escritorio.UI.RLabel lblEstado;
-        private app_escritorio.UI.RTextBox txtTel;
-        private app_escritorio.UI.RLabel lblTel;
-        private app_escritorio.UI.RComboBox cmbMesa;
-        private app_escritorio.UI.RLabel lblMesa;
-        private app_escritorio.UI.RComboBox cmbPersonas;
-        private app_escritorio.UI.RLabel lblPersonas;
-        private app_escritorio.UI.RTextBox txtHora;
-        private app_escritorio.UI.RLabel lblHora;
-        private app_escritorio.UI.RTextBox txtFecha;
-        private app_escritorio.UI.RLabel lblFecha;
-        private app_escritorio.UI.RTextBox txtCliente;
-        private app_escritorio.UI.RLabel lblCliente;
-        private app_escritorio.UI.RLabel lblTitle;
+        private RestoOS.UI.RPanel root;
+        private RestoOS.UI.RButton btnSave;
+        private RestoOS.UI.RButton btnCancel;
+        private RestoOS.UI.RComboBox cmbEstado;
+        private RestoOS.UI.RLabel lblEstado;
+        private RestoOS.UI.RTextBox txtTel;
+        private RestoOS.UI.RLabel lblTel;
+        private RestoOS.UI.RComboBox cmbMesa;
+        private RestoOS.UI.RLabel lblMesa;
+        private RestoOS.UI.RComboBox cmbPersonas;
+        private RestoOS.UI.RLabel lblPersonas;
+        private RestoOS.UI.RTextBox txtHora;
+        private RestoOS.UI.RLabel lblHora;
+        private RestoOS.UI.RTextBox txtFecha;
+        private RestoOS.UI.RLabel lblFecha;
+        private RestoOS.UI.RTextBox txtCliente;
+        private RestoOS.UI.RLabel lblCliente;
+        private RestoOS.UI.RLabel lblTitle;
     }
 }

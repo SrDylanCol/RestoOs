@@ -1,4 +1,4 @@
-﻿namespace app_escritorio.Shell
+﻿namespace RestoOS.Shell
 {
     partial class ShellForm
     {
@@ -15,9 +15,9 @@
 
         private void InitializeComponent()
         {
-            this.contentHost = new app_escritorio.UI.RPanel();
-            this.topBar = new app_escritorio.Shell.ShellTopBar();
-            this.sidebar = new app_escritorio.Shell.ShellSidebar();
+            this.contentHost = new RestoOS.UI.RPanel();
+            this.topBar = new RestoOS.Shell.ShellTopBar();
+            this.sidebar = new RestoOS.Shell.ShellSidebar();
             this.SuspendLayout();
             // 
             // contentHost
@@ -26,7 +26,7 @@
             this.contentHost.Location = new System.Drawing.Point(272, 64);
             this.contentHost.Name = "contentHost";
             this.contentHost.Size = new System.Drawing.Size(1152, 797);
-            this.contentHost.Surface = app_escritorio.UI.SurfaceLevel.Surface;
+            this.contentHost.Surface = RestoOS.UI.SurfaceLevel.Surface;
             this.contentHost.TabIndex = 2;
             // 
             // topBar
@@ -47,7 +47,7 @@
             this.sidebar.Name = "sidebar";
             this.sidebar.Size = new System.Drawing.Size(272, 861);
             this.sidebar.TabIndex = 0;
-            this.sidebar.NavigateRequested += new app_escritorio.Shell.NavigateEventHandler(this.Sidebar_NavigateRequested);
+            this.sidebar.NavigateRequested += new RestoOS.Shell.NavigateEventHandler(this.Sidebar_NavigateRequested);
             // 
             // ShellForm
             // 
@@ -69,8 +69,8 @@
 
         #endregion
 
-        private app_escritorio.UI.RPanel contentHost;
-        private app_escritorio.Shell.ShellTopBar topBar;
-        private app_escritorio.Shell.ShellSidebar sidebar;
+        private RestoOS.UI.RPanel contentHost;
+        private RestoOS.Shell.ShellTopBar topBar;
+        private RestoOS.Shell.ShellSidebar sidebar;
     }
 }

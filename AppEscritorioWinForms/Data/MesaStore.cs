@@ -4,9 +4,9 @@ using System.Drawing;
 using System.Globalization;
 using System.Linq;
 using System.Text.RegularExpressions;
-using app_escritorio.Utils;
+using RestoOS.Utils;
 
-namespace app_escritorio.Data
+namespace RestoOS.Data
 {
     /// <summary>Mesa del salón (tabla Mesa).</summary>
     public class MesaInfo

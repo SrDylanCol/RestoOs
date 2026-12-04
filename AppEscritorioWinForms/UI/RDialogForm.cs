@@ -1,9 +1,9 @@
 ﻿using System;
 using System.ComponentModel;
 using System.Windows.Forms;
-using app_escritorio.Utils;
+using RestoOS.Utils;
 
-namespace app_escritorio.UI
+namespace RestoOS.UI
 {
     /// <summary>
     /// Base para ventanas de diálogo con el tema oscuro (barra de título oscura en Windows 10/11).

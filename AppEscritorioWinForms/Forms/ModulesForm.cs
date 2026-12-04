@@ -1,10 +1,10 @@
 ﻿using System;
 using System.Windows.Forms;
-using app_escritorio.Data;
-using app_escritorio.UI;
-using app_escritorio.Views.Modulos;
+using RestoOS.Data;
+using RestoOS.UI;
+using RestoOS.Views.Modulos;
 
-namespace app_escritorio.Forms
+namespace RestoOS.Forms
 {
     /// <summary>
     /// Módulos / Escalabilidad (migración de ModulesView.xaml de WPF).

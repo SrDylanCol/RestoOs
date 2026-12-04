@@ -3,10 +3,10 @@ using System.Collections.Generic;
 using System.ComponentModel;
 using System.Globalization;
 using System.Linq;
-using app_escritorio.Forms;
+using RestoOS.Forms;
 using Microsoft.Data.SqlClient;
 
-namespace app_escritorio.Data
+namespace RestoOS.Data
 {
     /// <summary>
     /// Tickets abiertos por mesa. Lo comparten el POS y Mesas.

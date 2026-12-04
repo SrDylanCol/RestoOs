@@ -1,9 +1,9 @@
 ﻿using System.Globalization;
 
-namespace app_escritorio.Forms
+namespace RestoOS.Forms
 {
     // Modelos del POS (antes estaban dentro de Forms/PosForm.cs).
-    // Se mantiene el namespace app_escritorio.Forms para no tocar el resto del código.
+    // Se mantiene el namespace RestoOS.Forms para no tocar el resto del código.
 
     public class Product
     {

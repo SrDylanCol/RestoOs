@@ -1,4 +1,4 @@
-﻿namespace app_escritorio.Views.Kds
+﻿namespace RestoOS.Views.Kds
 {
     partial class KdsOrderCard
     {
@@ -15,14 +15,14 @@
 
         private void InitializeComponent()
         {
-            this.lblMesa = new app_escritorio.UI.RLabel();
-            this.lblElapsed = new app_escritorio.UI.RLabel();
-            this.lblCreated = new app_escritorio.UI.RLabel();
-            this.pnlItems = new app_escritorio.UI.RPanel();
-            this.lblSampleNote = new app_escritorio.UI.RLabel();
-            this.lblSampleLine = new app_escritorio.UI.RLabel();
-            this.btnBack = new app_escritorio.UI.RButton();
-            this.btnForward = new app_escritorio.UI.RButton();
+            this.lblMesa = new RestoOS.UI.RLabel();
+            this.lblElapsed = new RestoOS.UI.RLabel();
+            this.lblCreated = new RestoOS.UI.RLabel();
+            this.pnlItems = new RestoOS.UI.RPanel();
+            this.lblSampleNote = new RestoOS.UI.RLabel();
+            this.lblSampleLine = new RestoOS.UI.RLabel();
+            this.btnBack = new RestoOS.UI.RButton();
+            this.btnForward = new RestoOS.UI.RButton();
             this.pnlItems.SuspendLayout();
             this.SuspendLayout();
             // 
@@ -33,7 +33,7 @@
             this.lblMesa.Size = new System.Drawing.Size(190, 26);
             this.lblMesa.TabIndex = 0;
             this.lblMesa.Text = "Mesa 2";
-            this.lblMesa.TextStyle = app_escritorio.UI.TextStyle.Heading;
+            this.lblMesa.TextStyle = RestoOS.UI.TextStyle.Heading;
             // 
             // lblElapsed
             // 
@@ -45,7 +45,7 @@
             this.lblElapsed.TabIndex = 1;
             this.lblElapsed.Text = "hace 4m";
             this.lblElapsed.TextAlign = System.Drawing.ContentAlignment.TopRight;
-            this.lblElapsed.TextStyle = app_escritorio.UI.TextStyle.Overline;
+            this.lblElapsed.TextStyle = RestoOS.UI.TextStyle.Overline;
             // 
             // lblCreated
             // 
@@ -55,7 +55,7 @@
             this.lblCreated.Size = new System.Drawing.Size(276, 16);
             this.lblCreated.TabIndex = 2;
             this.lblCreated.Text = "Pedido 12:30";
-            this.lblCreated.TextStyle = app_escritorio.UI.TextStyle.Caption;
+            this.lblCreated.TextStyle = RestoOS.UI.TextStyle.Caption;
             // 
             // pnlItems
             // 
@@ -65,7 +65,7 @@
             this.pnlItems.Location = new System.Drawing.Point(12, 58);
             this.pnlItems.Name = "pnlItems";
             this.pnlItems.Size = new System.Drawing.Size(276, 64);
-            this.pnlItems.Surface = app_escritorio.UI.SurfaceLevel.Transparent;
+            this.pnlItems.Surface = RestoOS.UI.SurfaceLevel.Transparent;
             this.pnlItems.TabIndex = 3;
             // 
             // lblSampleNote
@@ -75,7 +75,7 @@
             this.lblSampleNote.Size = new System.Drawing.Size(276, 16);
             this.lblSampleNote.TabIndex = 1;
             this.lblSampleNote.Text = "término medio";
-            this.lblSampleNote.TextStyle = app_escritorio.UI.TextStyle.AccentSmall;
+            this.lblSampleNote.TextStyle = RestoOS.UI.TextStyle.AccentSmall;
             // 
             // lblSampleLine
             // 
@@ -84,7 +84,7 @@
             this.lblSampleLine.Size = new System.Drawing.Size(276, 20);
             this.lblSampleLine.TabIndex = 0;
             this.lblSampleLine.Text = "x1 Bife de Chorizo 400g";
-            this.lblSampleLine.TextStyle = app_escritorio.UI.TextStyle.Body;
+            this.lblSampleLine.TextStyle = RestoOS.UI.TextStyle.Body;
             // 
             // btnBack
             // 
@@ -93,7 +93,7 @@
             this.btnBack.Size = new System.Drawing.Size(132, 36);
             this.btnBack.TabIndex = 4;
             this.btnBack.Text = "◀ Nuevo";
-            this.btnBack.Variant = app_escritorio.UI.ButtonVariant.Secondary;
+            this.btnBack.Variant = RestoOS.UI.ButtonVariant.Secondary;
             this.btnBack.Visible = false;
             this.btnBack.Click += new System.EventHandler(this.BtnBack_Click);
             // 
@@ -104,7 +104,7 @@
             this.btnForward.Size = new System.Drawing.Size(276, 36);
             this.btnForward.TabIndex = 5;
             this.btnForward.Text = "▶  Preparar";
-            this.btnForward.Variant = app_escritorio.UI.ButtonVariant.Primary;
+            this.btnForward.Variant = RestoOS.UI.ButtonVariant.Primary;
             this.btnForward.Click += new System.EventHandler(this.BtnForward_Click);
             // 
             // KdsOrderCard
@@ -114,11 +114,11 @@
             this.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(185)))), ((int)(((byte)(95)))));
             this.BorderWidth = 1;
             this.CornerRadius = 12;
-            this.HoverSurface = app_escritorio.UI.SurfaceLevel.Container;
+            this.HoverSurface = RestoOS.UI.SurfaceLevel.Container;
             this.Margin = new System.Windows.Forms.Padding(0, 0, 0, 10);
             this.Name = "KdsOrderCard";
             this.Size = new System.Drawing.Size(300, 178);
-            this.Surface = app_escritorio.UI.SurfaceLevel.Container;
+            this.Surface = RestoOS.UI.SurfaceLevel.Container;
             this.Controls.Add(this.lblMesa);
             this.Controls.Add(this.lblElapsed);
             this.Controls.Add(this.lblCreated);
@@ -131,13 +131,13 @@
 
         #endregion
 
-        private app_escritorio.UI.RLabel lblMesa;
-        private app_escritorio.UI.RLabel lblElapsed;
-        private app_escritorio.UI.RLabel lblCreated;
-        private app_escritorio.UI.RPanel pnlItems;
-        private app_escritorio.UI.RLabel lblSampleNote;
-        private app_escritorio.UI.RLabel lblSampleLine;
-        private app_escritorio.UI.RButton btnBack;
-        private app_escritorio.UI.RButton btnForward;
+        private RestoOS.UI.RLabel lblMesa;
+        private RestoOS.UI.RLabel lblElapsed;
+        private RestoOS.UI.RLabel lblCreated;
+        private RestoOS.UI.RPanel pnlItems;
+        private RestoOS.UI.RLabel lblSampleNote;
+        private RestoOS.UI.RLabel lblSampleLine;
+        private RestoOS.UI.RButton btnBack;
+        private RestoOS.UI.RButton btnForward;
     }
 }

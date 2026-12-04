@@ -1,11 +1,11 @@
 using System;
 using System.Collections.Generic;
 using System.Windows.Forms;
-using app_escritorio.Data;
-using app_escritorio.UI;
-using app_escritorio.Utils;
+using RestoOS.Data;
+using RestoOS.UI;
+using RestoOS.Utils;
 
-namespace app_escritorio.Forms
+namespace RestoOS.Forms
 {
     /// <summary>
     /// Gestión de usuarios (reemplaza la pantalla Usuarios del sistema anterior, ahora sobre dbo.Usuario).

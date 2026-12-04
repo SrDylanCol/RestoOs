@@ -2,9 +2,9 @@
 using System.Collections.Generic;
 using System.Drawing;
 using System.Globalization;
-using app_escritorio.Utils;
+using RestoOS.Utils;
 
-namespace app_escritorio.Models
+namespace RestoOS.Models
 {
     // Modelos de los módulos KDS, Inventario, Reservas, Delivery y Reportes.
     // Inventario, Reservas y Reportes se leen de SQL Server (Data/*Store); KDS y Delivery siguen siendo DEMO en memoria.

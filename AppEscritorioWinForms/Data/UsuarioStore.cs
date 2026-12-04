@@ -1,7 +1,7 @@
 using System;
 using System.Collections.Generic;
 
-namespace app_escritorio.Data
+namespace RestoOS.Data
 {
     /// <summary>Fila de dbo.Usuario con el nombre del rol ya resuelto.</summary>
     public class UsuarioRow

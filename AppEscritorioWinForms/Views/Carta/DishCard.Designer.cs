@@ -1,4 +1,4 @@
-﻿namespace app_escritorio.Views.Carta
+﻿namespace RestoOS.Views.Carta
 {
     partial class DishCard
     {
@@ -15,19 +15,19 @@
 
         private void InitializeComponent()
         {
-            this.dishImage = new app_escritorio.Views.Carta.DishImage();
-            this.lblName = new app_escritorio.UI.RLabel();
-            this.lblDescription = new app_escritorio.UI.RLabel();
-            this.flowTags = new app_escritorio.UI.RFlowPanel();
-            this.chipSample2 = new app_escritorio.UI.RChip();
-            this.chipSample1 = new app_escritorio.UI.RChip();
-            this.pricePanel = new app_escritorio.UI.RPanel();
-            this.lblDelivery = new app_escritorio.UI.RLabel();
-            this.lblDeliveryCaption = new app_escritorio.UI.RLabel();
-            this.lblSalon = new app_escritorio.UI.RLabel();
-            this.lblSalonCaption = new app_escritorio.UI.RLabel();
-            this.btnPause = new app_escritorio.UI.RButton();
-            this.btnEdit = new app_escritorio.UI.RButton();
+            this.dishImage = new RestoOS.Views.Carta.DishImage();
+            this.lblName = new RestoOS.UI.RLabel();
+            this.lblDescription = new RestoOS.UI.RLabel();
+            this.flowTags = new RestoOS.UI.RFlowPanel();
+            this.chipSample2 = new RestoOS.UI.RChip();
+            this.chipSample1 = new RestoOS.UI.RChip();
+            this.pricePanel = new RestoOS.UI.RPanel();
+            this.lblDelivery = new RestoOS.UI.RLabel();
+            this.lblDeliveryCaption = new RestoOS.UI.RLabel();
+            this.lblSalon = new RestoOS.UI.RLabel();
+            this.lblSalonCaption = new RestoOS.UI.RLabel();
+            this.btnPause = new RestoOS.UI.RButton();
+            this.btnEdit = new RestoOS.UI.RButton();
             this.flowTags.SuspendLayout();
             this.pricePanel.SuspendLayout();
             this.SuspendLayout();
@@ -54,7 +54,7 @@
             this.lblName.Size = new System.Drawing.Size(272, 26);
             this.lblName.TabIndex = 1;
             this.lblName.Text = "Ojo de Bife con Papas Rústicas";
-            this.lblName.TextStyle = app_escritorio.UI.TextStyle.Heading;
+            this.lblName.TextStyle = RestoOS.UI.TextStyle.Heading;
             this.lblName.Click += new System.EventHandler(this.Part_Click);
             // 
             // lblDescription
@@ -66,7 +66,7 @@
             this.lblDescription.Size = new System.Drawing.Size(272, 38);
             this.lblDescription.TabIndex = 2;
             this.lblDescription.Text = "400 g de carne premium madurada a las brasas de quebracho, terminado con manteca de hierbas.";
-            this.lblDescription.TextStyle = app_escritorio.UI.TextStyle.Muted;
+            this.lblDescription.TextStyle = RestoOS.UI.TextStyle.Muted;
             this.lblDescription.Click += new System.EventHandler(this.Part_Click);
             // 
             // flowTags
@@ -77,7 +77,7 @@
             this.flowTags.Location = new System.Drawing.Point(14, 230);
             this.flowTags.Name = "flowTags";
             this.flowTags.Size = new System.Drawing.Size(272, 26);
-            this.flowTags.Surface = app_escritorio.UI.SurfaceLevel.Transparent;
+            this.flowTags.Surface = RestoOS.UI.SurfaceLevel.Transparent;
             this.flowTags.TabIndex = 3;
             this.flowTags.WrapContents = false;
             this.flowTags.Click += new System.EventHandler(this.Part_Click);
@@ -85,7 +85,7 @@
             // chipSample2
             // 
             this.chipSample2.AccentColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(185)))), ((int)(((byte)(95)))));
-            this.chipSample2.ChipStyle = app_escritorio.UI.ChipStyle.Outline;
+            this.chipSample2.ChipStyle = RestoOS.UI.ChipStyle.Outline;
             this.chipSample2.Name = "chipSample2";
             this.chipSample2.Size = new System.Drawing.Size(90, 22);
             this.chipSample2.Small = true;
@@ -93,7 +93,7 @@
             // 
             // chipSample1
             // 
-            this.chipSample1.ChipStyle = app_escritorio.UI.ChipStyle.Outline;
+            this.chipSample1.ChipStyle = RestoOS.UI.ChipStyle.Outline;
             this.chipSample1.Name = "chipSample1";
             this.chipSample1.Size = new System.Drawing.Size(90, 22);
             this.chipSample1.Small = true;
@@ -110,7 +110,7 @@
             this.pricePanel.Location = new System.Drawing.Point(12, 262);
             this.pricePanel.Name = "pricePanel";
             this.pricePanel.Size = new System.Drawing.Size(276, 60);
-            this.pricePanel.Surface = app_escritorio.UI.SurfaceLevel.High;
+            this.pricePanel.Surface = RestoOS.UI.SurfaceLevel.High;
             this.pricePanel.TabIndex = 4;
             this.pricePanel.Click += new System.EventHandler(this.Part_Click);
             // 
@@ -123,7 +123,7 @@
             this.lblDelivery.TabIndex = 3;
             this.lblDelivery.Text = "$ 66.700";
             this.lblDelivery.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
-            this.lblDelivery.TextStyle = app_escritorio.UI.TextStyle.BodyBold;
+            this.lblDelivery.TextStyle = RestoOS.UI.TextStyle.BodyBold;
             this.lblDelivery.Click += new System.EventHandler(this.Part_Click);
             // 
             // lblDeliveryCaption
@@ -135,7 +135,7 @@
             this.lblDeliveryCaption.TabIndex = 2;
             this.lblDeliveryCaption.Text = "Precio Delivery (+15%)";
             this.lblDeliveryCaption.TextAlign = System.Drawing.ContentAlignment.TopRight;
-            this.lblDeliveryCaption.TextStyle = app_escritorio.UI.TextStyle.Caption;
+            this.lblDeliveryCaption.TextStyle = RestoOS.UI.TextStyle.Caption;
             this.lblDeliveryCaption.Click += new System.EventHandler(this.Part_Click);
             // 
             // lblSalon
@@ -146,7 +146,7 @@
             this.lblSalon.TabIndex = 1;
             this.lblSalon.Text = "$ 58.000";
             this.lblSalon.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.lblSalon.TextStyle = app_escritorio.UI.TextStyle.Total;
+            this.lblSalon.TextStyle = RestoOS.UI.TextStyle.Total;
             this.lblSalon.Click += new System.EventHandler(this.Part_Click);
             // 
             // lblSalonCaption
@@ -156,7 +156,7 @@
             this.lblSalonCaption.Size = new System.Drawing.Size(110, 16);
             this.lblSalonCaption.TabIndex = 0;
             this.lblSalonCaption.Text = "Precio Salón";
-            this.lblSalonCaption.TextStyle = app_escritorio.UI.TextStyle.Caption;
+            this.lblSalonCaption.TextStyle = RestoOS.UI.TextStyle.Caption;
             this.lblSalonCaption.Click += new System.EventHandler(this.Part_Click);
             // 
             // btnPause
@@ -168,7 +168,7 @@
             this.btnPause.Size = new System.Drawing.Size(232, 34);
             this.btnPause.TabIndex = 5;
             this.btnPause.Text = "⏸  Pausar por falta de stock";
-            this.btnPause.Variant = app_escritorio.UI.ButtonVariant.Secondary;
+            this.btnPause.Variant = RestoOS.UI.ButtonVariant.Secondary;
             this.btnPause.Click += new System.EventHandler(this.BtnPause_Click);
             // 
             // btnEdit
@@ -179,7 +179,7 @@
             this.btnEdit.Size = new System.Drawing.Size(36, 34);
             this.btnEdit.TabIndex = 6;
             this.btnEdit.Text = "✎";
-            this.btnEdit.Variant = app_escritorio.UI.ButtonVariant.Icon;
+            this.btnEdit.Variant = RestoOS.UI.ButtonVariant.Icon;
             this.btnEdit.Click += new System.EventHandler(this.BtnEdit_Click);
             // 
             // DishCard
@@ -190,11 +190,11 @@
             this.BorderWidth = 1;
             this.CornerRadius = 14;
             this.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.HoverSurface = app_escritorio.UI.SurfaceLevel.Container;
+            this.HoverSurface = RestoOS.UI.SurfaceLevel.Container;
             this.Margin = new System.Windows.Forms.Padding(0, 0, 14, 14);
             this.Name = "DishCard";
             this.Size = new System.Drawing.Size(300, 378);
-            this.Surface = app_escritorio.UI.SurfaceLevel.Container;
+            this.Surface = RestoOS.UI.SurfaceLevel.Container;
             this.Controls.Add(this.dishImage);
             this.Controls.Add(this.lblName);
             this.Controls.Add(this.lblDescription);
@@ -209,18 +209,18 @@
 
         #endregion
 
-        private app_escritorio.Views.Carta.DishImage dishImage;
-        private app_escritorio.UI.RLabel lblName;
-        private app_escritorio.UI.RLabel lblDescription;
-        private app_escritorio.UI.RFlowPanel flowTags;
-        private app_escritorio.UI.RChip chipSample2;
-        private app_escritorio.UI.RChip chipSample1;
-        private app_escritorio.UI.RPanel pricePanel;
-        private app_escritorio.UI.RLabel lblDelivery;
-        private app_escritorio.UI.RLabel lblDeliveryCaption;
-        private app_escritorio.UI.RLabel lblSalon;
-        private app_escritorio.UI.RLabel lblSalonCaption;
-        private app_escritorio.UI.RButton btnPause;
-        private app_escritorio.UI.RButton btnEdit;
+        private RestoOS.Views.Carta.DishImage dishImage;
+        private RestoOS.UI.RLabel lblName;
+        private RestoOS.UI.RLabel lblDescription;
+        private RestoOS.UI.RFlowPanel flowTags;
+        private RestoOS.UI.RChip chipSample2;
+        private RestoOS.UI.RChip chipSample1;
+        private RestoOS.UI.RPanel pricePanel;
+        private RestoOS.UI.RLabel lblDelivery;
+        private RestoOS.UI.RLabel lblDeliveryCaption;
+        private RestoOS.UI.RLabel lblSalon;
+        private RestoOS.UI.RLabel lblSalonCaption;
+        private RestoOS.UI.RButton btnPause;
+        private RestoOS.UI.RButton btnEdit;
     }
 }

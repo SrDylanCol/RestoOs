@@ -3,11 +3,11 @@ using System.Collections.Generic;
 using System.Drawing;
 using System.Linq;
 using System.Windows.Forms;
-using app_escritorio.Models;
-using app_escritorio.UI;
-using app_escritorio.Utils;
+using RestoOS.Models;
+using RestoOS.UI;
+using RestoOS.Utils;
 
-namespace app_escritorio.Forms
+namespace RestoOS.Forms
 {
     /// <summary>
     /// Delivery (migración de DeliveryView.xaml de WPF): cola de pedidos Rappi / Uber Eats / DiDi Food (DEMO).

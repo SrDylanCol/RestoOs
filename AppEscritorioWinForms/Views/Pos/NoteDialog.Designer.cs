@@ -1,4 +1,4 @@
-﻿namespace app_escritorio.Views.Pos
+﻿namespace RestoOS.Views.Pos
 {
     partial class NoteDialog
     {
@@ -15,13 +15,13 @@
 
         private void InitializeComponent()
         {
-            this.root = new app_escritorio.UI.RPanel();
-            this.lblTitle = new app_escritorio.UI.RLabel();
-            this.lblSubtitle = new app_escritorio.UI.RLabel();
-            this.txtNote = new app_escritorio.UI.RTextBox();
-            this.lblHint = new app_escritorio.UI.RLabel();
-            this.btnCancel = new app_escritorio.UI.RButton();
-            this.btnSave = new app_escritorio.UI.RButton();
+            this.root = new RestoOS.UI.RPanel();
+            this.lblTitle = new RestoOS.UI.RLabel();
+            this.lblSubtitle = new RestoOS.UI.RLabel();
+            this.txtNote = new RestoOS.UI.RTextBox();
+            this.lblHint = new RestoOS.UI.RLabel();
+            this.btnCancel = new RestoOS.UI.RButton();
+            this.btnSave = new RestoOS.UI.RButton();
             this.root.SuspendLayout();
             this.SuspendLayout();
             // 
@@ -38,7 +38,7 @@
             this.root.Name = "root";
             this.root.Padding = new System.Windows.Forms.Padding(20);
             this.root.Size = new System.Drawing.Size(424, 236);
-            this.root.Surface = app_escritorio.UI.SurfaceLevel.Surface;
+            this.root.Surface = RestoOS.UI.SurfaceLevel.Surface;
             this.root.TabIndex = 0;
             // 
             // lblTitle
@@ -49,7 +49,7 @@
             this.lblTitle.Size = new System.Drawing.Size(384, 28);
             this.lblTitle.TabIndex = 0;
             this.lblTitle.Text = "Nota para el plato";
-            this.lblTitle.TextStyle = app_escritorio.UI.TextStyle.Heading;
+            this.lblTitle.TextStyle = RestoOS.UI.TextStyle.Heading;
             // 
             // lblSubtitle
             // 
@@ -58,7 +58,7 @@
             this.lblSubtitle.Size = new System.Drawing.Size(384, 18);
             this.lblSubtitle.TabIndex = 1;
             this.lblSubtitle.Text = "Ej: sin cebolla, término medio, extra queso";
-            this.lblSubtitle.TextStyle = app_escritorio.UI.TextStyle.Muted;
+            this.lblSubtitle.TextStyle = RestoOS.UI.TextStyle.Muted;
             // 
             // txtNote
             // 
@@ -77,7 +77,7 @@
             this.lblHint.TabIndex = 3;
             this.lblHint.Text = "120 caracteres máx.";
             this.lblHint.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
-            this.lblHint.TextStyle = app_escritorio.UI.TextStyle.Caption;
+            this.lblHint.TextStyle = RestoOS.UI.TextStyle.Caption;
             // 
             // btnCancel
             // 
@@ -87,7 +87,7 @@
             this.btnCancel.Size = new System.Drawing.Size(110, 38);
             this.btnCancel.TabIndex = 2;
             this.btnCancel.Text = "Cancelar";
-            this.btnCancel.Variant = app_escritorio.UI.ButtonVariant.Secondary;
+            this.btnCancel.Variant = RestoOS.UI.ButtonVariant.Secondary;
             // 
             // btnSave
             // 
@@ -113,12 +113,12 @@
 
         #endregion
 
-        private app_escritorio.UI.RPanel root;
-        private app_escritorio.UI.RLabel lblTitle;
-        private app_escritorio.UI.RLabel lblSubtitle;
-        private app_escritorio.UI.RTextBox txtNote;
-        private app_escritorio.UI.RLabel lblHint;
-        private app_escritorio.UI.RButton btnCancel;
-        private app_escritorio.UI.RButton btnSave;
+        private RestoOS.UI.RPanel root;
+        private RestoOS.UI.RLabel lblTitle;
+        private RestoOS.UI.RLabel lblSubtitle;
+        private RestoOS.UI.RTextBox txtNote;
+        private RestoOS.UI.RLabel lblHint;
+        private RestoOS.UI.RButton btnCancel;
+        private RestoOS.UI.RButton btnSave;
     }
 }

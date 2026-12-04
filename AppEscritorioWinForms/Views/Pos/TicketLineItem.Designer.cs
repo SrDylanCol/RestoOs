@@ -1,4 +1,4 @@
-﻿namespace app_escritorio.Views.Pos
+﻿namespace RestoOS.Views.Pos
 {
     partial class TicketLineItem
     {
@@ -15,15 +15,15 @@
 
         private void InitializeComponent()
         {
-            this.lblName = new app_escritorio.UI.RLabel();
-            this.lblDetail = new app_escritorio.UI.RLabel();
-            this.lblNotes = new app_escritorio.UI.RLabel();
-            this.btnMinus = new app_escritorio.UI.RButton();
-            this.lblQty = new app_escritorio.UI.RLabel();
-            this.btnPlus = new app_escritorio.UI.RButton();
-            this.btnRemove = new app_escritorio.UI.RButton();
-            this.lblTotal = new app_escritorio.UI.RLabel();
-            this.btnNote = new app_escritorio.UI.RButton();
+            this.lblName = new RestoOS.UI.RLabel();
+            this.lblDetail = new RestoOS.UI.RLabel();
+            this.lblNotes = new RestoOS.UI.RLabel();
+            this.btnMinus = new RestoOS.UI.RButton();
+            this.lblQty = new RestoOS.UI.RLabel();
+            this.btnPlus = new RestoOS.UI.RButton();
+            this.btnRemove = new RestoOS.UI.RButton();
+            this.lblTotal = new RestoOS.UI.RLabel();
+            this.btnNote = new RestoOS.UI.RButton();
             this.SuspendLayout();
             // 
             // lblName
@@ -35,7 +35,7 @@
             this.lblName.Size = new System.Drawing.Size(134, 20);
             this.lblName.TabIndex = 0;
             this.lblName.Text = "Producto";
-            this.lblName.TextStyle = app_escritorio.UI.TextStyle.BodyBold;
+            this.lblName.TextStyle = RestoOS.UI.TextStyle.BodyBold;
             // 
             // lblDetail
             // 
@@ -46,7 +46,7 @@
             this.lblDetail.Size = new System.Drawing.Size(134, 18);
             this.lblDetail.TabIndex = 1;
             this.lblDetail.Text = "$ 0 c/u";
-            this.lblDetail.TextStyle = app_escritorio.UI.TextStyle.Muted;
+            this.lblDetail.TextStyle = RestoOS.UI.TextStyle.Muted;
             // 
             // lblNotes
             // 
@@ -57,7 +57,7 @@
             this.lblNotes.Size = new System.Drawing.Size(134, 16);
             this.lblNotes.TabIndex = 2;
             this.lblNotes.Text = "nota";
-            this.lblNotes.TextStyle = app_escritorio.UI.TextStyle.AccentSmall;
+            this.lblNotes.TextStyle = RestoOS.UI.TextStyle.AccentSmall;
             // 
             // btnMinus
             // 
@@ -68,7 +68,7 @@
             this.btnMinus.Size = new System.Drawing.Size(30, 30);
             this.btnMinus.TabIndex = 3;
             this.btnMinus.Text = "−";
-            this.btnMinus.Variant = app_escritorio.UI.ButtonVariant.Icon;
+            this.btnMinus.Variant = RestoOS.UI.ButtonVariant.Icon;
             this.btnMinus.Click += new System.EventHandler(this.BtnMinus_Click);
             // 
             // lblQty
@@ -80,7 +80,7 @@
             this.lblQty.TabIndex = 4;
             this.lblQty.Text = "1";
             this.lblQty.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
-            this.lblQty.TextStyle = app_escritorio.UI.TextStyle.BodyBold;
+            this.lblQty.TextStyle = RestoOS.UI.TextStyle.BodyBold;
             // 
             // btnPlus
             // 
@@ -91,7 +91,7 @@
             this.btnPlus.Size = new System.Drawing.Size(30, 30);
             this.btnPlus.TabIndex = 5;
             this.btnPlus.Text = "+";
-            this.btnPlus.Variant = app_escritorio.UI.ButtonVariant.Icon;
+            this.btnPlus.Variant = RestoOS.UI.ButtonVariant.Icon;
             this.btnPlus.Click += new System.EventHandler(this.BtnPlus_Click);
             // 
             // btnRemove
@@ -103,7 +103,7 @@
             this.btnRemove.Size = new System.Drawing.Size(30, 30);
             this.btnRemove.TabIndex = 6;
             this.btnRemove.Text = "×";
-            this.btnRemove.Variant = app_escritorio.UI.ButtonVariant.Danger;
+            this.btnRemove.Variant = RestoOS.UI.ButtonVariant.Danger;
             this.btnRemove.Click += new System.EventHandler(this.BtnRemove_Click);
             // 
             // lblTotal
@@ -115,7 +115,7 @@
             this.lblTotal.TabIndex = 7;
             this.lblTotal.Text = "$ 0";
             this.lblTotal.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
-            this.lblTotal.TextStyle = app_escritorio.UI.TextStyle.Price;
+            this.lblTotal.TextStyle = RestoOS.UI.TextStyle.Price;
             // 
             // btnNote
             // 
@@ -126,7 +126,7 @@
             this.btnNote.Size = new System.Drawing.Size(70, 24);
             this.btnNote.TabIndex = 8;
             this.btnNote.Text = "✎ Nota";
-            this.btnNote.Variant = app_escritorio.UI.ButtonVariant.Secondary;
+            this.btnNote.Variant = RestoOS.UI.ButtonVariant.Secondary;
             this.btnNote.Click += new System.EventHandler(this.BtnNote_Click);
             // 
             // TicketLineItem
@@ -143,24 +143,24 @@
             this.Controls.Add(this.lblDetail);
             this.Controls.Add(this.lblName);
             this.CornerRadius = 10;
-            this.HoverSurface = app_escritorio.UI.SurfaceLevel.Container;
+            this.HoverSurface = RestoOS.UI.SurfaceLevel.Container;
             this.Margin = new System.Windows.Forms.Padding(0, 0, 0, 8);
             this.Name = "TicketLineItem";
             this.Size = new System.Drawing.Size(360, 92);
-            this.Surface = app_escritorio.UI.SurfaceLevel.Container;
+            this.Surface = RestoOS.UI.SurfaceLevel.Container;
             this.ResumeLayout(false);
         }
 
         #endregion
 
-        private app_escritorio.UI.RLabel lblName;
-        private app_escritorio.UI.RLabel lblDetail;
-        private app_escritorio.UI.RLabel lblNotes;
-        private app_escritorio.UI.RButton btnMinus;
-        private app_escritorio.UI.RLabel lblQty;
-        private app_escritorio.UI.RButton btnPlus;
-        private app_escritorio.UI.RButton btnRemove;
-        private app_escritorio.UI.RLabel lblTotal;
-        private app_escritorio.UI.RButton btnNote;
+        private RestoOS.UI.RLabel lblName;
+        private RestoOS.UI.RLabel lblDetail;
+        private RestoOS.UI.RLabel lblNotes;
+        private RestoOS.UI.RButton btnMinus;
+        private RestoOS.UI.RLabel lblQty;
+        private RestoOS.UI.RButton btnPlus;
+        private RestoOS.UI.RButton btnRemove;
+        private RestoOS.UI.RLabel lblTotal;
+        private RestoOS.UI.RButton btnNote;
     }
 }

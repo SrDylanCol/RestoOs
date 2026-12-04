@@ -2,10 +2,10 @@
 using System.Collections.Generic;
 using System.Data;
 using System.Linq;
-using app_escritorio.Models;
+using RestoOS.Models;
 using Microsoft.Data.SqlClient;
 
-namespace app_escritorio.Data
+namespace RestoOS.Data
 {
     /// <summary>
     /// Cobros y ventas (tablas Venta y Pago). El cobro lo hace sp_CobrarPedido en una sola transacción:

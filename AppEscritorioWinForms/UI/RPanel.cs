@@ -3,7 +3,7 @@ using System.ComponentModel;
 using System.Drawing;
 using System.Windows.Forms;
 
-namespace app_escritorio.UI
+namespace RestoOS.UI
 {
     /// <summary>
     /// Panel con el fondo de la paleta y esquinas redondeadas suaves (equivale a Border / Style="Card" de WPF).

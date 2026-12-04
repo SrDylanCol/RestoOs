@@ -6,7 +6,7 @@ using System.Text.RegularExpressions;
 using System.Windows.Forms;
 using Microsoft.Data.SqlClient;
 
-namespace app_escritorio.Data
+namespace RestoOS.Data
 {
     /// <summary>
     /// Conexión a SQL Server para todos los "Store" de Data/.

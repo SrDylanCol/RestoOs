@@ -1,4 +1,4 @@
-﻿namespace app_escritorio.Forms
+﻿namespace RestoOS.Forms
 {
     partial class InventarioForm
     {
@@ -15,21 +15,21 @@
 
         private void InitializeComponent()
         {
-            this.root = new app_escritorio.UI.RPanel();
+            this.root = new RestoOS.UI.RPanel();
             this.layout = new System.Windows.Forms.TableLayoutPanel();
-            this.header = new app_escritorio.UI.RPanel();
-            this.btnAdd = new app_escritorio.UI.RButton();
-            this.lblDemo = new app_escritorio.UI.RLabel();
-            this.pnlAlert = new app_escritorio.UI.RPanel();
-            this.lblAlerts = new app_escritorio.UI.RLabel();
-            this.lblAlertDot = new app_escritorio.UI.RLabel();
-            this.lblTitle = new app_escritorio.UI.RLabel();
-            this.filters = new app_escritorio.UI.RPanel();
-            this.swLowOnly = new app_escritorio.UI.RSwitch();
-            this.cmbCategory = new app_escritorio.UI.RComboBox();
-            this.txtSearch = new app_escritorio.UI.RTextBox();
-            this.gridCard = new app_escritorio.UI.RPanel();
-            this.grid = new app_escritorio.UI.RDataGridView();
+            this.header = new RestoOS.UI.RPanel();
+            this.btnAdd = new RestoOS.UI.RButton();
+            this.lblDemo = new RestoOS.UI.RLabel();
+            this.pnlAlert = new RestoOS.UI.RPanel();
+            this.lblAlerts = new RestoOS.UI.RLabel();
+            this.lblAlertDot = new RestoOS.UI.RLabel();
+            this.lblTitle = new RestoOS.UI.RLabel();
+            this.filters = new RestoOS.UI.RPanel();
+            this.swLowOnly = new RestoOS.UI.RSwitch();
+            this.cmbCategory = new RestoOS.UI.RComboBox();
+            this.txtSearch = new RestoOS.UI.RTextBox();
+            this.gridCard = new RestoOS.UI.RPanel();
+            this.grid = new RestoOS.UI.RDataGridView();
             this.colName = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.colCategory = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.colStock = new System.Windows.Forms.DataGridViewTextBoxColumn();
@@ -38,9 +38,9 @@
             this.colCost = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.colAjustar = new System.Windows.Forms.DataGridViewButtonColumn();
             this.colDelete = new System.Windows.Forms.DataGridViewButtonColumn();
-            this.lblFootnote = new app_escritorio.UI.RLabel();
-            this.topBar = new app_escritorio.Shell.ShellTopBar();
-            this.sidebar = new app_escritorio.Shell.ShellSidebar();
+            this.lblFootnote = new RestoOS.UI.RLabel();
+            this.topBar = new RestoOS.Shell.ShellTopBar();
+            this.sidebar = new RestoOS.Shell.ShellSidebar();
             this.root.SuspendLayout();
             this.layout.SuspendLayout();
             this.header.SuspendLayout();
@@ -58,7 +58,7 @@
             this.root.Name = "root";
             this.root.Padding = new System.Windows.Forms.Padding(24);
             this.root.Size = new System.Drawing.Size(1100, 780);
-            this.root.Surface = app_escritorio.UI.SurfaceLevel.Surface;
+            this.root.Surface = RestoOS.UI.SurfaceLevel.Surface;
             this.root.TabIndex = 0;
             // 
             // layout
@@ -91,7 +91,7 @@
             this.header.Margin = new System.Windows.Forms.Padding(0);
             this.header.Name = "header";
             this.header.Size = new System.Drawing.Size(1052, 60);
-            this.header.Surface = app_escritorio.UI.SurfaceLevel.Transparent;
+            this.header.Surface = RestoOS.UI.SurfaceLevel.Transparent;
             this.header.TabIndex = 0;
             // 
             // btnAdd
@@ -102,7 +102,7 @@
             this.btnAdd.Size = new System.Drawing.Size(148, 38);
             this.btnAdd.TabIndex = 3;
             this.btnAdd.Text = "+ Nuevo insumo";
-            this.btnAdd.Variant = app_escritorio.UI.ButtonVariant.Primary;
+            this.btnAdd.Variant = RestoOS.UI.ButtonVariant.Primary;
             this.btnAdd.Click += new System.EventHandler(this.BtnAdd_Click);
             // 
             // lblDemo
@@ -113,7 +113,7 @@
             this.lblDemo.TabIndex = 2;
             this.lblDemo.Text = "DEMO frontend";
             this.lblDemo.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.lblDemo.TextStyle = app_escritorio.UI.TextStyle.Overline;
+            this.lblDemo.TextStyle = RestoOS.UI.TextStyle.Overline;
             // 
             // pnlAlert
             // 
@@ -123,7 +123,7 @@
             this.pnlAlert.Location = new System.Drawing.Point(196, 12);
             this.pnlAlert.Name = "pnlAlert";
             this.pnlAlert.Size = new System.Drawing.Size(206, 32);
-            this.pnlAlert.Surface = app_escritorio.UI.SurfaceLevel.Container;
+            this.pnlAlert.Surface = RestoOS.UI.SurfaceLevel.Container;
             this.pnlAlert.TabIndex = 1;
             // 
             // lblAlerts
@@ -134,7 +134,7 @@
             this.lblAlerts.TabIndex = 1;
             this.lblAlerts.Text = "3 alertas stock bajo";
             this.lblAlerts.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.lblAlerts.TextStyle = app_escritorio.UI.TextStyle.Caption;
+            this.lblAlerts.TextStyle = RestoOS.UI.TextStyle.Caption;
             // 
             // lblAlertDot
             // 
@@ -145,7 +145,7 @@
             this.lblAlertDot.TabIndex = 0;
             this.lblAlertDot.Text = "●";
             this.lblAlertDot.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.lblAlertDot.TextStyle = app_escritorio.UI.TextStyle.Caption;
+            this.lblAlertDot.TextStyle = RestoOS.UI.TextStyle.Caption;
             // 
             // lblTitle
             // 
@@ -155,7 +155,7 @@
             this.lblTitle.TabIndex = 0;
             this.lblTitle.Text = "Inventario";
             this.lblTitle.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.lblTitle.TextStyle = app_escritorio.UI.TextStyle.Hero;
+            this.lblTitle.TextStyle = RestoOS.UI.TextStyle.Hero;
             // 
             // filters
             // 
@@ -167,7 +167,7 @@
             this.filters.Margin = new System.Windows.Forms.Padding(0);
             this.filters.Name = "filters";
             this.filters.Size = new System.Drawing.Size(1052, 56);
-            this.filters.Surface = app_escritorio.UI.SurfaceLevel.Transparent;
+            this.filters.Surface = RestoOS.UI.SurfaceLevel.Transparent;
             this.filters.TabIndex = 1;
             // 
             // swLowOnly
@@ -213,7 +213,7 @@
             this.gridCard.Name = "gridCard";
             this.gridCard.Padding = new System.Windows.Forms.Padding(8);
             this.gridCard.Size = new System.Drawing.Size(1052, 516);
-            this.gridCard.Surface = app_escritorio.UI.SurfaceLevel.Lowest;
+            this.gridCard.Surface = RestoOS.UI.SurfaceLevel.Lowest;
             this.gridCard.TabIndex = 2;
             // 
             // grid
@@ -301,7 +301,7 @@
             this.lblFootnote.TabIndex = 3;
             this.lblFootnote.Text = "* Descuento automático por venta y alertas de stock bajo son simulados en esta demo. La lógica real (descuento al cobrar en POS) queda para Fase 2 con SQLite.";
             this.lblFootnote.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.lblFootnote.TextStyle = app_escritorio.UI.TextStyle.Caption;
+            this.lblFootnote.TextStyle = RestoOS.UI.TextStyle.Caption;
             // 
             // topBar
             // 
@@ -348,21 +348,21 @@
 
         #endregion
 
-        private app_escritorio.UI.RPanel root;
+        private RestoOS.UI.RPanel root;
         private System.Windows.Forms.TableLayoutPanel layout;
-        private app_escritorio.UI.RPanel header;
-        private app_escritorio.UI.RButton btnAdd;
-        private app_escritorio.UI.RLabel lblDemo;
-        private app_escritorio.UI.RPanel pnlAlert;
-        private app_escritorio.UI.RLabel lblAlerts;
-        private app_escritorio.UI.RLabel lblAlertDot;
-        private app_escritorio.UI.RLabel lblTitle;
-        private app_escritorio.UI.RPanel filters;
-        private app_escritorio.UI.RSwitch swLowOnly;
-        private app_escritorio.UI.RComboBox cmbCategory;
-        private app_escritorio.UI.RTextBox txtSearch;
-        private app_escritorio.UI.RPanel gridCard;
-        private app_escritorio.UI.RDataGridView grid;
+        private RestoOS.UI.RPanel header;
+        private RestoOS.UI.RButton btnAdd;
+        private RestoOS.UI.RLabel lblDemo;
+        private RestoOS.UI.RPanel pnlAlert;
+        private RestoOS.UI.RLabel lblAlerts;
+        private RestoOS.UI.RLabel lblAlertDot;
+        private RestoOS.UI.RLabel lblTitle;
+        private RestoOS.UI.RPanel filters;
+        private RestoOS.UI.RSwitch swLowOnly;
+        private RestoOS.UI.RComboBox cmbCategory;
+        private RestoOS.UI.RTextBox txtSearch;
+        private RestoOS.UI.RPanel gridCard;
+        private RestoOS.UI.RDataGridView grid;
         private System.Windows.Forms.DataGridViewTextBoxColumn colName;
         private System.Windows.Forms.DataGridViewTextBoxColumn colCategory;
         private System.Windows.Forms.DataGridViewTextBoxColumn colStock;
@@ -371,8 +371,8 @@
         private System.Windows.Forms.DataGridViewTextBoxColumn colCost;
         private System.Windows.Forms.DataGridViewButtonColumn colAjustar;
         private System.Windows.Forms.DataGridViewButtonColumn colDelete;
-        private app_escritorio.UI.RLabel lblFootnote;
-        private app_escritorio.Shell.ShellTopBar topBar;
-        private app_escritorio.Shell.ShellSidebar sidebar;
+        private RestoOS.UI.RLabel lblFootnote;
+        private RestoOS.Shell.ShellTopBar topBar;
+        private RestoOS.Shell.ShellSidebar sidebar;
     }
 }

@@ -1,4 +1,4 @@
-﻿namespace app_escritorio.Shell
+﻿namespace RestoOS.Shell
 {
     partial class ShellTopBar
     {
@@ -16,14 +16,14 @@
         private void InitializeComponent()
         {
             this.components = new System.ComponentModel.Container();
-            this.root = new app_escritorio.UI.RPanel();
+            this.root = new RestoOS.UI.RPanel();
             this.flowRight = new System.Windows.Forms.FlowLayoutPanel();
-            this.badgeRole = new app_escritorio.UI.RBadge();
-            this.lblApp = new app_escritorio.UI.RLabel();
-            this.avatar = new app_escritorio.UI.RBadge();
-            this.btnCambiarPerfil = new app_escritorio.UI.RButton();
-            this.lblRoute = new app_escritorio.UI.RLabel();
-            this.badgeClock = new app_escritorio.UI.RBadge();
+            this.badgeRole = new RestoOS.UI.RBadge();
+            this.lblApp = new RestoOS.UI.RLabel();
+            this.avatar = new RestoOS.UI.RBadge();
+            this.btnCambiarPerfil = new RestoOS.UI.RButton();
+            this.lblRoute = new RestoOS.UI.RLabel();
+            this.badgeClock = new RestoOS.UI.RBadge();
             this.clockTimer = new System.Windows.Forms.Timer(this.components);
             this.root.SuspendLayout();
             this.flowRight.SuspendLayout();
@@ -60,7 +60,7 @@
             // 
             // badgeRole
             // 
-            this.badgeRole.Kind = app_escritorio.UI.BadgeKind.Accent;
+            this.badgeRole.Kind = RestoOS.UI.BadgeKind.Accent;
             this.badgeRole.Location = new System.Drawing.Point(0, 18);
             this.badgeRole.Margin = new System.Windows.Forms.Padding(0, 3, 10, 0);
             this.badgeRole.Name = "badgeRole";
@@ -77,12 +77,12 @@
             this.lblApp.Size = new System.Drawing.Size(54, 17);
             this.lblApp.TabIndex = 1;
             this.lblApp.Text = "RestoOS";
-            this.lblApp.TextStyle = app_escritorio.UI.TextStyle.Muted;
+            this.lblApp.TextStyle = RestoOS.UI.TextStyle.Muted;
             // 
             // avatar
             // 
             this.avatar.CornerRadius = 16;
-            this.avatar.Kind = app_escritorio.UI.BadgeKind.Primary;
+            this.avatar.Kind = RestoOS.UI.BadgeKind.Primary;
             this.avatar.Location = new System.Drawing.Point(182, 15);
             this.avatar.Margin = new System.Windows.Forms.Padding(0);
             this.avatar.Name = "avatar";
@@ -98,7 +98,7 @@
             this.btnCambiarPerfil.Size = new System.Drawing.Size(140, 32);
             this.btnCambiarPerfil.TabIndex = 3;
             this.btnCambiarPerfil.Text = "↻ Cambiar perfil";
-            this.btnCambiarPerfil.Variant = app_escritorio.UI.ButtonVariant.Secondary;
+            this.btnCambiarPerfil.Variant = RestoOS.UI.ButtonVariant.Secondary;
             this.btnCambiarPerfil.Click += new System.EventHandler(this.BtnCambiarPerfil_Click);
             // 
             // lblRoute
@@ -109,7 +109,7 @@
             this.lblRoute.Size = new System.Drawing.Size(62, 19);
             this.lblRoute.TabIndex = 1;
             this.lblRoute.Text = "Módulos";
-            this.lblRoute.TextStyle = app_escritorio.UI.TextStyle.Subtle;
+            this.lblRoute.TextStyle = RestoOS.UI.TextStyle.Subtle;
             // 
             // badgeClock
             // 
@@ -142,14 +142,14 @@
 
         #endregion
 
-        private app_escritorio.UI.RPanel root;
+        private RestoOS.UI.RPanel root;
         private System.Windows.Forms.FlowLayoutPanel flowRight;
-        private app_escritorio.UI.RBadge badgeRole;
-        private app_escritorio.UI.RLabel lblApp;
-        private app_escritorio.UI.RBadge avatar;
-        private app_escritorio.UI.RButton btnCambiarPerfil;
-        private app_escritorio.UI.RLabel lblRoute;
-        private app_escritorio.UI.RBadge badgeClock;
+        private RestoOS.UI.RBadge badgeRole;
+        private RestoOS.UI.RLabel lblApp;
+        private RestoOS.UI.RBadge avatar;
+        private RestoOS.UI.RButton btnCambiarPerfil;
+        private RestoOS.UI.RLabel lblRoute;
+        private RestoOS.UI.RBadge badgeClock;
         private System.Windows.Forms.Timer clockTimer;
     }
 }

@@ -1,9 +1,9 @@
 ﻿using System;
 using System.Globalization;
 using System.Windows.Forms;
-using app_escritorio.UI;
+using RestoOS.UI;
 
-namespace app_escritorio.Views.Pos
+namespace RestoOS.Views.Pos
 {
     /// <summary>
     /// Cobro de venta (efectivo con teclado numérico y vuelto, o tarjeta por el monto exacto),

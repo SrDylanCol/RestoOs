@@ -4,10 +4,10 @@ using System.Diagnostics;
 using System.IO;
 using System.Text;
 using System.Windows.Forms;
-using app_escritorio.Data;
-using app_escritorio.UI;
+using RestoOS.Data;
+using RestoOS.UI;
 
-namespace app_escritorio.Forms
+namespace RestoOS.Forms
 {
     /// <summary>
     /// Configuración (migración de ConfiguracionView.xaml de WPF). Solo Admin.

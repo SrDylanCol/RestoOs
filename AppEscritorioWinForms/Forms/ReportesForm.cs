@@ -4,13 +4,13 @@ using System.Globalization;
 using System.Linq;
 using System.Text;
 using System.Windows.Forms;
-using app_escritorio.Data;
-using app_escritorio.Models;
-using app_escritorio.UI;
-using app_escritorio.Utils;
-using app_escritorio.Views.Pos;
+using RestoOS.Data;
+using RestoOS.Models;
+using RestoOS.UI;
+using RestoOS.Utils;
+using RestoOS.Views.Pos;
 
-namespace app_escritorio.Forms
+namespace RestoOS.Forms
 {
     /// <summary>
     /// Reportes + Trazabilidad (migración de ReportesView.xaml de WPF). Solo Admin.

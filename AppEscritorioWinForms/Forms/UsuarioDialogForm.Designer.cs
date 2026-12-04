@@ -1,4 +1,4 @@
-namespace app_escritorio.Forms
+namespace RestoOS.Forms
 {
     partial class UsuarioDialogForm
     {
@@ -15,16 +15,16 @@ namespace app_escritorio.Forms
 
         private void InitializeComponent()
         {
-            this.lblTitle = new app_escritorio.UI.RLabel();
-            this.lblNombre = new app_escritorio.UI.RLabel();
-            this.txtNombre = new app_escritorio.UI.RTextBox();
-            this.lblRol = new app_escritorio.UI.RLabel();
-            this.cmbRol = new app_escritorio.UI.RComboBox();
-            this.lblPin = new app_escritorio.UI.RLabel();
-            this.txtPin = new app_escritorio.UI.RTextBox();
-            this.lblPinHint = new app_escritorio.UI.RLabel();
-            this.btnCancel = new app_escritorio.UI.RButton();
-            this.btnSave = new app_escritorio.UI.RButton();
+            this.lblTitle = new RestoOS.UI.RLabel();
+            this.lblNombre = new RestoOS.UI.RLabel();
+            this.txtNombre = new RestoOS.UI.RTextBox();
+            this.lblRol = new RestoOS.UI.RLabel();
+            this.cmbRol = new RestoOS.UI.RComboBox();
+            this.lblPin = new RestoOS.UI.RLabel();
+            this.txtPin = new RestoOS.UI.RTextBox();
+            this.lblPinHint = new RestoOS.UI.RLabel();
+            this.btnCancel = new RestoOS.UI.RButton();
+            this.btnSave = new RestoOS.UI.RButton();
             this.SuspendLayout();
             // 
             // lblTitle
@@ -34,7 +34,7 @@ namespace app_escritorio.Forms
             this.lblTitle.Size = new System.Drawing.Size(400, 32);
             this.lblTitle.TabIndex = 0;
             this.lblTitle.Text = "Nuevo usuario";
-            this.lblTitle.TextStyle = app_escritorio.UI.TextStyle.Heading;
+            this.lblTitle.TextStyle = RestoOS.UI.TextStyle.Heading;
             // 
             // lblNombre
             // 
@@ -43,7 +43,7 @@ namespace app_escritorio.Forms
             this.lblNombre.Size = new System.Drawing.Size(400, 18);
             this.lblNombre.TabIndex = 1;
             this.lblNombre.Text = "Nombre del usuario *";
-            this.lblNombre.TextStyle = app_escritorio.UI.TextStyle.Muted;
+            this.lblNombre.TextStyle = RestoOS.UI.TextStyle.Muted;
             // 
             // txtNombre
             // 
@@ -61,7 +61,7 @@ namespace app_escritorio.Forms
             this.lblRol.Size = new System.Drawing.Size(400, 18);
             this.lblRol.TabIndex = 3;
             this.lblRol.Text = "Rol *";
-            this.lblRol.TextStyle = app_escritorio.UI.TextStyle.Muted;
+            this.lblRol.TextStyle = RestoOS.UI.TextStyle.Muted;
             // 
             // cmbRol
             // 
@@ -77,7 +77,7 @@ namespace app_escritorio.Forms
             this.lblPin.Size = new System.Drawing.Size(400, 18);
             this.lblPin.TabIndex = 5;
             this.lblPin.Text = "PIN (4 a 8 dígitos) *";
-            this.lblPin.TextStyle = app_escritorio.UI.TextStyle.Muted;
+            this.lblPin.TextStyle = RestoOS.UI.TextStyle.Muted;
             // 
             // txtPin
             // 
@@ -96,7 +96,7 @@ namespace app_escritorio.Forms
             this.lblPinHint.Size = new System.Drawing.Size(400, 34);
             this.lblPinHint.TabIndex = 7;
             this.lblPinHint.Text = "El PIN se guarda cifrado y sirve para entrar al sistema.";
-            this.lblPinHint.TextStyle = app_escritorio.UI.TextStyle.Caption;
+            this.lblPinHint.TextStyle = RestoOS.UI.TextStyle.Caption;
             // 
             // btnCancel
             // 
@@ -106,7 +106,7 @@ namespace app_escritorio.Forms
             this.btnCancel.Size = new System.Drawing.Size(190, 40);
             this.btnCancel.TabIndex = 8;
             this.btnCancel.Text = "Cancelar";
-            this.btnCancel.Variant = app_escritorio.UI.ButtonVariant.Secondary;
+            this.btnCancel.Variant = RestoOS.UI.ButtonVariant.Secondary;
             // 
             // btnSave
             // 
@@ -115,7 +115,7 @@ namespace app_escritorio.Forms
             this.btnSave.Size = new System.Drawing.Size(190, 40);
             this.btnSave.TabIndex = 9;
             this.btnSave.Text = "Guardar";
-            this.btnSave.Variant = app_escritorio.UI.ButtonVariant.Primary;
+            this.btnSave.Variant = RestoOS.UI.ButtonVariant.Primary;
             this.btnSave.Click += new System.EventHandler(this.BtnSave_Click);
             // 
             // UsuarioDialogForm
@@ -142,15 +142,15 @@ namespace app_escritorio.Forms
 
         #endregion
 
-        private app_escritorio.UI.RLabel lblTitle;
-        private app_escritorio.UI.RLabel lblNombre;
-        private app_escritorio.UI.RTextBox txtNombre;
-        private app_escritorio.UI.RLabel lblRol;
-        private app_escritorio.UI.RComboBox cmbRol;
-        private app_escritorio.UI.RLabel lblPin;
-        private app_escritorio.UI.RTextBox txtPin;
-        private app_escritorio.UI.RLabel lblPinHint;
-        private app_escritorio.UI.RButton btnCancel;
-        private app_escritorio.UI.RButton btnSave;
+        private RestoOS.UI.RLabel lblTitle;
+        private RestoOS.UI.RLabel lblNombre;
+        private RestoOS.UI.RTextBox txtNombre;
+        private RestoOS.UI.RLabel lblRol;
+        private RestoOS.UI.RComboBox cmbRol;
+        private RestoOS.UI.RLabel lblPin;
+        private RestoOS.UI.RTextBox txtPin;
+        private RestoOS.UI.RLabel lblPinHint;
+        private RestoOS.UI.RButton btnCancel;
+        private RestoOS.UI.RButton btnSave;
     }
 }

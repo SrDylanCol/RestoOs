@@ -1,7 +1,7 @@
 ﻿using System;
 using System.Windows.Forms;
 
-namespace app_escritorio
+namespace RestoOS
 {
     internal static class Program
     {

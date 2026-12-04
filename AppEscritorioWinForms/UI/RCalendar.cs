@@ -3,9 +3,9 @@ using System.ComponentModel;
 using System.Drawing;
 using System.Globalization;
 using System.Windows.Forms;
-using app_escritorio.Utils;
+using RestoOS.Utils;
 
-namespace app_escritorio.UI
+namespace RestoOS.UI
 {
     /// <summary>Calendario mensual oscuro (el MonthCalendar de Windows no se puede oscurecer).</summary>
     [ToolboxItem(true)]

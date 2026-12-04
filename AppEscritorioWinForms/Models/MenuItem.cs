@@ -1,7 +1,7 @@
 ﻿using System;
 using System.Collections.Generic;
 
-namespace app_escritorio.Models
+namespace RestoOS.Models
 {
     public class MenuItem
     {

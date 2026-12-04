@@ -1,4 +1,4 @@
-﻿namespace app_escritorio.Forms
+﻿namespace RestoOS.Forms
 {
     partial class PosForm
     {
@@ -15,46 +15,46 @@
 
         private void InitializeComponent()
         {
-            this.root = new app_escritorio.UI.RPanel();
-            this.topBar = new app_escritorio.Shell.ShellTopBar();
-            this.sidebar = new app_escritorio.Shell.ShellSidebar();
+            this.root = new RestoOS.UI.RPanel();
+            this.topBar = new RestoOS.Shell.ShellTopBar();
+            this.sidebar = new RestoOS.Shell.ShellSidebar();
             this.leftLayout = new System.Windows.Forms.TableLayoutPanel();
-            this.txtSearch = new app_escritorio.UI.RTextBox();
-            this.cmbCategory = new app_escritorio.UI.RComboBox();
-            this.flowProducts = new app_escritorio.UI.RFlowPanel();
-            this.cardShortcuts = new app_escritorio.UI.RPanel();
-            this.lblShortcuts = new app_escritorio.UI.RLabel();
+            this.txtSearch = new RestoOS.UI.RTextBox();
+            this.cmbCategory = new RestoOS.UI.RComboBox();
+            this.flowProducts = new RestoOS.UI.RFlowPanel();
+            this.cardShortcuts = new RestoOS.UI.RPanel();
+            this.lblShortcuts = new RestoOS.UI.RLabel();
             this.splitter = new System.Windows.Forms.Splitter();
-            this.ticketPanel = new app_escritorio.UI.RPanel();
+            this.ticketPanel = new RestoOS.UI.RPanel();
             this.ticketLayout = new System.Windows.Forms.TableLayoutPanel();
             this.headerFlow = new System.Windows.Forms.FlowLayoutPanel();
-            this.lblTitle = new app_escritorio.UI.RLabel();
-            this.lblMesa = new app_escritorio.UI.RLabel();
+            this.lblTitle = new RestoOS.UI.RLabel();
+            this.lblMesa = new RestoOS.UI.RLabel();
             this.pnlTipo = new System.Windows.Forms.Panel();
-            this.lblTipo = new app_escritorio.UI.RLabel();
-            this.cmbTipo = new app_escritorio.UI.RComboBox();
-            this.lblDestinoTitle = new app_escritorio.UI.RLabel();
-            this.lblDestino = new app_escritorio.UI.RLabel();
+            this.lblTipo = new RestoOS.UI.RLabel();
+            this.cmbTipo = new RestoOS.UI.RComboBox();
+            this.lblDestinoTitle = new RestoOS.UI.RLabel();
+            this.lblDestino = new RestoOS.UI.RLabel();
             this.pnlDomicilio = new System.Windows.Forms.Panel();
-            this.lblDomHeader = new app_escritorio.UI.RLabel();
-            this.txtCliente = new app_escritorio.UI.RTextBox();
-            this.txtTelefono = new app_escritorio.UI.RTextBox();
-            this.txtDireccion = new app_escritorio.UI.RTextBox();
-            this.badgeDelivery = new app_escritorio.UI.RBadge();
-            this.flowTicket = new app_escritorio.UI.RFlowPanel();
-            this.lblEmpty = new app_escritorio.UI.RLabel();
+            this.lblDomHeader = new RestoOS.UI.RLabel();
+            this.txtCliente = new RestoOS.UI.RTextBox();
+            this.txtTelefono = new RestoOS.UI.RTextBox();
+            this.txtDireccion = new RestoOS.UI.RTextBox();
+            this.badgeDelivery = new RestoOS.UI.RBadge();
+            this.flowTicket = new RestoOS.UI.RFlowPanel();
+            this.lblEmpty = new RestoOS.UI.RLabel();
             this.totalsPanel = new System.Windows.Forms.Panel();
-            this.lblTaxTitle = new app_escritorio.UI.RLabel();
-            this.cmbTax = new app_escritorio.UI.RComboBox();
-            this.lblSubtotalTitle = new app_escritorio.UI.RLabel();
-            this.lblSubtotal = new app_escritorio.UI.RLabel();
-            this.lblTaxLabel = new app_escritorio.UI.RLabel();
-            this.lblTax = new app_escritorio.UI.RLabel();
-            this.lblTotalTitle = new app_escritorio.UI.RLabel();
-            this.lblTotal = new app_escritorio.UI.RLabel();
+            this.lblTaxTitle = new RestoOS.UI.RLabel();
+            this.cmbTax = new RestoOS.UI.RComboBox();
+            this.lblSubtotalTitle = new RestoOS.UI.RLabel();
+            this.lblSubtotal = new RestoOS.UI.RLabel();
+            this.lblTaxLabel = new RestoOS.UI.RLabel();
+            this.lblTax = new RestoOS.UI.RLabel();
+            this.lblTotalTitle = new RestoOS.UI.RLabel();
+            this.lblTotal = new RestoOS.UI.RLabel();
             this.buttonsPanel = new System.Windows.Forms.Panel();
-            this.btnCobrar = new app_escritorio.UI.RButton();
-            this.btnVaciar = new app_escritorio.UI.RButton();
+            this.btnCobrar = new RestoOS.UI.RButton();
+            this.btnVaciar = new RestoOS.UI.RButton();
             this.root.SuspendLayout();
             this.leftLayout.SuspendLayout();
             this.cardShortcuts.SuspendLayout();
@@ -78,7 +78,7 @@
             this.root.Name = "root";
             this.root.Padding = new System.Windows.Forms.Padding(16);
             this.root.Size = new System.Drawing.Size(1100, 780);
-            this.root.Surface = app_escritorio.UI.SurfaceLevel.Surface;
+            this.root.Surface = RestoOS.UI.SurfaceLevel.Surface;
             this.root.TabIndex = 0;
             // 
             // leftLayout
@@ -159,7 +159,7 @@
             this.lblShortcuts.TabIndex = 0;
             this.lblShortcuts.Text = "Atajos: F1 POS · F2 Mesas · F3 Cocina · ESC Cerrar cobro";
             this.lblShortcuts.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.lblShortcuts.TextStyle = app_escritorio.UI.TextStyle.Muted;
+            this.lblShortcuts.TextStyle = RestoOS.UI.TextStyle.Muted;
             // 
             // splitter
             // 
@@ -183,7 +183,7 @@
             this.ticketPanel.Name = "ticketPanel";
             this.ticketPanel.Padding = new System.Windows.Forms.Padding(16);
             this.ticketPanel.Size = new System.Drawing.Size(400, 748);
-            this.ticketPanel.Surface = app_escritorio.UI.SurfaceLevel.Lowest;
+            this.ticketPanel.Surface = RestoOS.UI.SurfaceLevel.Lowest;
             this.ticketPanel.TabIndex = 2;
             // 
             // ticketLayout
@@ -231,7 +231,7 @@
             this.lblTitle.Name = "lblTitle";
             this.lblTitle.TabIndex = 0;
             this.lblTitle.Text = "Pedido actual";
-            this.lblTitle.TextStyle = app_escritorio.UI.TextStyle.Title;
+            this.lblTitle.TextStyle = RestoOS.UI.TextStyle.Title;
             // 
             // lblMesa
             // 
@@ -241,7 +241,7 @@
             this.lblMesa.Name = "lblMesa";
             this.lblMesa.TabIndex = 1;
             this.lblMesa.Text = "Mesa no seleccionada";
-            this.lblMesa.TextStyle = app_escritorio.UI.TextStyle.Accent;
+            this.lblMesa.TextStyle = RestoOS.UI.TextStyle.Accent;
             // 
             // pnlTipo
             // 
@@ -262,7 +262,7 @@
             this.lblTipo.Size = new System.Drawing.Size(178, 16);
             this.lblTipo.TabIndex = 0;
             this.lblTipo.Text = "Tipo";
-            this.lblTipo.TextStyle = app_escritorio.UI.TextStyle.Caption;
+            this.lblTipo.TextStyle = RestoOS.UI.TextStyle.Caption;
             // 
             // cmbTipo
             // 
@@ -279,7 +279,7 @@
             this.lblDestinoTitle.Size = new System.Drawing.Size(178, 16);
             this.lblDestinoTitle.TabIndex = 2;
             this.lblDestinoTitle.Text = "Mesa / Destino";
-            this.lblDestinoTitle.TextStyle = app_escritorio.UI.TextStyle.Caption;
+            this.lblDestinoTitle.TextStyle = RestoOS.UI.TextStyle.Caption;
             // 
             // lblDestino
             // 
@@ -290,7 +290,7 @@
             this.lblDestino.TabIndex = 3;
             this.lblDestino.Text = "—";
             this.lblDestino.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.lblDestino.TextStyle = app_escritorio.UI.TextStyle.BodyBold;
+            this.lblDestino.TextStyle = RestoOS.UI.TextStyle.BodyBold;
             // 
             // pnlDomicilio
             // 
@@ -311,7 +311,7 @@
             this.lblDomHeader.Size = new System.Drawing.Size(368, 16);
             this.lblDomHeader.TabIndex = 0;
             this.lblDomHeader.Text = "Datos domicilio propio (solo si Delivery activo)";
-            this.lblDomHeader.TextStyle = app_escritorio.UI.TextStyle.Overline;
+            this.lblDomHeader.TextStyle = RestoOS.UI.TextStyle.Overline;
             // 
             // txtCliente
             // 
@@ -341,7 +341,7 @@
             // 
             // badgeDelivery
             // 
-            this.badgeDelivery.Kind = app_escritorio.UI.BadgeKind.Accent;
+            this.badgeDelivery.Kind = RestoOS.UI.BadgeKind.Accent;
             this.badgeDelivery.Location = new System.Drawing.Point(0, 234);
             this.badgeDelivery.Margin = new System.Windows.Forms.Padding(0, 6, 0, 8);
             this.badgeDelivery.Name = "badgeDelivery";
@@ -359,7 +359,7 @@
             this.flowTicket.Margin = new System.Windows.Forms.Padding(0, 8, 0, 0);
             this.flowTicket.Name = "flowTicket";
             this.flowTicket.Size = new System.Drawing.Size(368, 200);
-            this.flowTicket.Surface = app_escritorio.UI.SurfaceLevel.Lowest;
+            this.flowTicket.Surface = RestoOS.UI.SurfaceLevel.Lowest;
             this.flowTicket.TabIndex = 1;
             this.flowTicket.WrapContents = false;
             this.flowTicket.Resize += new System.EventHandler(this.FlowTicket_Resize);
@@ -373,7 +373,7 @@
             this.lblEmpty.TabIndex = 0;
             this.lblEmpty.Text = "Toca un producto para agregarlo al pedido.";
             this.lblEmpty.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
-            this.lblEmpty.TextStyle = app_escritorio.UI.TextStyle.Muted;
+            this.lblEmpty.TextStyle = RestoOS.UI.TextStyle.Muted;
             // 
             // totalsPanel
             // 
@@ -399,7 +399,7 @@
             this.lblTaxTitle.Size = new System.Drawing.Size(200, 16);
             this.lblTaxTitle.TabIndex = 0;
             this.lblTaxTitle.Text = "Impuesto configurable";
-            this.lblTaxTitle.TextStyle = app_escritorio.UI.TextStyle.Caption;
+            this.lblTaxTitle.TextStyle = RestoOS.UI.TextStyle.Caption;
             // 
             // cmbTax
             // 
@@ -421,7 +421,7 @@
             this.lblSubtotalTitle.Size = new System.Drawing.Size(150, 20);
             this.lblSubtotalTitle.TabIndex = 2;
             this.lblSubtotalTitle.Text = "Subtotal";
-            this.lblSubtotalTitle.TextStyle = app_escritorio.UI.TextStyle.Muted;
+            this.lblSubtotalTitle.TextStyle = RestoOS.UI.TextStyle.Muted;
             // 
             // lblSubtotal
             // 
@@ -432,7 +432,7 @@
             this.lblSubtotal.TabIndex = 3;
             this.lblSubtotal.Text = "$ 0";
             this.lblSubtotal.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
-            this.lblSubtotal.TextStyle = app_escritorio.UI.TextStyle.Body;
+            this.lblSubtotal.TextStyle = RestoOS.UI.TextStyle.Body;
             // 
             // lblTaxLabel
             // 
@@ -441,7 +441,7 @@
             this.lblTaxLabel.Size = new System.Drawing.Size(150, 20);
             this.lblTaxLabel.TabIndex = 4;
             this.lblTaxLabel.Text = "Impuesto (8%)";
-            this.lblTaxLabel.TextStyle = app_escritorio.UI.TextStyle.Muted;
+            this.lblTaxLabel.TextStyle = RestoOS.UI.TextStyle.Muted;
             // 
             // lblTax
             // 
@@ -452,7 +452,7 @@
             this.lblTax.TabIndex = 5;
             this.lblTax.Text = "$ 0";
             this.lblTax.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
-            this.lblTax.TextStyle = app_escritorio.UI.TextStyle.Body;
+            this.lblTax.TextStyle = RestoOS.UI.TextStyle.Body;
             // 
             // lblTotalTitle
             // 
@@ -461,7 +461,7 @@
             this.lblTotalTitle.Size = new System.Drawing.Size(150, 26);
             this.lblTotalTitle.TabIndex = 6;
             this.lblTotalTitle.Text = "Total";
-            this.lblTotalTitle.TextStyle = app_escritorio.UI.TextStyle.Total;
+            this.lblTotalTitle.TextStyle = RestoOS.UI.TextStyle.Total;
             // 
             // lblTotal
             // 
@@ -472,7 +472,7 @@
             this.lblTotal.TabIndex = 7;
             this.lblTotal.Text = "$ 0";
             this.lblTotal.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
-            this.lblTotal.TextStyle = app_escritorio.UI.TextStyle.Total;
+            this.lblTotal.TextStyle = RestoOS.UI.TextStyle.Total;
             // 
             // buttonsPanel
             // 
@@ -493,7 +493,7 @@
             this.btnCobrar.Size = new System.Drawing.Size(368, 54);
             this.btnCobrar.TabIndex = 0;
             this.btnCobrar.Text = "COBRAR";
-            this.btnCobrar.Variant = app_escritorio.UI.ButtonVariant.Primary;
+            this.btnCobrar.Variant = RestoOS.UI.ButtonVariant.Primary;
             this.btnCobrar.Click += new System.EventHandler(this.BtnCobrar_Click);
             // 
             // btnVaciar
@@ -504,7 +504,7 @@
             this.btnVaciar.Size = new System.Drawing.Size(368, 38);
             this.btnVaciar.TabIndex = 1;
             this.btnVaciar.Text = "Vaciar pedido";
-            this.btnVaciar.Variant = app_escritorio.UI.ButtonVariant.Secondary;
+            this.btnVaciar.Variant = RestoOS.UI.ButtonVariant.Secondary;
             this.btnVaciar.Click += new System.EventHandler(this.BtnVaciar_Click);
             // 
             // topBar
@@ -560,45 +560,45 @@
 
         #endregion
 
-        private app_escritorio.UI.RPanel root;
-        private app_escritorio.Shell.ShellTopBar topBar;
-        private app_escritorio.Shell.ShellSidebar sidebar;
+        private RestoOS.UI.RPanel root;
+        private RestoOS.Shell.ShellTopBar topBar;
+        private RestoOS.Shell.ShellSidebar sidebar;
         private System.Windows.Forms.TableLayoutPanel leftLayout;
-        private app_escritorio.UI.RTextBox txtSearch;
-        private app_escritorio.UI.RComboBox cmbCategory;
-        private app_escritorio.UI.RFlowPanel flowProducts;
-        private app_escritorio.UI.RPanel cardShortcuts;
-        private app_escritorio.UI.RLabel lblShortcuts;
+        private RestoOS.UI.RTextBox txtSearch;
+        private RestoOS.UI.RComboBox cmbCategory;
+        private RestoOS.UI.RFlowPanel flowProducts;
+        private RestoOS.UI.RPanel cardShortcuts;
+        private RestoOS.UI.RLabel lblShortcuts;
         private System.Windows.Forms.Splitter splitter;
-        private app_escritorio.UI.RPanel ticketPanel;
+        private RestoOS.UI.RPanel ticketPanel;
         private System.Windows.Forms.TableLayoutPanel ticketLayout;
         private System.Windows.Forms.FlowLayoutPanel headerFlow;
-        private app_escritorio.UI.RLabel lblTitle;
-        private app_escritorio.UI.RLabel lblMesa;
+        private RestoOS.UI.RLabel lblTitle;
+        private RestoOS.UI.RLabel lblMesa;
         private System.Windows.Forms.Panel pnlTipo;
-        private app_escritorio.UI.RLabel lblTipo;
-        private app_escritorio.UI.RComboBox cmbTipo;
-        private app_escritorio.UI.RLabel lblDestinoTitle;
-        private app_escritorio.UI.RLabel lblDestino;
+        private RestoOS.UI.RLabel lblTipo;
+        private RestoOS.UI.RComboBox cmbTipo;
+        private RestoOS.UI.RLabel lblDestinoTitle;
+        private RestoOS.UI.RLabel lblDestino;
         private System.Windows.Forms.Panel pnlDomicilio;
-        private app_escritorio.UI.RLabel lblDomHeader;
-        private app_escritorio.UI.RTextBox txtCliente;
-        private app_escritorio.UI.RTextBox txtTelefono;
-        private app_escritorio.UI.RTextBox txtDireccion;
-        private app_escritorio.UI.RBadge badgeDelivery;
-        private app_escritorio.UI.RFlowPanel flowTicket;
-        private app_escritorio.UI.RLabel lblEmpty;
+        private RestoOS.UI.RLabel lblDomHeader;
+        private RestoOS.UI.RTextBox txtCliente;
+        private RestoOS.UI.RTextBox txtTelefono;
+        private RestoOS.UI.RTextBox txtDireccion;
+        private RestoOS.UI.RBadge badgeDelivery;
+        private RestoOS.UI.RFlowPanel flowTicket;
+        private RestoOS.UI.RLabel lblEmpty;
         private System.Windows.Forms.Panel totalsPanel;
-        private app_escritorio.UI.RLabel lblTaxTitle;
-        private app_escritorio.UI.RComboBox cmbTax;
-        private app_escritorio.UI.RLabel lblSubtotalTitle;
-        private app_escritorio.UI.RLabel lblSubtotal;
-        private app_escritorio.UI.RLabel lblTaxLabel;
-        private app_escritorio.UI.RLabel lblTax;
-        private app_escritorio.UI.RLabel lblTotalTitle;
-        private app_escritorio.UI.RLabel lblTotal;
+        private RestoOS.UI.RLabel lblTaxTitle;
+        private RestoOS.UI.RComboBox cmbTax;
+        private RestoOS.UI.RLabel lblSubtotalTitle;
+        private RestoOS.UI.RLabel lblSubtotal;
+        private RestoOS.UI.RLabel lblTaxLabel;
+        private RestoOS.UI.RLabel lblTax;
+        private RestoOS.UI.RLabel lblTotalTitle;
+        private RestoOS.UI.RLabel lblTotal;
         private System.Windows.Forms.Panel buttonsPanel;
-        private app_escritorio.UI.RButton btnCobrar;
-        private app_escritorio.UI.RButton btnVaciar;
+        private RestoOS.UI.RButton btnCobrar;
+        private RestoOS.UI.RButton btnVaciar;
     }
 }
