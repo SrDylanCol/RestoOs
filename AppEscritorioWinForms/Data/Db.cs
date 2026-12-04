@@ -71,7 +71,7 @@ namespace RestoOS.Data
                 catch (Exception ex)
                 {
                     var answer = MessageBox.Show(
-                        "No se pudo conectar a la base de datos.\n\n" +
+                        "No se pudo preparar la base de datos.\n\n" +
                         "Servidor: " + ServerName + "\n" +
                         "Error: " + ex.Message + "\n\n" +
                         "Instala SQL Server Express o LocalDB, o escribe la cadena de conexión en:\n" + ConnectionFile + "\n\n" +
@@ -110,21 +110,30 @@ namespace RestoOS.Data
             SqlConnection.ClearAllPools();
         }
 
-        /// <summary>Cambios de esquema posteriores a la primera versión del script (idempotentes).</summary>
+        /// <summary>
+        /// Aplica las migraciones pendientes de Database/Migrations (ver <see cref="SchemaMigrator"/>).
+        /// </summary>
         private static void Migrate()
         {
-            Execute(@"IF COL_LENGTH('dbo.Categoria', 'Activo') IS NULL
-                          ALTER TABLE dbo.Categoria ADD Activo BIT NOT NULL CONSTRAINT DF_Categoria_Activo DEFAULT (1);");
+            using (var cn = Open())
+                SchemaMigrator.Apply(cn, Assembly.GetExecutingAssembly());
         }
 
-        private static IEnumerable<string> ScriptBatches()
+        private static IEnumerable<string> ScriptBatches() => SplitBatches(ReadResource("RestoOS.sql"));
+
+        /// <summary>Lee un recurso de texto embebido en la aplicación.</summary>
+        internal static string ReadResource(string name)
         {
-            string script;
-            using (var stream = Assembly.GetExecutingAssembly().GetManifestResourceStream("RestoOS.sql"))
+            using (var stream = Assembly.GetExecutingAssembly().GetManifestResourceStream(name))
             {
-                if (stream == null) throw new InvalidOperationException("No se encontró el script RestoOS.sql dentro de la aplicación.");
-                using (var reader = new StreamReader(stream)) script = reader.ReadToEnd();
+                if (stream == null) throw new InvalidOperationException("No se encontró el script " + name + " dentro de la aplicación.");
+                using (var reader = new StreamReader(stream)) return reader.ReadToEnd();
             }
+        }
+
+        /// <summary>Divide un script en lotes por las líneas GO (como SSMS).</summary>
+        internal static IEnumerable<string> SplitBatches(string script)
+        {
             foreach (string part in Regex.Split(script, @"^\s*GO\s*$", RegexOptions.Multiline | RegexOptions.IgnoreCase))
                 if (part.Trim().Length > 0) yield return part;
         }
