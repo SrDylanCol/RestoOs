@@ -7,7 +7,7 @@ using RestoOS.Utils;
 namespace RestoOS.Models
 {
     // Modelos de los módulos KDS, Inventario, Reservas, Delivery y Reportes.
-    // KDS, Inventario, Reservas y Reportes se leen de SQL Server (Data/*Store); Delivery sigue siendo DEMO en memoria.
+    // Todos se leen de SQL Server: Data/ComandaStore (KDS), InsumoStore, ReservaStore, DeliveryStore y VentaStore.
 
     internal static class Fmt
     {
@@ -123,8 +123,41 @@ namespace RestoOS.Models
 
     // ===================== Delivery =====================
 
+    /// <summary>Plato de un pedido de delivery (copia nombre y precio como DetallePedido).</summary>
+    public class DeliveryItem
+    {
+        public int ProductoId { get; set; }
+        public string Nombre { get; set; }
+        public int Cantidad { get; set; }
+        public decimal PrecioUnitario { get; set; }
+        public string Notas { get; set; } = string.Empty;
+        public decimal Subtotal => Cantidad * PrecioUnitario;
+        public string SubtotalText => Fmt.Money(Subtotal);
+    }
+
     public class PedidoDelivery
     {
+        /// <summary>Plataforma que se muestra para los domicilios propios cobrados en el POS.</summary>
+        public const string DomicilioPropio = "Domicilio propio";
+
+        /// <summary>Id real en dbo.Pedido (0 = nuevo).</summary>
+        public int PedidoId { get; set; }
+        /// <summary>"Domicilio" (propio, desde el POS) o "Delivery" (plataforma externa).</summary>
+        public string Origen { get; set; } = "Delivery";
+        /// <summary>Id de la plataforma (null en domicilio propio).</summary>
+        public int? PlataformaId { get; set; }
+        public string Direccion { get; set; } = string.Empty;
+        public string Telefono { get; set; } = string.Empty;
+        /// <summary>Estado del pedido en la base: Abierto (sin cobrar) o Cobrado.</summary>
+        public string EstadoPedido { get; set; } = "Abierto";
+        /// <summary>Alguna línea ya se envió a cocina (sus platos no se pueden cambiar).</summary>
+        public bool EnviadoACocina { get; set; }
+        public List<DeliveryItem> Items { get; } = new List<DeliveryItem>();
+
+        public bool EsDomicilio => Origen == "Domicilio";
+        /// <summary>Los platos solo se cambian si el pedido no se cobró ni se envió a cocina.</summary>
+        public bool PlatosEditables => EstadoPedido == "Abierto" && !EnviadoACocina;
+
         public DateTime Fecha { get; set; }
         public string Plataforma { get; set; }
         public string Id { get; set; }
@@ -138,13 +171,14 @@ namespace RestoOS.Models
             Fecha = fecha; Plataforma = plataforma; Id = id; Cliente = cliente; Detalle = detalle; Total = total; Estado = estado;
         }
 
-        public static readonly string[] Plataformas = { "Rappi", "Uber Eats", "DiDi Food" };
+        public static readonly string[] Plataformas = { DomicilioPropio, "Rappi", "Uber Eats", "DiDi Food" };
         public static readonly string[] Estados = { "Nuevo", "En preparación", "Listo para rider", "Entregado" };
 
         public string HoraText => Fecha.ToString("HH:mm");
         public string TotalText => Fmt.Money(Total);
 
         public Color PlataformaColor =>
+            Plataforma == DomicilioPropio ? Theme.Primary :
             Plataforma == "Rappi" ? Color.FromArgb(255, 99, 88) :
             Plataforma == "Uber Eats" ? Color.FromArgb(6, 193, 103) : Color.FromArgb(255, 138, 51);
 
