@@ -191,6 +191,9 @@ Todo se guarda en la base **`RestoOS`** de SQL Server. Diseño completo (tablas,
 
 - **Primera ejecución:** la app crea la base sola con el script embebido `Database/RestoOS_SQLServer.sql`
   (carta de ejemplo, 10 mesas, insumos y usuarios de prueba).
+- **Cambios de esquema:** el script base no se modifica. Cada cambio es una migración numerada en
+  `Database/Migrations/` que la app aplica al arrancar y registra en `dbo.SchemaVersion`
+  (ver [`Database/Migrations/README.md`](Database/Migrations/README.md)).
 - **Conexión:** por defecto `(localdb)\MSSQLLocalDB` (viene con Visual Studio). Para otro servidor, escribe la cadena
   de conexión en `%LocalAppData%\RestoOS\conexion.txt`, por ejemplo
   `Server=.\SQLEXPRESS;Database=RestoOS;Integrated Security=true;TrustServerCertificate=true`.
