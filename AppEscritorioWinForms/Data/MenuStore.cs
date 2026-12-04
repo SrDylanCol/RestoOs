@@ -122,8 +122,15 @@ namespace RestoOS.Data
             var data = new MenuData();
             var byDbId = new Dictionary<int, Category>();
 
-            foreach (var c in Db.Query("SELECT Id, Nombre, Posicion FROM dbo.Categoria WHERE Activo = 1 ORDER BY Posicion, Id",
-                         rd => new Category { DbId = Db.Int(rd, "Id"), Name = Db.Str(rd, "Nombre"), Position = Db.Int(rd, "Posicion") }))
+            foreach (var c in Db.Query(@"SELECT c.Id, c.Nombre, c.Posicion, c.EstacionId, e.Nombre AS Estacion
+                                         FROM dbo.Categoria c
+                                         LEFT JOIN dbo.Estacion e ON e.Id = c.EstacionId
+                                         WHERE c.Activo = 1 ORDER BY c.Posicion, c.Id",
+                         rd => new Category
+                         {
+                             DbId = Db.Int(rd, "Id"), Name = Db.Str(rd, "Nombre"), Position = Db.Int(rd, "Posicion"),
+                             EstacionId = Db.IntOrNull(rd, "EstacionId"), EstacionNombre = Db.Str(rd, "Estacion")
+                         }))
             {
                 data.Categories.Add(c);
                 byDbId[c.DbId] = c;
@@ -238,11 +245,11 @@ namespace RestoOS.Data
                     int id = c.DbId;
                     if (id == 0)
                         id = Convert.ToInt32(Db.Cmd(cn, tx,
-                            "INSERT INTO dbo.Categoria (Nombre, Posicion) OUTPUT inserted.Id VALUES (@n, @p)",
-                            "@n", name, "@p", i).ExecuteScalar());
+                            "INSERT INTO dbo.Categoria (Nombre, Posicion, EstacionId) OUTPUT inserted.Id VALUES (@n, @p, @e)",
+                            "@n", name, "@p", i, "@e", c.EstacionId).ExecuteScalar());
                     else
-                        Db.Cmd(cn, tx, "UPDATE dbo.Categoria SET Nombre = @n, Posicion = @p, Activo = 1 WHERE Id = @id",
-                            "@n", name, "@p", i, "@id", id).ExecuteNonQuery();
+                        Db.Cmd(cn, tx, "UPDATE dbo.Categoria SET Nombre = @n, Posicion = @p, EstacionId = @e, Activo = 1 WHERE Id = @id",
+                            "@n", name, "@p", i, "@e", c.EstacionId, "@id", id).ExecuteNonQuery();
                     catDbId[c.Id] = id;
                     if (c.DbId == 0) newCatIds[c] = id;
                 }

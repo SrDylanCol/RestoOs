@@ -82,6 +82,42 @@ namespace RestoOS.Data
                 return FindOpenPedido(cn, null, key) ?? 0;
         }
 
+        /// <summary>
+        /// Envía a cocina las líneas pendientes del ticket (sp_EnviarComandas, una comanda por estación).
+        /// Después recarga el ticket desde la base para que las líneas enviadas queden marcadas (ComandaId)
+        /// y ya no se reescriban ni se dupliquen. Lanza excepción si la base rechaza el envío.
+        /// </summary>
+        public static ComandaStore.ResultadoEnvio EnviarACocina(string mesa)
+        {
+            var result = new ComandaStore.ResultadoEnvio();
+            int pedidoId = FlushAndGetPedidoId(mesa);
+            if (pedidoId == 0) return result;
+
+            result.SinEstacion.AddRange(ComandaStore.LineasSinEstacion(pedidoId));
+            result.Comandas.AddRange(ComandaStore.Enviar(pedidoId));
+            ReloadKey(Normalize(mesa), pedidoId);
+            try { TicketChanged?.Invoke(); } catch { }
+            return result;
+        }
+
+        /// <summary>
+        /// Quita del ticket solo las líneas que aún no se enviaron a cocina (las enviadas se quedan).
+        /// Devuelve true si quedaron líneas enviadas.
+        /// </summary>
+        public static bool ClearUnsent(string mesa)
+        {
+            EnsureLoaded();
+            string key = Normalize(mesa);
+            var list = GetOrCreate(key);
+            list.RaiseListChangedEvents = false;
+            for (int i = list.Count - 1; i >= 0; i--)
+                if (!list[i].SentToKitchen) list.RemoveAt(i);
+            list.RaiseListChangedEvents = true;
+            Save(key);
+            try { TicketChanged?.Invoke(); } catch { }
+            return list.Any(l => l.SentToKitchen);
+        }
+
         // ===================== Internos =====================
 
         private static string Normalize(string mesa) =>
@@ -110,27 +146,7 @@ namespace RestoOS.Data
         /// <summary>Carga los pedidos abiertos (salón / para llevar) con sus líneas.</summary>
         private static void Load()
         {
-            var rows = Db.Query(@"SELECT m.Nombre AS Mesa, d.ProductoId, d.NombreProducto, c.Nombre AS Categoria,
-                                         d.PrecioUnitario, d.Cantidad, d.Notas
-                                  FROM dbo.Pedido p
-                                  JOIN dbo.DetallePedido d ON d.PedidoId = p.Id
-                                  JOIN dbo.Producto pr     ON pr.Id = d.ProductoId
-                                  JOIN dbo.Categoria c     ON c.Id = pr.CategoriaId
-                                  LEFT JOIN dbo.Mesa m     ON m.Id = p.MesaId
-                                  WHERE p.Estado = N'Abierto' AND p.PlataformaId IS NULL
-                                  ORDER BY p.Id, d.Id",
-                rd => new
-                {
-                    Key = Normalize(Db.Str(rd, "Mesa")),
-                    Line = new OrderLine(new Product(Db.Str(rd, "NombreProducto"), Db.Str(rd, "Categoria"), Db.Dec(rd, "PrecioUnitario"))
-                                         { ProductoId = Db.Int(rd, "ProductoId") })
-                    {
-                        Quantity = Db.Int(rd, "Cantidad"),
-                        Notes = Db.Str(rd, "Notas") ?? string.Empty
-                    }
-                });
-
-            foreach (var row in rows)
+            foreach (var row in QueryLines(null))
             {
                 if (!_tickets.TryGetValue(row.Key, out var list))
                 {
@@ -147,9 +163,53 @@ namespace RestoOS.Data
             }
         }
 
+        /// <summary>Líneas de los pedidos abiertos (salón / para llevar), o solo de un pedido.</summary>
+        private static List<(string Key, OrderLine Line)> QueryLines(int? pedidoId)
+        {
+            return Db.Query(@"SELECT m.Nombre AS Mesa, d.Id AS DetalleId, d.ComandaId, d.ProductoId, d.NombreProducto,
+                                     c.Nombre AS Categoria, d.PrecioUnitario, d.Cantidad, d.Notas
+                              FROM dbo.Pedido p
+                              JOIN dbo.DetallePedido d ON d.PedidoId = p.Id
+                              JOIN dbo.Producto pr     ON pr.Id = d.ProductoId
+                              JOIN dbo.Categoria c     ON c.Id = pr.CategoriaId
+                              LEFT JOIN dbo.Mesa m     ON m.Id = p.MesaId
+                              WHERE p.Estado = N'Abierto' AND p.PlataformaId IS NULL
+                                AND (@pedido IS NULL OR p.Id = @pedido)
+                              ORDER BY p.Id, d.Id",
+                rd => (Normalize(Db.Str(rd, "Mesa")),
+                       new OrderLine(new Product(Db.Str(rd, "NombreProducto"), Db.Str(rd, "Categoria"), Db.Dec(rd, "PrecioUnitario"))
+                                     { ProductoId = Db.Int(rd, "ProductoId") })
+                       {
+                           Quantity = Db.Int(rd, "Cantidad"),
+                           Notes = Db.Str(rd, "Notas") ?? string.Empty,
+                           DetalleId = Db.Int(rd, "DetalleId"),
+                           ComandaId = Db.IntOrNull(rd, "ComandaId")
+                       }),
+                "@pedido", pedidoId);
+        }
+
+        /// <summary>
+        /// Vuelve a leer de la base las líneas de un ticket sin disparar un nuevo guardado.
+        /// Se reutiliza la misma lista (el POS la tiene enlazada).
+        /// </summary>
+        private static void ReloadKey(string key, int pedidoId)
+        {
+            var list = GetOrCreate(key);
+            var fresh = QueryLines(pedidoId);
+            list.RaiseListChangedEvents = false;
+            try
+            {
+                list.Clear();
+                foreach (var row in fresh) list.Add(row.Line);
+            }
+            finally { list.RaiseListChangedEvents = true; }
+            _saved[key] = Signature(list.Where(l => l?.Product != null && l.Quantity > 0));
+        }
+
         private static string Signature(IEnumerable<OrderLine> lines) =>
             string.Join("\n", lines.Where(l => l?.Product != null).Select(l =>
-                l.Product.ProductoId + "|" + l.Name + "|" + l.Product.Price.ToString(CultureInfo.InvariantCulture) + "|" + l.Quantity + "|" + l.Notes));
+                l.Product.ProductoId + "|" + l.Name + "|" + l.Product.Price.ToString(CultureInfo.InvariantCulture) + "|" + l.Quantity + "|" + l.Notes +
+                "|" + (l.ComandaId?.ToString(CultureInfo.InvariantCulture) ?? "-")));
 
         /// <summary>Escribe el ticket en la base si cambió. Devuelve false si hubo error.</summary>
         private static bool Save(string key, bool throwOnError = false)
@@ -169,6 +229,7 @@ namespace RestoOS.Data
                         throw new InvalidOperationException("La mesa \"" + key + "\" no existe en la base de datos.");
                     int? pedidoId = FindOpenPedido(cn, tx, key);
 
+                    // Solo se reescriben las líneas pendientes: las ya enviadas a cocina (ComandaId) no se tocan.
                     if (pedidoId.HasValue)
                         Db.Cmd(cn, tx, "DELETE FROM dbo.DetallePedido WHERE PedidoId = @p AND ComandaId IS NULL", "@p", pedidoId.Value)
                           .ExecuteNonQuery();
@@ -200,7 +261,7 @@ namespace RestoOS.Data
                                   .ExecuteNonQuery();
                         }
 
-                        foreach (var l in lines)
+                        foreach (var l in lines.Where(x => !x.SentToKitchen))
                         {
                             Db.Cmd(cn, tx,
                                 @"INSERT INTO dbo.DetallePedido (PedidoId, ProductoId, NombreProducto, PrecioUnitario, Cantidad, Notas)

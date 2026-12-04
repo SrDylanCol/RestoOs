@@ -7,7 +7,7 @@ using RestoOS.Utils;
 namespace RestoOS.Models
 {
     // Modelos de los módulos KDS, Inventario, Reservas, Delivery y Reportes.
-    // Inventario, Reservas y Reportes se leen de SQL Server (Data/*Store); KDS y Delivery siguen siendo DEMO en memoria.
+    // KDS, Inventario, Reservas y Reportes se leen de SQL Server (Data/*Store); Delivery sigue siendo DEMO en memoria.
 
     internal static class Fmt
     {
@@ -28,6 +28,14 @@ namespace RestoOS.Models
 
     public class KdsOrder
     {
+        /// <summary>Id en la tabla Comanda (0 = en memoria).</summary>
+        public int Id { get; set; }
+        /// <summary>Id del Pedido al que pertenece la comanda.</summary>
+        public int PedidoId { get; set; }
+        /// <summary>Estado del pedido padre (Abierto / Cobrado / Anulado).</summary>
+        public string PedidoEstado { get; set; } = "Abierto";
+        /// <summary>Cuándo pasó a "Listo" (null si todavía no).</summary>
+        public DateTime? ReadyAt { get; set; }
         public string Mesa { get; set; }
         public string Station { get; set; }
         public DateTime CreatedAt { get; set; }

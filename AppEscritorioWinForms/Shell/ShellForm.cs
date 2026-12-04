@@ -114,7 +114,7 @@ namespace RestoOS.Shell
             {
                 case "pos": return "POS";
                 case "mesas": return "Mesas y Salón";
-                case "kds": return "Cocina KDS · DEMO";
+                case "kds": return "Cocina KDS";
                 case "inventario": return "Inventario";
                 case "reservas": return "Reservas";
                 case "delivery": return "Delivery · DEMO";
@@ -177,6 +177,8 @@ namespace RestoOS.Shell
             if (view is ReportesForm reportes) reportes.Reload();
 
             if (view is UsuariosForm usuarios) usuarios.LoadData();
+
+            if (view is KdsForm kds) _ = kds.ReloadAsync(true);
         }
 
         private void Config_RestaurantSaved(object sender, EventArgs e)

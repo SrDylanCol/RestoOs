@@ -21,7 +21,7 @@
             header = new RestoOS.UI.RPanel();
             pnlClock = new RestoOS.UI.RPanel();
             lblClock = new RestoOS.UI.RLabel();
-            lblDemo = new RestoOS.UI.RLabel();
+            lblSync = new RestoOS.UI.RLabel();
             cmbStation = new RestoOS.UI.RComboBox();
             pnlPending = new RestoOS.UI.RPanel();
             lblPending = new RestoOS.UI.RLabel();
@@ -52,6 +52,7 @@
             topBar = new RestoOS.Shell.ShellTopBar();
             sidebar = new RestoOS.Shell.ShellSidebar();
             clockTimer = new System.Windows.Forms.Timer(components);
+            refreshTimer = new System.Windows.Forms.Timer(components);
             root.SuspendLayout();
             layout.SuspendLayout();
             header.SuspendLayout();
@@ -98,7 +99,7 @@
             // header
             // 
             header.Controls.Add(pnlClock);
-            header.Controls.Add(lblDemo);
+            header.Controls.Add(lblSync);
             header.Controls.Add(cmbStation);
             header.Controls.Add(pnlPending);
             header.Controls.Add(lblTitle);
@@ -131,20 +132,20 @@
             lblClock.TextAlign = ContentAlignment.MiddleCenter;
             lblClock.TextStyle = UI.TextStyle.Mono;
             // 
-            // lblDemo
+            // lblSync
             // 
-            lblDemo.Anchor = AnchorStyles.Top | AnchorStyles.Right;
-            lblDemo.Location = new Point(958, 12);
-            lblDemo.Name = "lblDemo";
-            lblDemo.Size = new Size(108, 32);
-            lblDemo.TabIndex = 3;
-            lblDemo.Text = "DEMO frontend";
-            lblDemo.TextAlign = ContentAlignment.MiddleRight;
-            lblDemo.TextStyle = UI.TextStyle.Overline;
+            lblSync.Anchor = AnchorStyles.Top | AnchorStyles.Right;
+            lblSync.Location = new Point(918, 12);
+            lblSync.Name = "lblSync";
+            lblSync.Size = new Size(148, 32);
+            lblSync.TabIndex = 3;
+            lblSync.Text = "En vivo";
+            lblSync.TextAlign = ContentAlignment.MiddleRight;
+            lblSync.TextStyle = UI.TextStyle.Overline;
             // 
             // cmbStation
             // 
-            cmbStation.Items.AddRange(new object[] { "Todas las estaciones", "Parrilla", "Fría", "Barra" });
+            cmbStation.Items.AddRange(new object[] { "Todas las estaciones" });
             cmbStation.Location = new Point(372, 12);
             cmbStation.Name = "cmbStation";
             cmbStation.Size = new Size(180, 32);
@@ -469,7 +470,7 @@
             topBar.Location = new Point(272, 0);
             topBar.Name = "topBar";
             topBar.RoleText = "Administrador";
-            topBar.RouteText = "Cocina KDS · DEMO";
+            topBar.RouteText = "Cocina KDS";
             topBar.Size = new Size(1098, 64);
             topBar.TabIndex = 1;
             topBar.Load += topBar_Load;
@@ -487,6 +488,11 @@
             // 
             clockTimer.Interval = 1000;
             clockTimer.Tick += ClockTimer_Tick;
+            // 
+            // refreshTimer
+            // 
+            refreshTimer.Interval = 5000;
+            refreshTimer.Tick += RefreshTimer_Tick;
             // 
             // KdsForm
             // 
@@ -526,7 +532,7 @@
         private RestoOS.UI.RPanel header;
         private RestoOS.UI.RPanel pnlClock;
         private RestoOS.UI.RLabel lblClock;
-        private RestoOS.UI.RLabel lblDemo;
+        private RestoOS.UI.RLabel lblSync;
         private RestoOS.UI.RComboBox cmbStation;
         private RestoOS.UI.RPanel pnlPending;
         private RestoOS.UI.RLabel lblPending;
@@ -557,5 +563,6 @@
         private RestoOS.Shell.ShellTopBar topBar;
         private RestoOS.Shell.ShellSidebar sidebar;
         private System.Windows.Forms.Timer clockTimer;
+        private System.Windows.Forms.Timer refreshTimer;
     }
 }
