@@ -28,6 +28,14 @@
             this.btnOpenFolder = new RestoOS.UI.RButton();
             this.btnBackup = new RestoOS.UI.RButton();
             this.lblBackupInfo = new RestoOS.UI.RLabel();
+            this.lblBackupAlert = new RestoOS.UI.RLabel();
+            this.swAutoBackup = new RestoOS.UI.RSwitch();
+            this.lblBackupTime = new RestoOS.UI.RLabel();
+            this.txtBackupTime = new RestoOS.UI.RTextBox();
+            this.lblRetention = new RestoOS.UI.RLabel();
+            this.txtRetention = new RestoOS.UI.RTextBox();
+            this.btnSaveSchedule = new RestoOS.UI.RButton();
+            this.lblScheduleInfo = new RestoOS.UI.RLabel();
             this.lblBackupSub = new RestoOS.UI.RLabel();
             this.spacer2 = new System.Windows.Forms.Panel();
             this.cardTax = new RestoOS.UI.RPanel();
@@ -90,7 +98,7 @@
             this.column.Controls.Add(this.header);
             this.column.Location = new System.Drawing.Point(28, 28);
             this.column.Name = "column";
-            this.column.Size = new System.Drawing.Size(860, 1186);
+            this.column.Size = new System.Drawing.Size(860, 1340);
             this.column.Surface = RestoOS.UI.SurfaceLevel.Transparent;
             this.column.TabIndex = 0;
             // 
@@ -157,11 +165,19 @@
             this.cardBackup.Controls.Add(this.btnOpenFolder);
             this.cardBackup.Controls.Add(this.btnBackup);
             this.cardBackup.Controls.Add(this.lblBackupInfo);
+            this.cardBackup.Controls.Add(this.lblBackupAlert);
+            this.cardBackup.Controls.Add(this.swAutoBackup);
+            this.cardBackup.Controls.Add(this.lblBackupTime);
+            this.cardBackup.Controls.Add(this.txtBackupTime);
+            this.cardBackup.Controls.Add(this.lblRetention);
+            this.cardBackup.Controls.Add(this.txtRetention);
+            this.cardBackup.Controls.Add(this.btnSaveSchedule);
+            this.cardBackup.Controls.Add(this.lblScheduleInfo);
             this.cardBackup.Controls.Add(this.lblBackupSub);
             this.cardBackup.CornerRadius = 14;
             this.cardBackup.Dock = System.Windows.Forms.DockStyle.Top;
             this.cardBackup.Name = "cardBackup";
-            this.cardBackup.Size = new System.Drawing.Size(860, 176);
+            this.cardBackup.Size = new System.Drawing.Size(860, 330);
             this.cardBackup.Surface = RestoOS.UI.SurfaceLevel.Container;
             this.cardBackup.TabIndex = 7;
             // 
@@ -176,7 +192,7 @@
             // 
             // btnOpenFolder
             // 
-            this.btnOpenFolder.Location = new System.Drawing.Point(236, 112);
+            this.btnOpenFolder.Location = new System.Drawing.Point(236, 134);
             this.btnOpenFolder.Name = "btnOpenFolder";
             this.btnOpenFolder.Size = new System.Drawing.Size(140, 40);
             this.btnOpenFolder.TabIndex = 3;
@@ -186,7 +202,7 @@
             // 
             // btnBackup
             // 
-            this.btnBackup.Location = new System.Drawing.Point(24, 112);
+            this.btnBackup.Location = new System.Drawing.Point(24, 134);
             this.btnBackup.Name = "btnBackup";
             this.btnBackup.Size = new System.Drawing.Size(200, 40);
             this.btnBackup.TabIndex = 2;
@@ -202,6 +218,81 @@
             this.lblBackupInfo.TabIndex = 1;
             this.lblBackupInfo.Text = "Sin respaldos aún.";
             this.lblBackupInfo.TextStyle = RestoOS.UI.TextStyle.Body;
+            // 
+            // lblBackupAlert
+            // 
+            this.lblBackupAlert.Location = new System.Drawing.Point(24, 102);
+            this.lblBackupAlert.Name = "lblBackupAlert";
+            this.lblBackupAlert.Size = new System.Drawing.Size(812, 22);
+            this.lblBackupAlert.TabIndex = 4;
+            this.lblBackupAlert.Text = "⚠ Hace 2 días que no se realiza un respaldo.";
+            this.lblBackupAlert.TextStyle = RestoOS.UI.TextStyle.Body;
+            this.lblBackupAlert.Visible = false;
+            // 
+            // swAutoBackup
+            // 
+            this.swAutoBackup.Location = new System.Drawing.Point(24, 192);
+            this.swAutoBackup.Name = "swAutoBackup";
+            this.swAutoBackup.Size = new System.Drawing.Size(460, 28);
+            this.swAutoBackup.TabIndex = 5;
+            this.swAutoBackup.Text = "Respaldo diario automático (en esta PC servidor)";
+            // 
+            // lblBackupTime
+            // 
+            this.lblBackupTime.Location = new System.Drawing.Point(24, 228);
+            this.lblBackupTime.Name = "lblBackupTime";
+            this.lblBackupTime.Size = new System.Drawing.Size(150, 20);
+            this.lblBackupTime.TabIndex = 51;
+            this.lblBackupTime.Text = "Hora diaria (HH:mm)";
+            this.lblBackupTime.TextStyle = RestoOS.UI.TextStyle.Muted;
+            // 
+            // txtBackupTime
+            // 
+            this.txtBackupTime.Location = new System.Drawing.Point(24, 250);
+            this.txtBackupTime.MaxLength = 5;
+            this.txtBackupTime.Name = "txtBackupTime";
+            this.txtBackupTime.PlaceholderText = "03:00";
+            this.txtBackupTime.Size = new System.Drawing.Size(150, 40);
+            this.txtBackupTime.TabIndex = 6;
+            this.txtBackupTime.Text = "03:00";
+            // 
+            // lblRetention
+            // 
+            this.lblRetention.Location = new System.Drawing.Point(188, 228);
+            this.lblRetention.Name = "lblRetention";
+            this.lblRetention.Size = new System.Drawing.Size(200, 20);
+            this.lblRetention.TabIndex = 52;
+            this.lblRetention.Text = "Conservar últimos (archivos)";
+            this.lblRetention.TextStyle = RestoOS.UI.TextStyle.Muted;
+            // 
+            // txtRetention
+            // 
+            this.txtRetention.Location = new System.Drawing.Point(188, 250);
+            this.txtRetention.MaxLength = 3;
+            this.txtRetention.Name = "txtRetention";
+            this.txtRetention.PlaceholderText = "14";
+            this.txtRetention.Size = new System.Drawing.Size(150, 40);
+            this.txtRetention.TabIndex = 7;
+            this.txtRetention.Text = "14";
+            // 
+            // btnSaveSchedule
+            // 
+            this.btnSaveSchedule.Location = new System.Drawing.Point(352, 250);
+            this.btnSaveSchedule.Name = "btnSaveSchedule";
+            this.btnSaveSchedule.Size = new System.Drawing.Size(200, 40);
+            this.btnSaveSchedule.TabIndex = 8;
+            this.btnSaveSchedule.Text = "Guardar programación";
+            this.btnSaveSchedule.Variant = RestoOS.UI.ButtonVariant.Secondary;
+            this.btnSaveSchedule.Click += new System.EventHandler(this.BtnSaveSchedule_Click);
+            // 
+            // lblScheduleInfo
+            // 
+            this.lblScheduleInfo.Location = new System.Drawing.Point(24, 298);
+            this.lblScheduleInfo.Name = "lblScheduleInfo";
+            this.lblScheduleInfo.Size = new System.Drawing.Size(812, 22);
+            this.lblScheduleInfo.TabIndex = 53;
+            this.lblScheduleInfo.Text = "Respaldo diario sin programar.";
+            this.lblScheduleInfo.TextStyle = RestoOS.UI.TextStyle.Muted;
             // 
             // lblBackupSub
             // 
@@ -512,6 +603,14 @@
         private RestoOS.UI.RButton btnOpenFolder;
         private RestoOS.UI.RButton btnBackup;
         private RestoOS.UI.RLabel lblBackupInfo;
+        private RestoOS.UI.RLabel lblBackupAlert;
+        private RestoOS.UI.RSwitch swAutoBackup;
+        private RestoOS.UI.RLabel lblBackupTime;
+        private RestoOS.UI.RTextBox txtBackupTime;
+        private RestoOS.UI.RLabel lblRetention;
+        private RestoOS.UI.RTextBox txtRetention;
+        private RestoOS.UI.RButton btnSaveSchedule;
+        private RestoOS.UI.RLabel lblScheduleInfo;
         private RestoOS.UI.RLabel lblBackupSub;
         private System.Windows.Forms.Panel spacer2;
         private RestoOS.UI.RPanel cardTax;

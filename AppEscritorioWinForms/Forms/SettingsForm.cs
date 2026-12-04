@@ -6,13 +6,14 @@ using System.Text;
 using System.Windows.Forms;
 using RestoOS.Data;
 using RestoOS.UI;
+using RestoOS.Utils;
 
 namespace RestoOS.Forms
 {
     /// <summary>
     /// Configuración (migración de ConfiguracionView.xaml de WPF). Solo Admin.
-    /// Guarda los datos del negocio y el impuesto en SQL Server (tabla Configuracion)
-    /// y crea respaldos completos de la base (BACKUP DATABASE) con fecha y hora.
+    /// Guarda los datos del negocio y el impuesto en SQL Server (tabla Configuracion),
+    /// crea respaldos completos de la base y programa el respaldo diario (ver Data/BackupService.cs).
     /// </summary>
     public partial class SettingsForm : Form
     {
@@ -20,7 +21,7 @@ namespace RestoOS.Forms
         public event EventHandler RestaurantSaved;
 
         private static readonly int[] TaxValues = { 0, 8, 19, 27 };
-        private static string BackupRoot => Path.Combine(LocalSettings.AppDataDir, "backups");
+        private static string BackupRoot => BackupService.FolderOf(BackupService.LoadConfig());
 
         /// <summary>Tablas que se cuentan en "Datos guardados".</summary>
         private static readonly (string Table, string Label)[] DataTables =
@@ -48,19 +49,7 @@ namespace RestoOS.Forms
             int tax = Array.IndexOf(TaxValues, LocalSettings.LoadTaxPercent());
             cmbTax.SelectedIndex = tax >= 0 ? tax : 1;
 
-            try
-            {
-                string[] files = Directory.Exists(BackupRoot) ? Directory.GetFiles(BackupRoot, "*.bak") : new string[0];
-                if (files.Length == 0) lblBackupInfo.Text = "Sin respaldos aún.";
-                else
-                {
-                    Array.Sort(files);
-                    string last = files[files.Length - 1];
-                    lblBackupInfo.Text = files.Length + " respaldo(s). Último: " + Path.GetFileName(last) +
-                                         " (" + (new FileInfo(last).Length / 1024) + " KB).";
-                }
-            }
-            catch { lblBackupInfo.Text = "No se pudo leer la carpeta de respaldos."; }
+            LoadBackupStatus();
 
             var sb = new StringBuilder();
             sb.AppendLine("SQL Server: " + Db.ServerName + " · base " + Db.DatabaseName);
@@ -129,44 +118,88 @@ namespace RestoOS.Forms
             }
         }
 
-        /// <summary>
-        /// Respaldo completo de la base. Lo escribe el servicio de SQL Server: con LocalDB va a la carpeta de respaldos de la app;
-        /// si el servicio no tiene permiso ahí (SQL Server Express), se usa su carpeta de respaldos por defecto.
-        /// </summary>
-        private void BtnBackup_Click(object sender, EventArgs e)
+        // ===================== Respaldo =====================
+
+        /// <summary>Último respaldo, alerta si pasaron demasiados días y estado del respaldo diario.</summary>
+        private void LoadBackupStatus()
         {
-            string fileName = "RestoOS_" + DateTime.Now.ToString("yyyyMMdd_HHmmss") + ".bak";
-            string dest = Path.Combine(BackupRoot, fileName);
-            try
+            var cfg = BackupService.LoadConfig();
+            BackupStatus status;
+            try { status = BackupService.GetStatus(); }
+            catch (Exception ex)
             {
-                Directory.CreateDirectory(BackupRoot);
-                Backup(dest);
+                lblBackupInfo.Text = "No se pudo leer el estado de los respaldos: " + ex.Message;
+                lblBackupAlert.Visible = false;
+                return;
             }
-            catch (Exception first)
+
+            lblBackupInfo.Text = status.LastBackupDate.HasValue
+                ? "Último respaldo: " + status.LastBackupDate.Value.ToString("dd/MM/yyyy HH:mm") +
+                  (string.IsNullOrEmpty(status.LastFileName) ? string.Empty : " (" + status.LastFileName + ")") +
+                  " · " + status.LocalCount + " archivo(s) en la carpeta de respaldos."
+                : "Sin respaldos aún.";
+
+            lblBackupAlert.Visible = status.IsOverdue;
+            if (status.IsOverdue)
             {
-                try
-                {
-                    Backup(fileName);   // ruta relativa = carpeta de respaldos del servidor
-                    dest = "la carpeta de respaldos de SQL Server (" + fileName + ")";
-                }
-                catch
-                {
-                    Db.ShowError("crear el respaldo", first);
-                    return;
-                }
+                lblBackupAlert.Text = status.LastBackupDate.HasValue
+                    ? "⚠ Hace " + status.DaysSinceLast + " días que no se realiza un respaldo."
+                    : "⚠ Todavía no hay ningún respaldo de la base.";
+                lblBackupAlert.ColorOverride = status.LastBackupDate.HasValue ? Theme.Secondary : Theme.Error;
             }
-            LoadData();
-            MessageBox.Show("Respaldo creado en:\n" + dest, "RestoOS", MessageBoxButtons.OK, MessageBoxIcon.Information);
+
+            swAutoBackup.Checked = cfg.Enabled && status.TaskInstalled;
+            txtBackupTime.Text = cfg.DailyTime;
+            txtRetention.Text = cfg.RetentionCount.ToString();
+
+            bool local = status.IsLocalServer;
+            swAutoBackup.Enabled = txtBackupTime.Enabled = txtRetention.Enabled = btnSaveSchedule.Enabled = local;
+            if (!local)
+                lblScheduleInfo.Text = "Esta PC es cliente. Configura el respaldo automático en la PC servidor (" + Db.ServerName + ").";
+            else if (status.TaskInstalled)
+                lblScheduleInfo.Text = "Respaldo diario activo a las " + cfg.DailyTime + " (tarea " + BackupService.TaskName +
+                                       "), se conservan los últimos " + cfg.RetentionCount + ". Registro: " + BackupService.LogFile;
+            else
+                lblScheduleInfo.Text = cfg.Enabled
+                    ? "⚠ El respaldo diario estaba activado pero la tarea de Windows no existe: pulsa \"Guardar programación\"."
+                    : "Respaldo diario sin programar.";
         }
 
-        private static void Backup(string path)
+        /// <summary>Respaldo completo ahora mismo (aplica la misma retención que el automático).</summary>
+        private void BtnBackup_Click(object sender, EventArgs e)
         {
-            using (var cn = Db.Open())
-            using (var cmd = Db.Cmd(cn, null, "BACKUP DATABASE [" + Db.DatabaseName + "] TO DISK = @f WITH INIT, NAME = N'RestoOS'", "@f", path))
+            BackupResult result;
+            Cursor = Cursors.WaitCursor;
+            try { result = BackupService.RunBackup(); }
+            finally { Cursor = Cursors.Default; }
+
+            if (!result.Ok)
             {
-                cmd.CommandTimeout = 300;
-                cmd.ExecuteNonQuery();
+                MessageBox.Show("No se pudo crear el respaldo.\n\n" + result.Error, "RestoOS", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                LoadBackupStatus();
+                return;
             }
+            LoadData();
+            MessageBox.Show("Respaldo creado en:\n" + (result.InServerFolder ? "la carpeta de respaldos de SQL Server:\n" : string.Empty) + result.Path +
+                            (result.Purged.Count > 0 ? "\n\nSe borraron " + result.Purged.Count + " respaldo(s) antiguo(s)." : string.Empty),
+                "RestoOS", MessageBoxButtons.OK, MessageBoxIcon.Information);
+        }
+
+        private void BtnSaveSchedule_Click(object sender, EventArgs e)
+        {
+            if (!int.TryParse(txtRetention.Text.Trim(), out int retention))
+            {
+                MessageBox.Show("Escribe cuántos respaldos conservar (por ejemplo 14).", "RestoOS", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                txtRetention.Focus();
+                return;
+            }
+            Cursor = Cursors.WaitCursor;
+            (bool Ok, string Message) result;
+            try { result = BackupService.SaveSchedule(swAutoBackup.Checked, txtBackupTime.Text, retention); }
+            finally { Cursor = Cursors.Default; }
+
+            LoadBackupStatus();
+            MessageBox.Show(result.Message, "RestoOS", MessageBoxButtons.OK, result.Ok ? MessageBoxIcon.Information : MessageBoxIcon.Warning);
         }
 
         private void BtnOpenFolder_Click(object sender, EventArgs e)
